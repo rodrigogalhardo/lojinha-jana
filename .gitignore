@@ -1,0 +1,22 @@
+# Python (uv)
+.venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+dist/
+
+# Ambiente e segredos
+.env
+.env.*
+!.env.example
+
+# Sistema e editores
+.DS_Store
+.idea/
+.vscode/
+
+# Material de origem com as receitas: nunca entra no repositório
+*.pdf
+receitas/
