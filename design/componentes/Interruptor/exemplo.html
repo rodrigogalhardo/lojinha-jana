@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=Fraunces:opsz,wght@9..144,500&display=swap" rel="stylesheet">
+<style>
+  /* Moldura do preview: fundo papel e largura de um celular de 390px menos as margens */
+  body { margin: 0; padding: 16px; }
+  .demo { display: grid; gap: 16px; max-width: 358px; }
+  .demo--fila { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+</style>
+<link rel="stylesheet" href="../../tokens.css">
+<link rel="stylesheet" href="../../componentes.css">
+</head>
+<body class="cc-tela">
+<div class="demo">
+  <button class="cc-interruptor" role="switch" aria-checked="true">
+    <span>Geleia de pimenta com abacaxi</span><span class="cc-interruptor__trilho"></span>
+  </button>
+  <button class="cc-interruptor" role="switch" aria-checked="false">
+    <span>Pimenta recheada com queijo</span><span class="cc-interruptor__trilho"></span>
+  </button>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/lucide@0.400.0/dist/umd/lucide.min.js"></script>
+<script>
+  // Troca cada <i data-lucide> pelo SVG do ícone
+  if (window.lucide) lucide.createIcons();
+  // Liga e desliga o interruptor tocado, mantendo aria-checked em dia
+  document.querySelectorAll('.cc-interruptor').forEach(function (chave) {
+    chave.addEventListener('click', function () {
+      chave.setAttribute('aria-checked', chave.getAttribute('aria-checked') === 'true' ? 'false' : 'true');
+    });
+  });
+</script>
+</body>
+</html>

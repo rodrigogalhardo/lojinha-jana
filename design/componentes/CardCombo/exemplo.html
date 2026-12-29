@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=Fraunces:opsz,wght@9..144,500&display=swap" rel="stylesheet">
+<style>
+  /* Moldura do preview: fundo papel e largura de um celular de 390px menos as margens */
+  body { margin: 0; padding: 16px; }
+  .demo { display: grid; gap: 16px; max-width: 358px; }
+  .demo--fila { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+</style>
+<link rel="stylesheet" href="../../tokens.css">
+<link rel="stylesheet" href="../../componentes.css">
+</head>
+<body class="cc-tela">
+<div class="demo">
+  <article class="cc-combo">
+    <span class="cc-etiqueta"><i data-lucide="gift" class="cc-icone cc-icone--p" aria-hidden="true"></i>Combo · 3 itens</span>
+    <h3 class="cc-combo__nome">Kit Pimentas</h3>
+    <ul class="cc-combo__itens">
+      <li><span>Biquinho em conserva</span><span class="cc-ardencia" data-nivel="1"><span class="cc-ardencia__pontos" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>Suave</span></li>
+      <li><span>Dedo-de-moça em conserva</span><span class="cc-ardencia" data-nivel="2"><span class="cc-ardencia__pontos" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>Média</span></li>
+      <li><span>Malagueta em conserva</span><span class="cc-ardencia" data-nivel="4"><span class="cc-ardencia__pontos" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>Muito ardida</span></li>
+    </ul>
+    <div class="cc-combo__rodape">
+      <span class="cc-preco">R$ 87,00</span>
+      <button class="cc-botao cc-botao--secundario">Ver o combo</button>
+    </div>
+  </article>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/lucide@0.400.0/dist/umd/lucide.min.js"></script>
+<script>
+  // Troca cada <i data-lucide> pelo SVG do ícone
+  if (window.lucide) lucide.createIcons();
+
+</script>
+</body>
+</html>
