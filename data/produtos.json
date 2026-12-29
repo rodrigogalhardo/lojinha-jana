@@ -1,0 +1,6269 @@
+[
+  {
+    "codigo": "CON-001",
+    "nome": "Antepasto de Berinjela",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "300 ml"
+    },
+    "ardencia": null,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · consumir em até 4 dias",
+    "prazo_validado": false,
+    "ingredientes": [
+      "berinjela",
+      "vinagre de álcool",
+      "água",
+      "sal",
+      "alho desidratado",
+      "orégano seco",
+      "azeite"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "empório",
+      "cesta gourmet",
+      "tábua de frios"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-002",
+    "nome": "Picles de Legumes Mistos",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "470–500 ml"
+    },
+    "ardencia": null,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa após processamento correto",
+    "prazo_validado": false,
+    "ingredientes": [
+      "pepinos",
+      "cebolas pequenas",
+      "salsão",
+      "cenoura",
+      "pimentão vermelho",
+      "couve-flor",
+      "vinagre branco",
+      "mostarda preparada",
+      "sal",
+      "açúcar",
+      "sementes de salsão",
+      "sementes de mostarda"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "feira",
+      "empório",
+      "cesta de presente"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-003",
+    "nome": "Tomate Seco em Azeite",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "250 ml"
+    },
+    "ardencia": null,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · consumir em até 4 dias",
+    "prazo_validado": false,
+    "ingredientes": [
+      "tomate seco",
+      "água morna",
+      "vinagre de vinho branco",
+      "alho desidratado",
+      "orégano seco",
+      "manjericão seco",
+      "azeite"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "empório",
+      "queijaria",
+      "montagem de tábuas"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-004",
+    "nome": "Pepino em Conserva",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "470 ml"
+    },
+    "ardencia": null,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa após processamento correto",
+    "prazo_validado": false,
+    "ingredientes": [
+      "pepinos pequenos",
+      "água",
+      "sal",
+      "vinagre",
+      "açúcar",
+      "especiarias",
+      "sementes de mostarda",
+      "endro fresco ou sementes de endro"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "hamburgueria",
+      "lanchonete",
+      "feira"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-005",
+    "nome": "Pimenta Biquinho em Conserva",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "250 ml"
+    },
+    "ardencia": null,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · consumir em até 30 dias",
+    "prazo_validado": false,
+    "ingredientes": [
+      "pimenta biquinho",
+      "vinagre de álcool",
+      "água",
+      "sal",
+      "açúcar",
+      "louro",
+      "sementes de mostarda"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "empório",
+      "feira gourmet",
+      "cesta presenteável"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-006",
+    "nome": "Ovo de Codorna em Conserva",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "300 ml"
+    },
+    "ardencia": null,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · consumir em até 1 mês",
+    "prazo_validado": false,
+    "ingredientes": [
+      "ovos de codorna",
+      "vinagre branco",
+      "água",
+      "sal",
+      "açúcar",
+      "louro",
+      "pimenta-do-reino em grãos",
+      "alho"
+    ],
+    "alergenos_sugeridos": [
+      "ovos"
+    ],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "boteco",
+      "lanchonete",
+      "encomendas"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-007",
+    "nome": "Cebola Roxa em Conserva",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "300 ml"
+    },
+    "ardencia": null,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · consumir em até 14 dias",
+    "prazo_validado": false,
+    "ingredientes": [
+      "cebola roxa",
+      "vinagre de álcool",
+      "água",
+      "sal",
+      "açúcar",
+      "orégano seco",
+      "sementes de mostarda"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "hamburgueria artesanal",
+      "feira",
+      "delivery de lanches"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-008",
+    "nome": "Azeitona Temperada",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "250 ml"
+    },
+    "ardencia": null,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · consumir em até 4 dias",
+    "prazo_validado": false,
+    "ingredientes": [
+      "azeitonas em salmoura",
+      "alho desidratado",
+      "orégano seco",
+      "alecrim seco",
+      "pimenta calabresa",
+      "raspas finas de limão",
+      "azeite"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "empório",
+      "queijaria",
+      "cesta gourmet",
+      "tábua de frios"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-009",
+    "nome": "Alho Curtido em Vinagre",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "250 ml"
+    },
+    "ardencia": null,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · consumir em até 14 dias",
+    "prazo_validado": false,
+    "ingredientes": [
+      "dentes de alho",
+      "vinagre de álcool",
+      "água",
+      "sal",
+      "açúcar",
+      "louro",
+      "tomilho seco"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "empório",
+      "feira",
+      "kits para churrasco"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-010",
+    "nome": "Champignon Marinado",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "230–250 ml"
+    },
+    "ardencia": null,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa após processamento correto",
+    "prazo_validado": false,
+    "ingredientes": [
+      "champignons pequenos e frescos",
+      "suco de limão industrializado",
+      "azeite ou óleo",
+      "vinagre branco",
+      "orégano",
+      "manjericão seco",
+      "sal",
+      "cebola",
+      "pimentão",
+      "alho",
+      "pimenta-do-reino em grãos"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "empório",
+      "feira gourmet",
+      "cesta de presente"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-011",
+    "nome": "Cenoura em Conserva",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "500 ml"
+    },
+    "ardencia": null,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 12 meses fechado · 1 mês depois de aberto",
+    "prazo_validado": false,
+    "ingredientes": [
+      "cenoura",
+      "vinagre de álcool",
+      "água",
+      "sal sem iodo",
+      "açúcar",
+      "louro",
+      "sementes de mostarda"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "feira",
+      "empório",
+      "cesta de presente"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-012",
+    "nome": "Couve-flor em Conserva",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "500 ml"
+    },
+    "ardencia": null,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 12 meses fechado · 1 mês depois de aberto",
+    "prazo_validado": false,
+    "ingredientes": [
+      "couve-flor",
+      "vinagre de álcool",
+      "água",
+      "sal sem iodo",
+      "açúcar",
+      "alho",
+      "cúrcuma"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "feira",
+      "empório",
+      "atacado para restaurante"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-013",
+    "nome": "Beterraba em Conserva",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "500 ml"
+    },
+    "ardencia": null,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 12 meses fechado · 1 mês depois de aberto",
+    "prazo_validado": false,
+    "ingredientes": [
+      "beterraba",
+      "vinagre de álcool",
+      "água",
+      "sal sem iodo",
+      "açúcar",
+      "cravos-da-índia",
+      "pau de canela"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "feira",
+      "empório",
+      "açougue"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-014",
+    "nome": "Brócolis em Conserva",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "500 ml"
+    },
+    "ardencia": null,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 12 meses fechado · 1 mês depois de aberto",
+    "prazo_validado": false,
+    "ingredientes": [
+      "brócolis ninja",
+      "vinagre de álcool",
+      "água",
+      "sal sem iodo",
+      "açúcar",
+      "alho",
+      "pimenta calabresa em flocos"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "feira gourmet",
+      "empório",
+      "restaurante"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-015",
+    "nome": "Vagem em Conserva",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "500 ml"
+    },
+    "ardencia": null,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 12 meses fechado · 1 mês depois de aberto",
+    "prazo_validado": false,
+    "ingredientes": [
+      "vagem",
+      "vinagre de álcool",
+      "água",
+      "sal sem iodo",
+      "açúcar",
+      "tomilho seco",
+      "alho"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "feira",
+      "empório",
+      "cesta de presente"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-016",
+    "nome": "Chuchu em Conserva",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "500 ml"
+    },
+    "ardencia": null,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 12 meses fechado · 1 mês depois de aberto",
+    "prazo_validado": false,
+    "ingredientes": [
+      "chuchu",
+      "vinagre de álcool",
+      "água",
+      "sal sem iodo",
+      "açúcar",
+      "sementes de coentro",
+      "louro"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "feira",
+      "empório",
+      "atacado"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-017",
+    "nome": "Abobrinha em Conserva",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "500 ml"
+    },
+    "ardencia": null,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 12 meses fechado · 1 mês depois de aberto",
+    "prazo_validado": false,
+    "ingredientes": [
+      "abobrinha italiana",
+      "vinagre de álcool",
+      "água",
+      "sal sem iodo",
+      "açúcar",
+      "orégano seco",
+      "alho"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "feira gourmet",
+      "empório",
+      "restaurante"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-018",
+    "nome": "Quiabo em Conserva",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "500 ml"
+    },
+    "ardencia": null,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 12 meses fechado · 1 mês depois de aberto",
+    "prazo_validado": false,
+    "ingredientes": [
+      "quiabo pequeno",
+      "vinagre de álcool",
+      "água",
+      "sal sem iodo",
+      "açúcar",
+      "alho",
+      "pimenta dedo-de-moça"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "feira",
+      "empório",
+      "restaurante regional"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-019",
+    "nome": "Jiló em Conserva",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "500 ml"
+    },
+    "ardencia": null,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 12 meses fechado · 1 mês depois de aberto",
+    "prazo_validado": false,
+    "ingredientes": [
+      "jiló",
+      "vinagre de álcool",
+      "água",
+      "sal sem iodo",
+      "açúcar",
+      "alho",
+      "pimenta calabresa em flocos"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "feira",
+      "empório",
+      "restaurante regional"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-020",
+    "nome": "Rabanete em Conserva",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "300 ml"
+    },
+    "ardencia": null,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 12 meses fechado · 1 mês depois de aberto",
+    "prazo_validado": false,
+    "ingredientes": [
+      "rabanete",
+      "vinagre de álcool",
+      "água",
+      "sal sem iodo",
+      "açúcar",
+      "sementes de mostarda",
+      "louro"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "feira gourmet",
+      "empório",
+      "restaurante japonês"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-021",
+    "nome": "Repolho Roxo em Conserva",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "500 ml"
+    },
+    "ardencia": null,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 12 meses fechado · 1 mês depois de aberto",
+    "prazo_validado": false,
+    "ingredientes": [
+      "repolho roxo",
+      "vinagre de álcool",
+      "água",
+      "sal sem iodo",
+      "açúcar",
+      "sementes de cominho",
+      "cravos-da-índia"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "hamburgueria artesanal",
+      "feira",
+      "empório"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-022",
+    "nome": "Pimentão Colorido em Conserva",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "300 ml"
+    },
+    "ardencia": null,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 12 meses fechado · 1 mês depois de aberto",
+    "prazo_validado": false,
+    "ingredientes": [
+      "pimentão vermelho e amarelo",
+      "vinagre de álcool",
+      "água",
+      "sal sem iodo",
+      "açúcar",
+      "alho",
+      "orégano seco"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "empório",
+      "tábua de frios",
+      "feira gourmet"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-023",
+    "nome": "Milho Verde em Conserva",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "300 ml"
+    },
+    "ardencia": null,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 12 meses fechado · 1 mês depois de aberto",
+    "prazo_validado": false,
+    "ingredientes": [
+      "espigas de milho verde",
+      "vinagre de álcool",
+      "água",
+      "sal sem iodo",
+      "açúcar",
+      "louro"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "feira",
+      "empório",
+      "atacado para lanchonete"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-024",
+    "nome": "Ervilha Torta em Conserva",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "300 ml"
+    },
+    "ardencia": null,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 12 meses fechado · 1 mês depois de aberto",
+    "prazo_validado": false,
+    "ingredientes": [
+      "ervilha torta",
+      "vinagre de álcool",
+      "água",
+      "sal sem iodo",
+      "açúcar",
+      "alho",
+      "hortelã seca"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "feira gourmet",
+      "empório",
+      "restaurante"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-025",
+    "nome": "Aspargo em Conserva",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "500 ml"
+    },
+    "ardencia": null,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 12 meses fechado · 1 mês depois de aberto",
+    "prazo_validado": false,
+    "ingredientes": [
+      "aspargo verde",
+      "vinagre de vinho branco",
+      "água",
+      "sal sem iodo",
+      "açúcar",
+      "casca de limão",
+      "pimenta-do-reino em grãos"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "empório",
+      "restaurante",
+      "cesta de presente"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-026",
+    "nome": "Alcachofra em Conserva",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "300 ml"
+    },
+    "ardencia": null,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 12 meses fechado · 1 mês depois de aberto",
+    "prazo_validado": false,
+    "ingredientes": [
+      "alcachofras médias",
+      "limões",
+      "vinagre de vinho branco",
+      "água",
+      "sal sem iodo",
+      "louro",
+      "pimenta-do-reino em grãos"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "empório",
+      "restaurante",
+      "tábua de frios"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-027",
+    "nome": "Cebola Pérola em Conserva",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "300 ml"
+    },
+    "ardencia": null,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 12 meses fechado · 1 mês depois de aberto",
+    "prazo_validado": false,
+    "ingredientes": [
+      "cebola pérola",
+      "vinagre de álcool",
+      "água",
+      "sal sem iodo",
+      "açúcar",
+      "sementes de mostarda",
+      "louro"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "empório",
+      "tábua de frios",
+      "cesta de presente"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-028",
+    "nome": "Alho-poró em Conserva",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "300 ml"
+    },
+    "ardencia": null,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 12 meses fechado · 1 mês depois de aberto",
+    "prazo_validado": false,
+    "ingredientes": [
+      "alho-poró",
+      "vinagre de vinho branco",
+      "água",
+      "sal sem iodo",
+      "açúcar",
+      "tomilho seco",
+      "louro"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "empório",
+      "restaurante",
+      "feira gourmet"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-029",
+    "nome": "Tomate Cereja em Conserva",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "300 ml"
+    },
+    "ardencia": null,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 12 meses fechado · 1 mês depois de aberto",
+    "prazo_validado": false,
+    "ingredientes": [
+      "tomate cereja",
+      "vinagre de vinho branco",
+      "água",
+      "sal sem iodo",
+      "açúcar",
+      "manjericão seco",
+      "alho"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "empório",
+      "tábua de frios",
+      "restaurante"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-030",
+    "nome": "Picles de Berinjela em Cubos",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "500 ml"
+    },
+    "ardencia": null,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 12 meses fechado · 1 mês depois de aberto",
+    "prazo_validado": false,
+    "ingredientes": [
+      "berinjela",
+      "vinagre de álcool",
+      "água",
+      "sal sem iodo",
+      "açúcar",
+      "alho",
+      "orégano seco"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "feira",
+      "empório",
+      "tábua de frios"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-031",
+    "nome": "Batata Bolinha em Conserva",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "500 ml"
+    },
+    "ardencia": null,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 12 meses fechado · 1 mês depois de aberto",
+    "prazo_validado": false,
+    "ingredientes": [
+      "batata bolinha",
+      "vinagre de álcool",
+      "água",
+      "sal sem iodo",
+      "açúcar",
+      "alho",
+      "louro",
+      "alecrim seco"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "feira",
+      "empório",
+      "açougue"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-032",
+    "nome": "Palmito Pupunha em Conserva",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "500 ml"
+    },
+    "ardencia": null,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 6 meses fechado · 1 mês depois de aberto",
+    "prazo_validado": false,
+    "ingredientes": [
+      "palmito pupunha fresco",
+      "vinagre de álcool",
+      "limões",
+      "sal sem iodo",
+      "açúcar",
+      "louro"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "empório",
+      "restaurante",
+      "feira gourmet"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-033",
+    "nome": "Nabo em Conserva",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "300 ml"
+    },
+    "ardencia": null,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 12 meses fechado · 1 mês depois de aberto",
+    "prazo_validado": false,
+    "ingredientes": [
+      "nabo",
+      "vinagre de álcool",
+      "água",
+      "sal sem iodo",
+      "açúcar",
+      "gengibre fresco",
+      "louro"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "feira",
+      "empório",
+      "restaurante japonês"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-034",
+    "nome": "Pepino Agridoce",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "500 ml"
+    },
+    "ardencia": null,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 12 meses fechado · 1 mês depois de aberto",
+    "prazo_validado": false,
+    "ingredientes": [
+      "pepino japonês",
+      "vinagre de maçã",
+      "água",
+      "sal sem iodo",
+      "açúcar",
+      "sementes de mostarda",
+      "cúrcuma"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "hamburgueria",
+      "lanchonete",
+      "feira"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-035",
+    "nome": "Antepasto de Abobrinha",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "250 ml"
+    },
+    "ardencia": null,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "abobrinha italiana",
+      "vinagre de vinho branco",
+      "sal",
+      "alho desidratado",
+      "orégano seco",
+      "pimenta calabresa",
+      "azeite"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "queijaria",
+      "empório",
+      "tábua de frios"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-036",
+    "nome": "Antepasto de Pimentão Assado",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "250 ml"
+    },
+    "ardencia": null,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "pimentões vermelhos e amarelos",
+      "vinagre de vinho branco",
+      "sal",
+      "alho desidratado",
+      "manjericão seco",
+      "azeite"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "queijaria",
+      "empório",
+      "tábua de frios"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-037",
+    "nome": "Caponata",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "250 ml"
+    },
+    "ardencia": null,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "berinjela",
+      "tomate",
+      "cebola",
+      "azeitona verde",
+      "vinagre de vinho branco",
+      "açúcar",
+      "sal",
+      "azeite"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "empório",
+      "tábua de frios",
+      "cesta de presente"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-038",
+    "nome": "Antepasto de Champignon",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "250 ml"
+    },
+    "ardencia": null,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "champignon fresco",
+      "vinagre de vinho branco",
+      "sal",
+      "alho desidratado",
+      "tomilho seco",
+      "salsa desidratada",
+      "azeite"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "queijaria",
+      "empório",
+      "restaurante"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-039",
+    "nome": "Antepasto de Palmito",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "250 ml"
+    },
+    "ardencia": null,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "palmito pupunha",
+      "suco de limão",
+      "vinagre de vinho branco",
+      "sal",
+      "alho desidratado",
+      "salsa desidratada",
+      "azeite"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "empório",
+      "restaurante",
+      "tábua de frios"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-040",
+    "nome": "Antepasto de Alcachofra",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "250 ml"
+    },
+    "ardencia": null,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "da alcachofra em conserva",
+      "vinagre de vinho branco",
+      "alho desidratado",
+      "orégano seco",
+      "pimenta calabresa",
+      "raspas de limão",
+      "azeite"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "queijaria",
+      "empório",
+      "tábua de frios"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-041",
+    "nome": "Antepasto de Cogumelos Mistos",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "250 ml"
+    },
+    "ardencia": null,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "champignon",
+      "shimeji",
+      "shiitake",
+      "vinagre de vinho tinto",
+      "sal",
+      "alho desidratado",
+      "alecrim seco",
+      "azeite"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "empório",
+      "restaurante",
+      "tábua de frios"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-042",
+    "nome": "Antepasto de Cenoura com Cominho",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "250 ml"
+    },
+    "ardencia": null,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "cenoura",
+      "vinagre branco",
+      "água",
+      "sal",
+      "açúcar",
+      "sementes de cominho",
+      "alho desidratado"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "feira gourmet",
+      "empório",
+      "cesta de presente"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-043",
+    "nome": "Antepasto de Couve-flor ao Curry",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "250 ml"
+    },
+    "ardencia": null,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "couve-flor",
+      "vinagre branco",
+      "água",
+      "sal",
+      "açúcar",
+      "curry em pó",
+      "azeite"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "empório",
+      "feira gourmet",
+      "cesta de presente"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-044",
+    "nome": "Antepasto de Abóbora Agridoce",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "250 ml"
+    },
+    "ardencia": null,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "abóbora cabotiá",
+      "vinagre de maçã",
+      "água",
+      "sal",
+      "açúcar mascavo",
+      "pau de canela",
+      "cravos-da-índia"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "empório",
+      "feira gourmet",
+      "cesta sazonal"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-045",
+    "nome": "Antepasto de Brócolis com Alho",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "250 ml"
+    },
+    "ardencia": null,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "brócolis ninja",
+      "vinagre de vinho branco",
+      "sal",
+      "alho desidratado",
+      "pimenta calabresa",
+      "azeite"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "queijaria",
+      "empório",
+      "restaurante"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-046",
+    "nome": "Antepasto de Vagem com Tomate",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "250 ml"
+    },
+    "ardencia": null,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "vagem",
+      "tomate",
+      "vinagre branco",
+      "água",
+      "sal",
+      "açúcar",
+      "alho desidratado",
+      "orégano seco"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "feira",
+      "empório",
+      "cesta de presente"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-047",
+    "nome": "Pasta de Tomate Seco",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "150 ml"
+    },
+    "ardencia": null,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "tomate seco",
+      "água morna",
+      "vinagre de vinho branco",
+      "alho desidratado",
+      "orégano seco",
+      "sal",
+      "azeite"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "queijaria",
+      "empório",
+      "tábua de frios"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-048",
+    "nome": "Pasta de Azeitona Preta",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "150 ml"
+    },
+    "ardencia": null,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "azeitona preta",
+      "alho desidratado",
+      "tomilho seco",
+      "alcaparras",
+      "vinagre de vinho tinto",
+      "azeite"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "queijaria",
+      "empório",
+      "tábua de frios"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-049",
+    "nome": "Pasta de Azeitona Verde com Amêndoas",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "150 ml"
+    },
+    "ardencia": null,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "azeitona verde",
+      "amêndoas",
+      "alho desidratado",
+      "raspas de limão",
+      "vinagre de vinho branco",
+      "azeite"
+    ],
+    "alergenos_sugeridos": [
+      "castanhas"
+    ],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "queijaria",
+      "empório",
+      "cesta de presente"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-050",
+    "nome": "Patê de Alho Assado",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "150 ml"
+    },
+    "ardencia": null,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "alho",
+      "vinagre de vinho branco",
+      "sal",
+      "tomilho seco",
+      "azeite"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "queijaria",
+      "empório",
+      "restaurante"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-051",
+    "nome": "Pasta de Pimentão Vermelho",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "150 ml"
+    },
+    "ardencia": null,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "pimentão vermelho",
+      "alho desidratado",
+      "páprica defumada",
+      "sal",
+      "vinagre de vinho branco",
+      "azeite"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "queijaria",
+      "empório",
+      "tábua de frios"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-052",
+    "nome": "Pasta de Berinjela Defumada",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "150 ml"
+    },
+    "ardencia": null,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "berinjela",
+      "alho desidratado",
+      "suco de limão",
+      "vinagre de vinho branco",
+      "sal",
+      "cominho",
+      "azeite"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "queijaria",
+      "empório",
+      "restaurante"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-053",
+    "nome": "Pasta de Grão-de-bico com Páprica",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "150 ml"
+    },
+    "ardencia": null,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "grão-de-bico seco",
+      "bicarbonato",
+      "alho desidratado",
+      "suco de limões",
+      "tahine",
+      "sal",
+      "páprica defumada",
+      "azeite"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "empório",
+      "restaurante",
+      "encomenda"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-054",
+    "nome": "Pasta de Castanha-de-caju com Ervas",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "150 ml"
+    },
+    "ardencia": null,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "castanha-de-caju",
+      "alho desidratado",
+      "suco de limão",
+      "sal",
+      "salsa desidratada",
+      "cebolinha desidratada",
+      "azeite",
+      "água gelada"
+    ],
+    "alergenos_sugeridos": [
+      "castanhas"
+    ],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "empório",
+      "restaurante vegano",
+      "encomenda"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-055",
+    "nome": "Azeite de Alho Desidratado",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "250 ml"
+    },
+    "ardencia": null,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 6 meses fechado · 3 meses depois de aberto",
+    "prazo_validado": false,
+    "ingredientes": [
+      "azeite de oliva",
+      "alho desidratado",
+      "louro seca",
+      "pimenta-do-reino em grãos"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "empório",
+      "cesta de presente",
+      "feira gourmet"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-056",
+    "nome": "Azeite de Ervas Finas",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "250 ml"
+    },
+    "ardencia": null,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 6 meses fechado · 3 meses depois de aberto",
+    "prazo_validado": false,
+    "ingredientes": [
+      "azeite de oliva",
+      "tomilho seco",
+      "manjericão seco",
+      "orégano seco",
+      "sálvia seca"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "empório",
+      "cesta de presente",
+      "queijaria"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-057",
+    "nome": "Azeite de Pimenta Calabresa",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "250 ml"
+    },
+    "ardencia": null,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 6 meses fechado · 3 meses depois de aberto",
+    "prazo_validado": false,
+    "ingredientes": [
+      "azeite de oliva",
+      "pimenta calabresa em flocos",
+      "páprica doce",
+      "louro seca"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "pizzaria",
+      "empório",
+      "feira gourmet"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-058",
+    "nome": "Azeite de Alecrim e Limão",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "250 ml"
+    },
+    "ardencia": null,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 6 meses fechado · 3 meses depois de aberto",
+    "prazo_validado": false,
+    "ingredientes": [
+      "azeite de oliva",
+      "alecrim seco",
+      "raspas de limões sicilianos",
+      "pimenta-do-reino em grãos"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "empório",
+      "cesta de presente",
+      "queijaria"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-059",
+    "nome": "Azeite de Páprica Defumada",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "250 ml"
+    },
+    "ardencia": null,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 6 meses fechado · 3 meses depois de aberto",
+    "prazo_validado": false,
+    "ingredientes": [
+      "azeite de oliva",
+      "páprica defumada",
+      "alho desidratado em pó",
+      "orégano seco"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "churrascaria",
+      "empório",
+      "feira gourmet"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-060",
+    "nome": "Azeite de Cogumelo Seco",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "250 ml"
+    },
+    "ardencia": null,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 6 meses fechado · 3 meses depois de aberto",
+    "prazo_validado": false,
+    "ingredientes": [
+      "azeite de oliva",
+      "cogumelo seco",
+      "alho desidratado",
+      "tomilho seco",
+      "pimenta-do-reino em grãos"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "restaurante",
+      "empório",
+      "cesta de presente"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-061",
+    "nome": "Alho Confitado",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "250 ml"
+    },
+    "ardencia": null,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · validade: 3 semanas na geladeira",
+    "prazo_validado": false,
+    "ingredientes": [
+      "dentes de alho",
+      "azeite de oliva",
+      "tomilho seco",
+      "louro",
+      "pimenta-do-reino em grãos"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "restaurante",
+      "queijaria",
+      "encomenda"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-062",
+    "nome": "Tomate Cereja Confitado",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "250 ml"
+    },
+    "ardencia": null,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · validade: 3 semanas na geladeira",
+    "prazo_validado": false,
+    "ingredientes": [
+      "tomate cereja",
+      "azeite de oliva",
+      "alho",
+      "açúcar",
+      "sal sem iodo",
+      "tomilho seco"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "queijaria",
+      "restaurante",
+      "tábua de frios"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-063",
+    "nome": "Chimichurri em Óleo",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "150 ml"
+    },
+    "ardencia": null,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · validade: 2 semanas na geladeira",
+    "prazo_validado": false,
+    "ingredientes": [
+      "salsa fresca",
+      "orégano fresco",
+      "alho",
+      "pimenta calabresa em flocos",
+      "vinagre de vinho tinto",
+      "sal sem iodo",
+      "azeite"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "açougue",
+      "churrascaria",
+      "feira"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-064",
+    "nome": "Queijo em Azeite",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "250 ml"
+    },
+    "ardencia": null,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · validade: 2 semanas na geladeira",
+    "prazo_validado": false,
+    "ingredientes": [
+      "queijo meia-cura ou coalho",
+      "azeite de oliva",
+      "orégano seco",
+      "pimenta calabresa em flocos",
+      "alecrim seco",
+      "pimenta-do-reino em grãos"
+    ],
+    "alergenos_sugeridos": [
+      "leite"
+    ],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "queijaria",
+      "empório",
+      "encomenda"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-065",
+    "nome": "Ervas Frescas em Azeite",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "250 ml"
+    },
+    "ardencia": null,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · validade: 2 semanas na geladeira",
+    "prazo_validado": false,
+    "ingredientes": [
+      "alecrim fresco",
+      "tomilho fresco",
+      "sálvia fresca",
+      "casca de limão",
+      "azeite de oliva"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "restaurante",
+      "empório",
+      "encomenda"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-066",
+    "nome": "Tomate Seco com Queijo em Azeite",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "250 ml"
+    },
+    "ardencia": null,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · validade: 2 semanas na geladeira",
+    "prazo_validado": false,
+    "ingredientes": [
+      "tomate seco",
+      "queijo meia-cura",
+      "azeite de oliva",
+      "alho desidratado",
+      "orégano seco",
+      "manjericão seco"
+    ],
+    "alergenos_sugeridos": [
+      "leite"
+    ],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "queijaria",
+      "empório",
+      "tábua de frios"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-067",
+    "nome": "Alho Desidratado",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "pote",
+      "tamanho": "100 g"
+    },
+    "ardencia": null,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 12 meses",
+    "prazo_validado": false,
+    "ingredientes": [
+      "dentes de alho"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "empório",
+      "feira",
+      "insumo da sua própria produção"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-068",
+    "nome": "Cebola Desidratada",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "pote",
+      "tamanho": "100 g"
+    },
+    "ardencia": null,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 12 meses",
+    "prazo_validado": false,
+    "ingredientes": [
+      "cebola branca"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "empório",
+      "feira",
+      "insumo da sua própria produção"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-069",
+    "nome": "Tomate em Pó",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "pote",
+      "tamanho": "80 g"
+    },
+    "ardencia": null,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 6 meses",
+    "prazo_validado": false,
+    "ingredientes": [
+      "tomate"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "empório",
+      "restaurante",
+      "feira gourmet"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-070",
+    "nome": "Raspas de Limão Desidratadas",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "pote",
+      "tamanho": "50 g"
+    },
+    "ardencia": null,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 6 meses",
+    "prazo_validado": false,
+    "ingredientes": [
+      "limões sicilianos"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "confeitaria",
+      "empório",
+      "cesta de presente"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-071",
+    "nome": "Sal de Ervas",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "pote",
+      "tamanho": "150 g"
+    },
+    "ardencia": null,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 12 meses",
+    "prazo_validado": false,
+    "ingredientes": [
+      "sal grosso sem iodo",
+      "alecrim seco",
+      "tomilho seco",
+      "orégano seco",
+      "salsa desidratada"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "empório",
+      "churrascaria",
+      "cesta de presente"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-072",
+    "nome": "Sal de Alho",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "pote",
+      "tamanho": "150 g"
+    },
+    "ardencia": null,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 12 meses",
+    "prazo_validado": false,
+    "ingredientes": [
+      "sal grosso sem iodo",
+      "alho desidratado",
+      "arroz",
+      "pimenta-do-reino em grãos"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "empório",
+      "churrascaria",
+      "feira"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-073",
+    "nome": "Sal de Limão",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "pote",
+      "tamanho": "150 g"
+    },
+    "ardencia": null,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 12 meses",
+    "prazo_validado": false,
+    "ingredientes": [
+      "sal grosso sem iodo",
+      "raspas frescas de limões sicilianos",
+      "pimenta-do-reino em grãos"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "peixaria",
+      "empório",
+      "cesta de presente"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-074",
+    "nome": "Chimichurri Seco",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "pote",
+      "tamanho": "100 g"
+    },
+    "ardencia": null,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 6 meses",
+    "prazo_validado": false,
+    "ingredientes": [
+      "salsa desidratada",
+      "orégano seco",
+      "alho desidratado",
+      "pimenta calabresa em flocos",
+      "sal sem iodo",
+      "pimenta-do-reino moída"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "açougue",
+      "churrascaria",
+      "empório"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-075",
+    "nome": "Tempero Baiano",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "pote",
+      "tamanho": "100 g"
+    },
+    "ardencia": null,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 6 meses",
+    "prazo_validado": false,
+    "ingredientes": [
+      "coentro em pó",
+      "cominho em pó",
+      "páprica doce",
+      "alho desidratado em pó",
+      "cebola desidratada em pó",
+      "orégano seco",
+      "sal sem iodo"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "feira",
+      "empório",
+      "açougue"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-076",
+    "nome": "Mistura de Ervas para Carnes",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "pote",
+      "tamanho": "100 g"
+    },
+    "ardencia": null,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 6 meses",
+    "prazo_validado": false,
+    "ingredientes": [
+      "alecrim seco",
+      "tomilho seco",
+      "sálvia seca",
+      "louro triturado",
+      "alho desidratado",
+      "pimenta-do-reino em grãos"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "açougue",
+      "churrascaria",
+      "cesta de presente"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-077",
+    "nome": "Chutney de Manga",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "470 ml"
+    },
+    "ardencia": null,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa após processamento correto",
+    "prazo_validado": false,
+    "ingredientes": [
+      "manga verde",
+      "cebola",
+      "gengibre fresco",
+      "alho",
+      "açúcar",
+      "vinagre branco",
+      "uvas-passas douradas",
+      "sal",
+      "chili em pó"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "queijaria",
+      "empório",
+      "cesta de presente"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-078",
+    "nome": "Chutney de Tomate",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "250 ml"
+    },
+    "ardencia": null,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "tomate",
+      "vinagre de vinho tinto",
+      "açúcar mascavo",
+      "cebola",
+      "alho desidratado",
+      "sal",
+      "cominho",
+      "pau de canela"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "queijaria",
+      "açougue",
+      "empório"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-079",
+    "nome": "Chutney de Maçã com Passas",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "470 ml"
+    },
+    "ardencia": null,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa após processamento correto",
+    "prazo_validado": false,
+    "ingredientes": [
+      "maçãs ácidas",
+      "cebola",
+      "pimentão vermelho",
+      "uvas-passas douradas",
+      "açúcar mascavo",
+      "vinagre de maçã",
+      "gengibre em pó",
+      "sementes de mostarda",
+      "sal"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "queijaria",
+      "empório",
+      "cesta de presente"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-080",
+    "nome": "Chutney de Abacaxi",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "250 ml"
+    },
+    "ardencia": null,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "abacaxi grande",
+      "vinagre de maçã",
+      "açúcar mascavo",
+      "cebola roxa",
+      "gengibre",
+      "sal",
+      "pimenta calabresa"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "queijaria",
+      "churrascaria",
+      "empório"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-081",
+    "nome": "Chutney de Cebola",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "250 ml"
+    },
+    "ardencia": null,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "cebola roxa",
+      "vinagre de vinho tinto",
+      "açúcar mascavo",
+      "sal",
+      "louro",
+      "tomilho seco",
+      "pimenta-do-reino"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "queijaria",
+      "açougue",
+      "hamburgueria artesanal"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-082",
+    "nome": "Relish de Pepino",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "470 ml"
+    },
+    "ardencia": null,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa após processamento correto",
+    "prazo_validado": false,
+    "ingredientes": [
+      "pepino",
+      "pimentão vermelho",
+      "cebola",
+      "sal",
+      "vinagre de maçã",
+      "açúcar",
+      "sementes de mostarda",
+      "endro fresco",
+      "alho em pó",
+      "água e gelo"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "hamburgueria",
+      "lanchonete",
+      "feira"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-083",
+    "nome": "Relish de Milho",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "470 ml"
+    },
+    "ardencia": null,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa após processamento correto",
+    "prazo_validado": false,
+    "ingredientes": [
+      "milho verde",
+      "pimentão vermelho",
+      "pimentão verde",
+      "salsão",
+      "cebola",
+      "açúcar",
+      "vinagre",
+      "sal",
+      "mostarda seca"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "churrascaria",
+      "feira",
+      "empório"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-084",
+    "nome": "Pêssego em Calda",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": null,
+      "tamanho": null
+    },
+    "ardencia": null,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa após processamento correto",
+    "prazo_validado": false,
+    "ingredientes": [
+      "pêssegos amarelos",
+      "água",
+      "açúcar",
+      "ácido ascórbico"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "empório",
+      "confeitaria",
+      "cesta de presente"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-085",
+    "nome": "Figo em Calda",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": null,
+      "tamanho": null
+    },
+    "ardencia": null,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa após processamento correto",
+    "prazo_validado": false,
+    "ingredientes": [
+      "figos e",
+      "água",
+      "açúcar",
+      "suco de limão industrializado ou ácido cítrico na quantidade prevista pelo método"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "queijaria",
+      "empório",
+      "cesta de presente"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-086",
+    "nome": "Abacaxi em Calda com Especiarias",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": null,
+      "tamanho": null
+    },
+    "ardencia": null,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa após processamento correto",
+    "prazo_validado": false,
+    "ingredientes": [
+      "abacaxi",
+      "água",
+      "açúcar",
+      "canela",
+      "cravo-da-índia"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "empório",
+      "confeitaria",
+      "cesta de presente"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-087",
+    "nome": "Pera em Calda de Vinho",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "500 ml"
+    },
+    "ardencia": null,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "peras",
+      "vinho tinto seco",
+      "água",
+      "açúcar",
+      "suco de limão",
+      "pau de canela",
+      "cravos-da-índia"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": true,
+    "canais_sugeridos": [
+      "empório",
+      "restaurante",
+      "cesta de presente"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-088",
+    "nome": "Ameixa em Conserva Agridoce",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "300 ml"
+    },
+    "ardencia": null,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "ameixas",
+      "vinagre de vinho tinto",
+      "água",
+      "açúcar",
+      "sal",
+      "pau de canela",
+      "cravos-da-índia",
+      "anis-estrelado"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "queijaria",
+      "açougue",
+      "empório"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-089",
+    "nome": "Laranja em Calda",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "300 ml"
+    },
+    "ardencia": null,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "laranjas-pera",
+      "água",
+      "açúcar",
+      "suco de limão",
+      "pau de canela"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "confeitaria",
+      "empório",
+      "cesta de presente"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-090",
+    "nome": "Manga Agridoce em Conserva",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "300 ml"
+    },
+    "ardencia": null,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "manga",
+      "vinagre de maçã",
+      "água",
+      "açúcar",
+      "sal",
+      "gengibre",
+      "pimenta calabresa"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "queijaria",
+      "empório",
+      "feira gourmet"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-091",
+    "nome": "Uva em Conserva Agridoce",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "300 ml"
+    },
+    "ardencia": null,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "uvas",
+      "vinagre de vinho branco",
+      "água",
+      "açúcar",
+      "sal",
+      "pau de canela",
+      "pimenta-do-reino em grãos"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "queijaria",
+      "tábua de frios",
+      "cesta de presente"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-092",
+    "nome": "Cebola Caramelizada em Conserva",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "250 ml"
+    },
+    "ardencia": null,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "cebola",
+      "azeite",
+      "açúcar mascavo",
+      "vinagre de vinho tinto",
+      "sal",
+      "louro"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "hamburgueria artesanal",
+      "queijaria",
+      "empório"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-093",
+    "nome": "Beterraba Agridoce com Laranja",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "300 ml"
+    },
+    "ardencia": null,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "beterraba",
+      "vinagre de maçã",
+      "água",
+      "açúcar",
+      "sal",
+      "suco de laranjas",
+      "raspas de laranja",
+      "cravos-da-índia"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "empório",
+      "feira gourmet",
+      "cesta de presente"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-094",
+    "nome": "Repolho Agridoce",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "500 ml"
+    },
+    "ardencia": null,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "repolho branco",
+      "vinagre branco",
+      "água",
+      "açúcar",
+      "sal",
+      "sementes de cominho",
+      "cenoura"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "feira",
+      "empório",
+      "açougue"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-095",
+    "nome": "Cenoura Agridoce com Gengibre",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "300 ml"
+    },
+    "ardencia": null,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "cenoura",
+      "vinagre de maçã",
+      "água",
+      "açúcar",
+      "sal",
+      "gengibre",
+      "sementes de mostarda"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "empório",
+      "restaurante oriental",
+      "feira gourmet"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-096",
+    "nome": "Picles de Manga Verde",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "300 ml"
+    },
+    "ardencia": null,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "manga bem verde",
+      "vinagre branco",
+      "água",
+      "açúcar",
+      "sal",
+      "sementes de mostarda",
+      "cúrcuma",
+      "pimenta dedo-de-moça"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "feira",
+      "empório",
+      "restaurante regional"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-097",
+    "nome": "Casca de Melancia em Conserva",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "470 ml"
+    },
+    "ardencia": null,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa após processamento correto",
+    "prazo_validado": false,
+    "ingredientes": [
+      "casca de melancia",
+      "sal",
+      "água e gelo",
+      "açúcar",
+      "vinagre branco",
+      "água",
+      "cravos-da-índia",
+      "canela em pau",
+      "limão"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "feira",
+      "empório",
+      "cesta de presente"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-098",
+    "nome": "Gengibre em Conserva",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "150 ml"
+    },
+    "ardencia": null,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "gengibre",
+      "vinagre de arroz ou maçã",
+      "açúcar",
+      "sal",
+      "pequena fatia de beterraba"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "restaurante japonês",
+      "empório",
+      "feira gourmet"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-099",
+    "nome": "Limão Siciliano Curtido no Sal",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "500 ml"
+    },
+    "ardencia": null,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "limões sicilianos",
+      "sal grosso",
+      "suco de limões",
+      "louro",
+      "pimenta-do-reino em grãos"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "restaurante",
+      "empório",
+      "cesta gourmet"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CON-100",
+    "nome": "Tomate Verde em Conserva",
+    "linha": "Conservas",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": null,
+      "tamanho": null
+    },
+    "ardencia": null,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa após processamento correto",
+    "prazo_validado": false,
+    "ingredientes": [
+      "tomates verdes",
+      "cebola",
+      "sal",
+      "açúcar mascavo",
+      "vinagre branco",
+      "sementes de mostarda",
+      "pimenta-da-jamaica",
+      "sementes de salsão",
+      "cravos-da-índia"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "feira",
+      "empório",
+      "restaurante regional"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "PIM-001",
+    "nome": "Biquinho em Conserva",
+    "linha": "Conservas de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "250 ml"
+    },
+    "ardencia": 1,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "pimenta biquinho",
+      "vinagre branco",
+      "água",
+      "sal",
+      "açúcar",
+      "alho desidratado"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "empório",
+      "queijaria",
+      "cesta de presente"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "PIM-002",
+    "nome": "Dedo-de-moça em Conserva",
+    "linha": "Conservas de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "250 ml"
+    },
+    "ardencia": 2,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "pimenta dedo-de-moça",
+      "vinagre branco",
+      "água",
+      "sal",
+      "açúcar",
+      "louro"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "feira",
+      "empório",
+      "açougue"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "PIM-003",
+    "nome": "Malagueta em Conserva",
+    "linha": "Conservas de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "150 ml"
+    },
+    "ardencia": 4,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "pimenta malagueta",
+      "vinagre branco",
+      "água",
+      "sal",
+      "alho desidratado",
+      "louro"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "feira",
+      "boteco",
+      "empório"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "PIM-004",
+    "nome": "Mix Colorido de Pimentas",
+    "linha": "Conservas de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "300 ml"
+    },
+    "ardencia": 2,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "biquinho vermelha",
+      "bode amarela",
+      "dedo-de-moça",
+      "pimenta verde",
+      "vinagre branco",
+      "água",
+      "sal",
+      "açúcar"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "empório",
+      "feira gourmet",
+      "cesta de presente"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "PIM-005",
+    "nome": "Cambuci em Conserva",
+    "linha": "Conservas de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "300 ml"
+    },
+    "ardencia": 1,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "pimenta cambuci",
+      "vinagre branco",
+      "água",
+      "sal",
+      "açúcar",
+      "tomilho seco"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "empório",
+      "feira gourmet",
+      "restaurante"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "PIM-006",
+    "nome": "Pimenta de Bode em Conserva",
+    "linha": "Conservas de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "250 ml"
+    },
+    "ardencia": 3,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "pimenta de bode",
+      "vinagre branco",
+      "água",
+      "sal",
+      "açúcar",
+      "alho desidratado"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "feira",
+      "empório",
+      "restaurante regional"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "PIM-007",
+    "nome": "Cumari em Conserva",
+    "linha": "Conservas de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "150 ml"
+    },
+    "ardencia": 4,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "pimenta cumari",
+      "vinagre branco",
+      "água",
+      "sal",
+      "alho desidratado",
+      "louro"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "feira",
+      "empório",
+      "restaurante regional"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "PIM-008",
+    "nome": "Pimenta-de-cheiro em Conserva",
+    "linha": "Conservas de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "250 ml"
+    },
+    "ardencia": 1,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "pimenta-de-cheiro",
+      "vinagre branco",
+      "água",
+      "sal",
+      "açúcar",
+      "louro"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "empório",
+      "feira",
+      "restaurante regional"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "PIM-009",
+    "nome": "Pimenta Calabresa Fresca em Conserva",
+    "linha": "Conservas de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "300 ml"
+    },
+    "ardencia": 2,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "pimenta calabresa fresca",
+      "vinagre branco",
+      "água",
+      "sal",
+      "açúcar",
+      "alho desidratado"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "pizzaria",
+      "feira",
+      "empório"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "PIM-010",
+    "nome": "Murupi em Conserva",
+    "linha": "Conservas de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "150 ml"
+    },
+    "ardencia": 5,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "pimenta murupi",
+      "vinagre branco",
+      "água",
+      "sal",
+      "alho desidratado",
+      "louro"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "feira",
+      "empório",
+      "restaurante regional"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "PIM-011",
+    "nome": "Olho-de-peixe em Conserva",
+    "linha": "Conservas de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "150 ml"
+    },
+    "ardencia": 4,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "pimenta olho-de-peixe",
+      "vinagre branco",
+      "água",
+      "sal",
+      "açúcar",
+      "alho desidratado"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "feira",
+      "boteco",
+      "empório"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "PIM-012",
+    "nome": "Pimenta Verde em Conserva",
+    "linha": "Conservas de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "250 ml"
+    },
+    "ardencia": 2,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "dedo-de-moça verde",
+      "vinagre branco",
+      "água",
+      "sal",
+      "açúcar",
+      "tomilho seco",
+      "alho desidratado"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "feira gourmet",
+      "empório",
+      "restaurante"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "PIM-013",
+    "nome": "Pimenta com Alho",
+    "linha": "Conservas de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "250 ml"
+    },
+    "ardencia": 2,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "pimenta dedo-de-moça",
+      "alho",
+      "vinagre branco",
+      "água",
+      "sal",
+      "açúcar",
+      "louro"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "feira",
+      "açougue",
+      "empório"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "PIM-014",
+    "nome": "Pimenta com Cebola Roxa",
+    "linha": "Conservas de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "300 ml"
+    },
+    "ardencia": 2,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "dedo-de-moça",
+      "cebola roxa",
+      "vinagre branco",
+      "água",
+      "sal",
+      "açúcar",
+      "orégano seco"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "hamburgueria",
+      "feira",
+      "empório"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "PIM-015",
+    "nome": "Pimenta com Cenoura",
+    "linha": "Conservas de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "300 ml"
+    },
+    "ardencia": 1,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "pimenta biquinho",
+      "cenoura",
+      "vinagre branco",
+      "água",
+      "sal",
+      "açúcar",
+      "sementes de mostarda"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "feira",
+      "empório",
+      "cesta de presente"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "PIM-016",
+    "nome": "Pimenta com Couve-flor",
+    "linha": "Conservas de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "300 ml"
+    },
+    "ardencia": 2,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "dedo-de-moça",
+      "couve-flor",
+      "vinagre branco",
+      "água",
+      "sal",
+      "açúcar",
+      "cúrcuma"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "feira",
+      "empório",
+      "restaurante"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "PIM-017",
+    "nome": "Pimenta com Azeitona",
+    "linha": "Conservas de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "250 ml"
+    },
+    "ardencia": 2,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "pimenta biquinho",
+      "azeitona verde",
+      "vinagre de vinho branco",
+      "água",
+      "sal",
+      "açúcar",
+      "alecrim seco"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "empório",
+      "tábua de frios",
+      "queijaria"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "PIM-018",
+    "nome": "Pimenta com Ervas",
+    "linha": "Conservas de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "250 ml"
+    },
+    "ardencia": 2,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "dedo-de-moça",
+      "vinagre de vinho branco",
+      "água",
+      "sal",
+      "açúcar",
+      "alecrim seco",
+      "tomilho seco",
+      "louro"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "empório",
+      "cesta de presente",
+      "queijaria"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "PIM-019",
+    "nome": "Pimenta com Limão",
+    "linha": "Conservas de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "250 ml"
+    },
+    "ardencia": 3,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "pimenta de bode",
+      "vinagre branco",
+      "água",
+      "sal",
+      "açúcar",
+      "tiras finas de casca amarela de limão",
+      "louro"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "peixaria",
+      "empório",
+      "feira gourmet"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "PIM-020",
+    "nome": "Pimenta com Gengibre",
+    "linha": "Conservas de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "250 ml"
+    },
+    "ardencia": 3,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "dedo-de-moça",
+      "gengibre",
+      "vinagre de maçã",
+      "água",
+      "sal",
+      "açúcar",
+      "sementes de coentro"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "restaurante oriental",
+      "empório",
+      "feira gourmet"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "PIM-021",
+    "nome": "Pimenta com Pepino",
+    "linha": "Conservas de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "300 ml"
+    },
+    "ardencia": 1,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "pimenta biquinho",
+      "pepino",
+      "vinagre branco",
+      "água",
+      "sal",
+      "açúcar",
+      "endro seco"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "hamburgueria",
+      "lanchonete",
+      "feira"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "PIM-022",
+    "nome": "Pimenta com Tomate-cereja",
+    "linha": "Conservas de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "300 ml"
+    },
+    "ardencia": 2,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "dedo-de-moça",
+      "tomate-cereja",
+      "vinagre de vinho branco",
+      "água",
+      "sal",
+      "açúcar",
+      "manjericão seco"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "empório",
+      "restaurante",
+      "tábua de frios"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "PIM-023",
+    "nome": "Pimenta Agridoce",
+    "linha": "Conservas de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "250 ml"
+    },
+    "ardencia": 2,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "pimenta biquinho",
+      "vinagre de maçã",
+      "água",
+      "açúcar",
+      "sal",
+      "pau de canela",
+      "cravos-da-índia"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "queijaria",
+      "empório",
+      "cesta de presente"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "PIM-024",
+    "nome": "Pimenta com Mel",
+    "linha": "Conservas de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "200 ml"
+    },
+    "ardencia": 2,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "pimenta biquinho",
+      "vinagre de maçã",
+      "água",
+      "mel",
+      "sal",
+      "alecrim seco"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "queijaria",
+      "empório",
+      "cesta de presente"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "PIM-025",
+    "nome": "Pimenta com Melado",
+    "linha": "Conservas de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "150 ml"
+    },
+    "ardencia": 3,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "dedo-de-moça",
+      "vinagre de maçã",
+      "água",
+      "melado",
+      "sal",
+      "pimenta-do-reino em grãos"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "queijaria",
+      "açougue",
+      "feira gourmet"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "PIM-026",
+    "nome": "Pimenta Recheada com Queijo",
+    "linha": "Conservas de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "200 ml"
+    },
+    "ardencia": 1,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · consumir em até 3 dias",
+    "prazo_validado": false,
+    "ingredientes": [
+      "pimenta biquinho grande",
+      "queijo meia-cura",
+      "vinagre e água",
+      "sal",
+      "orégano seco",
+      "azeite"
+    ],
+    "alergenos_sugeridos": [
+      "leite"
+    ],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "queijaria",
+      "empório",
+      "encomenda"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "PIM-027",
+    "nome": "Pimenta Recheada com Atum",
+    "linha": "Conservas de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "200 ml"
+    },
+    "ardencia": 1,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · consumir em até 3 dias",
+    "prazo_validado": false,
+    "ingredientes": [
+      "pimenta biquinho grande",
+      "atum",
+      "maionese",
+      "vinagre e água",
+      "sal"
+    ],
+    "alergenos_sugeridos": [
+      "ovos",
+      "peixe"
+    ],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "encomenda",
+      "buffet",
+      "evento"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "PIM-028",
+    "nome": "Pimenta Recheada com Pasta de Castanha",
+    "linha": "Conservas de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "200 ml"
+    },
+    "ardencia": 1,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · consumir em até 3 dias",
+    "prazo_validado": false,
+    "ingredientes": [
+      "pimenta biquinho grande",
+      "pasta de castanha-de-caju",
+      "vinagre e água",
+      "sal",
+      "cebolinha desidratada"
+    ],
+    "alergenos_sugeridos": [
+      "castanhas"
+    ],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "restaurante vegano",
+      "empório",
+      "encomenda"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "PIM-029",
+    "nome": "Pimenta Defumada em Conserva",
+    "linha": "Conservas de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "200 ml"
+    },
+    "ardencia": 3,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "dedo-de-moça",
+      "vinagre branco",
+      "água",
+      "sal",
+      "açúcar",
+      "alho desidratado",
+      "páprica defumada"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "churrascaria",
+      "açougue",
+      "empório"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "PIM-030",
+    "nome": "Pimenta Curtida com Cachaça",
+    "linha": "Conservas de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "200 ml"
+    },
+    "ardencia": 3,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "malagueta",
+      "vinagre branco",
+      "água",
+      "cachaça",
+      "sal",
+      "açúcar",
+      "alho desidratado"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": true,
+    "canais_sugeridos": [
+      "boteco",
+      "feira",
+      "empório"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "PIM-031",
+    "nome": "Pimenta em Conserva de Vinho Tinto",
+    "linha": "Conservas de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "200 ml"
+    },
+    "ardencia": 2,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "dedo-de-moça vermelha",
+      "vinagre de vinho tinto",
+      "vinho tinto seco",
+      "água",
+      "sal",
+      "açúcar",
+      "louro"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": true,
+    "canais_sugeridos": [
+      "empório",
+      "restaurante",
+      "cesta de presente"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "PIM-032",
+    "nome": "Pimenta com Abacaxi Agridoce",
+    "linha": "Conservas de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "250 ml"
+    },
+    "ardencia": 2,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "dedo-de-moça",
+      "abacaxi",
+      "vinagre de maçã",
+      "água",
+      "açúcar",
+      "sal",
+      "gengibre"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "churrascaria",
+      "empório",
+      "feira gourmet"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "PIM-033",
+    "nome": "Pimenta Caramelizada em Mascavo",
+    "linha": "Conservas de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "150 ml"
+    },
+    "ardencia": 3,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "dedo-de-moça",
+      "açúcar mascavo",
+      "vinagre de maçã",
+      "água",
+      "sal",
+      "canela",
+      "cravo"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "queijaria",
+      "churrascaria",
+      "cesta de presente"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "PIM-034",
+    "nome": "Pimenta Fermentada",
+    "linha": "Conservas de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "250 ml"
+    },
+    "ardencia": 3,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "dedo-de-moça",
+      "água filtrada",
+      "sal sem iodo",
+      "alho",
+      "louro"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "empório",
+      "restaurante",
+      "feira gourmet"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "PIM-035",
+    "nome": "Pimenta Seca em Azeite",
+    "linha": "Conservas de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "200 ml"
+    },
+    "ardencia": 3,
+    "conservacao": null,
+    "conservacao_referencia": "Uso doméstico com ingredientes completamente desidratados · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "pimenta desidratada",
+      "azeite",
+      "alho desidratado",
+      "alecrim seco",
+      "louro seco"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "pizzaria",
+      "empório",
+      "cesta de presente"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "PIM-036",
+    "nome": "Flocos de Calabresa em Óleo",
+    "linha": "Conservas de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "200 ml"
+    },
+    "ardencia": 2,
+    "conservacao": null,
+    "conservacao_referencia": "Uso doméstico com ingredientes secos · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "pimenta calabresa desidratada",
+      "azeite",
+      "orégano seco",
+      "alho desidratado",
+      "sal"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "pizzaria",
+      "empório",
+      "feira"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "PIM-037",
+    "nome": "Pimenta com Alho Desidratado em Óleo",
+    "linha": "Conservas de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "200 ml"
+    },
+    "ardencia": 2,
+    "conservacao": null,
+    "conservacao_referencia": "Uso doméstico com ingredientes secos · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "pimenta desidratada",
+      "alho desidratado",
+      "azeite",
+      "pimenta-do-reino em grãos",
+      "louro seco"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "pizzaria",
+      "churrascaria",
+      "empório"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "PIM-038",
+    "nome": "Pasta de Pimenta em Óleo",
+    "linha": "Conservas de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "100 ml"
+    },
+    "ardencia": 4,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · consumir em até 3 dias",
+    "prazo_validado": false,
+    "ingredientes": [
+      "dedo-de-moça",
+      "alho",
+      "vinagre",
+      "sal",
+      "azeite"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "restaurante",
+      "encomenda refrigerada"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "PIM-039",
+    "nome": "Biquinho em Azeite",
+    "linha": "Conservas de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "200 ml"
+    },
+    "ardencia": 1,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · consumir em até 3 dias",
+    "prazo_validado": false,
+    "ingredientes": [
+      "pimenta biquinho",
+      "vinagre",
+      "água",
+      "sal",
+      "orégano seco",
+      "alho desidratado",
+      "azeite"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "queijaria",
+      "encomenda refrigerada"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "PIM-040",
+    "nome": "Dedo-de-moça Fresca em Óleo",
+    "linha": "Conservas de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "vidro",
+      "tamanho": "200 ml"
+    },
+    "ardencia": 3,
+    "conservacao": "geladeira",
+    "conservacao_referencia": "Geladeira · consumir em até 3 dias",
+    "prazo_validado": false,
+    "ingredientes": [
+      "dedo-de-moça",
+      "vinagre",
+      "água",
+      "sal",
+      "alecrim seco",
+      "pimenta-do-reino",
+      "azeite"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "pizzaria",
+      "restaurante",
+      "encomenda refrigerada"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "MOL-001",
+    "nome": "Molho fermentado clássico",
+    "linha": "Molhos de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "garrafa",
+      "tamanho": "150 ml"
+    },
+    "ardencia": 3,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 12 meses fechado · 3 meses depois de aberto",
+    "prazo_validado": false,
+    "ingredientes": [
+      "pimenta dedo-de-moça",
+      "alho",
+      "água filtrada",
+      "sal sem iodo",
+      "vinagre de álcool"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "empório",
+      "restaurante",
+      "feira gourmet"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "MOL-002",
+    "nome": "Molho tipo tabasco",
+    "linha": "Molhos de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "garrafa",
+      "tamanho": "100 ml"
+    },
+    "ardencia": 4,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 12 meses fechado · 3 meses depois de aberto",
+    "prazo_validado": false,
+    "ingredientes": [
+      "pimenta malagueta",
+      "sal sem iodo",
+      "vinagre de álcool"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "restaurante",
+      "empório",
+      "feira gourmet"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "MOL-003",
+    "nome": "Molho tipo sriracha",
+    "linha": "Molhos de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "garrafa",
+      "tamanho": "150 ml"
+    },
+    "ardencia": 2,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 12 meses fechado · 3 meses depois de aberto",
+    "prazo_validado": false,
+    "ingredientes": [
+      "pimenta dedo-de-moça",
+      "alho",
+      "água filtrada",
+      "sal sem iodo",
+      "açúcar",
+      "vinagre de álcool"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "restaurante",
+      "hamburgueria",
+      "empório"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "MOL-004",
+    "nome": "Molho fermentado de malagueta",
+    "linha": "Molhos de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "garrafa",
+      "tamanho": "100 ml"
+    },
+    "ardencia": 4,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 12 meses fechado · 3 meses depois de aberto",
+    "prazo_validado": false,
+    "ingredientes": [
+      "pimenta malagueta",
+      "repolho",
+      "água filtrada",
+      "sal sem iodo",
+      "vinagre de álcool",
+      "alho"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "feira",
+      "boteco",
+      "empório"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "MOL-005",
+    "nome": "Molho fermentado verde",
+    "linha": "Molhos de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "garrafa",
+      "tamanho": "150 ml"
+    },
+    "ardencia": 3,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 12 meses fechado · 3 meses depois de aberto",
+    "prazo_validado": false,
+    "ingredientes": [
+      "pimenta dedo-de-moça verde",
+      "alho",
+      "água filtrada",
+      "sal sem iodo",
+      "vinagre de vinho branco",
+      "coentro fresco"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "restaurante",
+      "peixaria",
+      "empório"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "MOL-006",
+    "nome": "Molho fermentado com alho",
+    "linha": "Molhos de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "garrafa",
+      "tamanho": "150 ml"
+    },
+    "ardencia": 2,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 12 meses fechado · 3 meses depois de aberto",
+    "prazo_validado": false,
+    "ingredientes": [
+      "pimenta dedo-de-moça",
+      "dentes de alho",
+      "água filtrada",
+      "sal sem iodo",
+      "vinagre de álcool",
+      "açúcar"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "restaurante",
+      "açougue",
+      "empório"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "MOL-007",
+    "nome": "Molho de dedo-de-moça",
+    "linha": "Molhos de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "garrafa",
+      "tamanho": "150 ml"
+    },
+    "ardencia": 2,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 12 meses fechado · 3 meses depois de aberto",
+    "prazo_validado": false,
+    "ingredientes": [
+      "pimenta dedo-de-moça",
+      "vinagre de álcool",
+      "água",
+      "sal sem iodo",
+      "açúcar",
+      "alho"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "feira",
+      "restaurante",
+      "empório"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "MOL-008",
+    "nome": "Molho de malagueta com alho",
+    "linha": "Molhos de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "garrafa",
+      "tamanho": "100 ml"
+    },
+    "ardencia": 4,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 12 meses fechado · 3 meses depois de aberto",
+    "prazo_validado": false,
+    "ingredientes": [
+      "pimenta malagueta",
+      "dentes de alho",
+      "azeite",
+      "vinagre de álcool",
+      "água",
+      "sal sem iodo"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "feira",
+      "boteco",
+      "açougue"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "MOL-009",
+    "nome": "Molho de pimenta de bode",
+    "linha": "Molhos de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "garrafa",
+      "tamanho": "150 ml"
+    },
+    "ardencia": 3,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 12 meses fechado · 3 meses depois de aberto",
+    "prazo_validado": false,
+    "ingredientes": [
+      "pimenta de bode",
+      "vinagre de álcool",
+      "água",
+      "sal sem iodo",
+      "açúcar",
+      "alho",
+      "louro"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "feira",
+      "restaurante regional",
+      "empório"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "MOL-010",
+    "nome": "Molho verde",
+    "linha": "Molhos de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "garrafa",
+      "tamanho": "150 ml"
+    },
+    "ardencia": 2,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 12 meses fechado · 3 meses depois de aberto",
+    "prazo_validado": false,
+    "ingredientes": [
+      "pimenta dedo-de-moça verde",
+      "coentro fresco",
+      "alho",
+      "vinagre de vinho branco",
+      "sal sem iodo",
+      "gelo"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "peixaria",
+      "restaurante",
+      "feira gourmet"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "MOL-011",
+    "nome": "Molho vermelho",
+    "linha": "Molhos de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "garrafa",
+      "tamanho": "150 ml"
+    },
+    "ardencia": 3,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 12 meses fechado · 3 meses depois de aberto",
+    "prazo_validado": false,
+    "ingredientes": [
+      "pimenta dedo-de-moça",
+      "páprica doce",
+      "vinagre de álcool",
+      "água",
+      "sal sem iodo",
+      "açúcar",
+      "alho"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "feira",
+      "empório",
+      "restaurante"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "MOL-012",
+    "nome": "Molho de pimenta defumada",
+    "linha": "Molhos de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "garrafa",
+      "tamanho": "150 ml"
+    },
+    "ardencia": 3,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 12 meses fechado · 3 meses depois de aberto",
+    "prazo_validado": false,
+    "ingredientes": [
+      "pimenta defumada",
+      "pimenta dedo-de-moça",
+      "vinagre de álcool",
+      "água",
+      "sal sem iodo",
+      "açúcar mascavo",
+      "alho"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "churrascaria",
+      "açougue",
+      "empório"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "MOL-013",
+    "nome": "Molho de pimenta com limão",
+    "linha": "Molhos de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "garrafa",
+      "tamanho": "150 ml"
+    },
+    "ardencia": 2,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 12 meses fechado · 3 meses depois de aberto",
+    "prazo_validado": false,
+    "ingredientes": [
+      "pimenta dedo-de-moça",
+      "suco de limões",
+      "raspas de limões",
+      "vinagre de álcool",
+      "água",
+      "sal sem iodo",
+      "açúcar"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "peixaria",
+      "restaurante",
+      "feira gourmet"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "MOL-014",
+    "nome": "Molho com cebola caramelizada",
+    "linha": "Molhos de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "garrafa",
+      "tamanho": "150 ml"
+    },
+    "ardencia": 2,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 12 meses fechado · 3 meses depois de aberto",
+    "prazo_validado": false,
+    "ingredientes": [
+      "pimenta dedo-de-moça",
+      "cebola",
+      "azeite",
+      "açúcar mascavo",
+      "vinagre de vinho tinto",
+      "sal sem iodo",
+      "água"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "hamburgueria",
+      "açougue",
+      "empório"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "MOL-015",
+    "nome": "Molho de pimenta com tomate",
+    "linha": "Molhos de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "garrafa",
+      "tamanho": "150 ml"
+    },
+    "ardencia": 1,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 12 meses fechado · 3 meses depois de aberto",
+    "prazo_validado": false,
+    "ingredientes": [
+      "pimenta dedo-de-moça",
+      "tomate",
+      "vinagre de álcool",
+      "sal sem iodo",
+      "açúcar",
+      "alho",
+      "orégano seco"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "pizzaria",
+      "restaurante",
+      "feira"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "MOL-016",
+    "nome": "Molho de mesa suave",
+    "linha": "Molhos de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "garrafa",
+      "tamanho": "150 ml"
+    },
+    "ardencia": 1,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 12 meses fechado · 3 meses depois de aberto",
+    "prazo_validado": false,
+    "ingredientes": [
+      "pimenta dedo-de-moça",
+      "vinagre de maçã",
+      "água",
+      "sal sem iodo",
+      "açúcar",
+      "alho"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "restaurante",
+      "empório",
+      "feira"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "MOL-017",
+    "nome": "Molho de pimenta com manga",
+    "linha": "Molhos de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "garrafa",
+      "tamanho": "150 ml"
+    },
+    "ardencia": 2,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 12 meses fechado · 3 meses depois de aberto",
+    "prazo_validado": false,
+    "ingredientes": [
+      "pimenta dedo-de-moça",
+      "manga espada",
+      "vinagre de maçã",
+      "sal sem iodo",
+      "açúcar",
+      "gengibre"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "churrascaria",
+      "restaurante",
+      "empório"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "MOL-018",
+    "nome": "Molho de pimenta com abacaxi",
+    "linha": "Molhos de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "garrafa",
+      "tamanho": "150 ml"
+    },
+    "ardencia": 2,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 12 meses fechado · 3 meses depois de aberto",
+    "prazo_validado": false,
+    "ingredientes": [
+      "pimenta dedo-de-moça",
+      "abacaxi médio",
+      "vinagre de maçã",
+      "sal sem iodo",
+      "açúcar",
+      "alho"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "churrascaria",
+      "restaurante",
+      "feira gourmet"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "MOL-019",
+    "nome": "Molho de pimenta com maracujá",
+    "linha": "Molhos de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "garrafa",
+      "tamanho": "150 ml"
+    },
+    "ardencia": 3,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 12 meses fechado · 3 meses depois de aberto",
+    "prazo_validado": false,
+    "ingredientes": [
+      "pimenta dedo-de-moça",
+      "polpa de maracujás",
+      "vinagre de maçã",
+      "água",
+      "sal sem iodo",
+      "açúcar"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "restaurante",
+      "empório",
+      "feira gourmet"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "MOL-020",
+    "nome": "Molho de pimenta com laranja",
+    "linha": "Molhos de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "garrafa",
+      "tamanho": "150 ml"
+    },
+    "ardencia": 2,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 12 meses fechado · 3 meses depois de aberto",
+    "prazo_validado": false,
+    "ingredientes": [
+      "pimenta dedo-de-moça",
+      "suco de laranjas",
+      "casca de laranjas",
+      "vinagre de maçã",
+      "sal sem iodo",
+      "açúcar"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "restaurante",
+      "churrascaria",
+      "empório"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "MOL-021",
+    "nome": "Molho de pimenta com tamarindo",
+    "linha": "Molhos de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "garrafa",
+      "tamanho": "150 ml"
+    },
+    "ardencia": 3,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 12 meses fechado · 3 meses depois de aberto",
+    "prazo_validado": false,
+    "ingredientes": [
+      "pimenta dedo-de-moça",
+      "polpa de tamarindo",
+      "água morna",
+      "vinagre de maçã",
+      "sal sem iodo",
+      "açúcar mascavo"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "restaurante",
+      "empório",
+      "feira gourmet"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "MOL-022",
+    "nome": "Molho de pimenta com goiaba",
+    "linha": "Molhos de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "garrafa",
+      "tamanho": "150 ml"
+    },
+    "ardencia": 2,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 12 meses fechado · 3 meses depois de aberto",
+    "prazo_validado": false,
+    "ingredientes": [
+      "pimenta dedo-de-moça",
+      "goiaba vermelha",
+      "vinagre de maçã",
+      "sal sem iodo",
+      "açúcar",
+      "pau de canela"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "queijaria",
+      "churrascaria",
+      "empório"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "MOL-023",
+    "nome": "Molho para churrasco",
+    "linha": "Molhos de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "garrafa",
+      "tamanho": "200 ml"
+    },
+    "ardencia": 2,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 12 meses fechado · 3 meses depois de aberto",
+    "prazo_validado": false,
+    "ingredientes": [
+      "pimenta dedo-de-moça",
+      "vinagre de vinho tinto",
+      "água",
+      "cebola",
+      "alho",
+      "sal sem iodo",
+      "açúcar",
+      "orégano seco"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "churrascaria",
+      "açougue",
+      "feira"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "MOL-024",
+    "nome": "Barbecue apimentado",
+    "linha": "Molhos de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "garrafa",
+      "tamanho": "200 ml"
+    },
+    "ardencia": 1,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 12 meses fechado · 3 meses depois de aberto",
+    "prazo_validado": false,
+    "ingredientes": [
+      "pimenta dedo-de-moça",
+      "tomate",
+      "vinagre de maçã",
+      "açúcar mascavo",
+      "sal sem iodo",
+      "páprica defumada",
+      "mostarda em pó"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "hamburgueria",
+      "churrascaria",
+      "empório"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "MOL-025",
+    "nome": "Molho de pimenta com mel",
+    "linha": "Molhos de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "garrafa",
+      "tamanho": "150 ml"
+    },
+    "ardencia": 2,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 12 meses fechado · 3 meses depois de aberto",
+    "prazo_validado": false,
+    "ingredientes": [
+      "pimenta biquinho",
+      "vinagre de maçã",
+      "água",
+      "mel",
+      "sal sem iodo",
+      "alecrim seco"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "queijaria",
+      "churrascaria",
+      "empório"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "MOL-026",
+    "nome": "Molho de pimenta com cachaça",
+    "linha": "Molhos de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "garrafa",
+      "tamanho": "150 ml"
+    },
+    "ardencia": 3,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 12 meses fechado · 3 meses depois de aberto",
+    "prazo_validado": false,
+    "ingredientes": [
+      "pimenta dedo-de-moça",
+      "cachaça",
+      "vinagre de álcool",
+      "água",
+      "sal sem iodo",
+      "açúcar mascavo",
+      "alho"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": true,
+    "canais_sugeridos": [
+      "boteco",
+      "churrascaria",
+      "empório"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "MOL-027",
+    "nome": "Pimenta em pó",
+    "linha": "Molhos de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "pote",
+      "tamanho": "80 g"
+    },
+    "ardencia": 4,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 6 meses",
+    "prazo_validado": false,
+    "ingredientes": [
+      "pimenta dedo-de-moça"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "empório",
+      "churrascaria",
+      "feira"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "MOL-028",
+    "nome": "Sal de pimenta",
+    "linha": "Molhos de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "pote",
+      "tamanho": "150 g"
+    },
+    "ardencia": 3,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 12 meses",
+    "prazo_validado": false,
+    "ingredientes": [
+      "sal grosso sem iodo",
+      "pimenta em pó",
+      "alho desidratado em pó",
+      "arroz"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "churrascaria",
+      "açougue",
+      "empório"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "MOL-029",
+    "nome": "Sal de pimenta com limão",
+    "linha": "Molhos de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "pote",
+      "tamanho": "150 g"
+    },
+    "ardencia": 2,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 12 meses",
+    "prazo_validado": false,
+    "ingredientes": [
+      "sal grosso sem iodo",
+      "raspas frescas de limões sicilianos",
+      "pimenta em pó",
+      "arroz"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "peixaria",
+      "empório",
+      "cesta de presente"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "MOL-030",
+    "nome": "Flocos de pimenta",
+    "linha": "Molhos de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "pote",
+      "tamanho": "80 g"
+    },
+    "ardencia": 3,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa · validade: 6 meses",
+    "prazo_validado": false,
+    "ingredientes": [
+      "pimenta calabresa fresca"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "pizzaria",
+      "empório",
+      "feira"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "GEL-001",
+    "nome": "Geleia de Pimenta Tradicional",
+    "linha": "Geleias de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "pote",
+      "tamanho": "200 ml"
+    },
+    "ardencia": 2,
+    "conservacao": "despensa",
+    "conservacao_referencia": "Despensa somente após processo validado · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "pimenta dedo-de-moça",
+      "vinagre de maçã",
+      "açúcar",
+      "pectina em pó",
+      "suco de limão"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "queijaria",
+      "empório",
+      "cesta de presente"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "GEL-002",
+    "nome": "Geleia de Pimenta Biquinho",
+    "linha": "Geleias de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "pote",
+      "tamanho": "200 ml"
+    },
+    "ardencia": 1,
+    "conservacao": null,
+    "conservacao_referencia": "Após processo validado · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "pimenta biquinho",
+      "vinagre de maçã",
+      "açúcar",
+      "pectina em pó",
+      "suco de limão"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "queijaria",
+      "empório",
+      "cesta de presente"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "GEL-003",
+    "nome": "Geleia de Dedo-de-moça",
+    "linha": "Geleias de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "pote",
+      "tamanho": "200 ml"
+    },
+    "ardencia": 3,
+    "conservacao": null,
+    "conservacao_referencia": "Após processo validado · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "dedo-de-moça",
+      "vinagre de maçã",
+      "açúcar",
+      "pectina",
+      "suco de limão"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "queijaria",
+      "empório",
+      "feira gourmet"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "GEL-004",
+    "nome": "Geleia de Malagueta",
+    "linha": "Geleias de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "pote",
+      "tamanho": "150 ml"
+    },
+    "ardencia": 4,
+    "conservacao": null,
+    "conservacao_referencia": "Após processo validado · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "malagueta",
+      "vinagre de maçã",
+      "açúcar",
+      "pectina",
+      "suco de limão"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "queijaria",
+      "empório",
+      "feira gourmet"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "GEL-005",
+    "nome": "Geleia de Mix de Pimentas",
+    "linha": "Geleias de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "pote",
+      "tamanho": "200 ml"
+    },
+    "ardencia": 2,
+    "conservacao": null,
+    "conservacao_referencia": "Após processo validado · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "biquinho vermelha",
+      "pimenta de bode amarela",
+      "vinagre de maçã",
+      "açúcar",
+      "pectina",
+      "suco de limão"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "queijaria",
+      "empório",
+      "cesta de presente"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "GEL-006",
+    "nome": "Geleia de Pimenta com Alho",
+    "linha": "Geleias de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "pote",
+      "tamanho": "200 ml"
+    },
+    "ardencia": 2,
+    "conservacao": null,
+    "conservacao_referencia": "Após processo validado · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "dedo-de-moça",
+      "alho",
+      "vinagre de maçã",
+      "açúcar",
+      "pectina",
+      "suco de limão"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "açougue",
+      "queijaria",
+      "empório"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "GEL-007",
+    "nome": "Geleia de Pimenta com Gengibre",
+    "linha": "Geleias de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "pote",
+      "tamanho": "200 ml"
+    },
+    "ardencia": 3,
+    "conservacao": null,
+    "conservacao_referencia": "Após processo validado · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "dedo-de-moça",
+      "gengibre",
+      "vinagre de maçã",
+      "açúcar",
+      "pectina",
+      "suco de limão"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "queijaria",
+      "restaurante",
+      "empório"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "GEL-008",
+    "nome": "Geleia de Pimenta com Ervas",
+    "linha": "Geleias de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "pote",
+      "tamanho": "200 ml"
+    },
+    "ardencia": 2,
+    "conservacao": null,
+    "conservacao_referencia": "Após processo validado · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "dedo-de-moça",
+      "vinagre de vinho branco",
+      "açúcar",
+      "pectina",
+      "suco de limão",
+      "alecrim",
+      "tomilho"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "queijaria",
+      "empório",
+      "cesta de presente"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "GEL-009",
+    "nome": "Geleia de Pimenta com Abacaxi",
+    "linha": "Geleias de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "pote",
+      "tamanho": "200 ml"
+    },
+    "ardencia": 2,
+    "conservacao": null,
+    "conservacao_referencia": "Após processo validado · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "dedo-de-moça",
+      "abacaxi",
+      "vinagre de maçã",
+      "açúcar",
+      "suco de limão",
+      "pectina"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "churrascaria",
+      "queijaria",
+      "empório"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "GEL-010",
+    "nome": "Geleia de Pimenta com Manga",
+    "linha": "Geleias de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "pote",
+      "tamanho": "200 ml"
+    },
+    "ardencia": 2,
+    "conservacao": null,
+    "conservacao_referencia": "Após processo validado · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "dedo-de-moça",
+      "manga",
+      "maçã verde",
+      "vinagre de maçã",
+      "açúcar",
+      "suco de limões"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "queijaria",
+      "churrascaria",
+      "cesta de presente"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "GEL-011",
+    "nome": "Geleia de Pimenta com Maracujá",
+    "linha": "Geleias de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "pote",
+      "tamanho": "200 ml"
+    },
+    "ardencia": 3,
+    "conservacao": null,
+    "conservacao_referencia": "Após processo validado · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "dedo-de-moça",
+      "polpa de maracujás",
+      "vinagre de maçã",
+      "açúcar",
+      "pectina"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "queijaria",
+      "empório",
+      "feira gourmet"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "GEL-012",
+    "nome": "Geleia de Pimenta com Goiaba",
+    "linha": "Geleias de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "pote",
+      "tamanho": "200 ml"
+    },
+    "ardencia": 2,
+    "conservacao": null,
+    "conservacao_referencia": "Após processo validado · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "dedo-de-moça",
+      "goiaba",
+      "vinagre de maçã",
+      "açúcar",
+      "suco de limão"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "queijaria",
+      "empório",
+      "cesta de presente"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "GEL-013",
+    "nome": "Geleia de Pimenta com Caju",
+    "linha": "Geleias de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "pote",
+      "tamanho": "200 ml"
+    },
+    "ardencia": 2,
+    "conservacao": null,
+    "conservacao_referencia": "Após processo validado · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "dedo-de-moça",
+      "caju",
+      "vinagre de maçã",
+      "açúcar",
+      "suco de limões",
+      "pectina"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "empório",
+      "feira gourmet",
+      "restaurante regional"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "GEL-014",
+    "nome": "Geleia de Pimenta com Acerola",
+    "linha": "Geleias de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "pote",
+      "tamanho": "200 ml"
+    },
+    "ardencia": 2,
+    "conservacao": null,
+    "conservacao_referencia": "Após processo validado · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "dedo-de-moça",
+      "acerola",
+      "vinagre de maçã",
+      "açúcar",
+      "pectina"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "empório",
+      "feira gourmet",
+      "restaurante regional"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "GEL-015",
+    "nome": "Geleia de Pimenta com Tamarindo",
+    "linha": "Geleias de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "pote",
+      "tamanho": "200 ml"
+    },
+    "ardencia": 3,
+    "conservacao": null,
+    "conservacao_referencia": "Após processo validado · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "dedo-de-moça",
+      "tamarindo",
+      "água morna",
+      "vinagre de maçã",
+      "açúcar"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "queijaria",
+      "restaurante",
+      "empório"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "GEL-016",
+    "nome": "Geleia de Pimenta com Banana",
+    "linha": "Geleias de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "pote",
+      "tamanho": "200 ml"
+    },
+    "ardencia": 1,
+    "conservacao": null,
+    "conservacao_referencia": "Após processo validado · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "pimenta biquinho",
+      "banana-nanica",
+      "suco de limões",
+      "vinagre de maçã",
+      "açúcar",
+      "pectina",
+      "canela"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "queijaria",
+      "empório",
+      "feira gourmet"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "GEL-017",
+    "nome": "Geleia de Pimenta com Coco",
+    "linha": "Geleias de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "pote",
+      "tamanho": "200 ml"
+    },
+    "ardencia": 1,
+    "conservacao": null,
+    "conservacao_referencia": "Somente com formulação e processo validados · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "pimenta biquinho",
+      "coco fresco",
+      "água de coco",
+      "suco de limões",
+      "vinagre de maçã",
+      "açúcar",
+      "pectina"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "queijaria",
+      "empório",
+      "feira gourmet"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "GEL-018",
+    "nome": "Geleia de Pimenta com Umbu",
+    "linha": "Geleias de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "pote",
+      "tamanho": "200 ml"
+    },
+    "ardencia": 2,
+    "conservacao": null,
+    "conservacao_referencia": "Após processo validado · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "dedo-de-moça",
+      "umbu",
+      "vinagre de maçã",
+      "açúcar",
+      "suco de limão",
+      "pectina"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "empório",
+      "feira gourmet",
+      "restaurante regional"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "GEL-019",
+    "nome": "Geleia de Pimenta com Morango",
+    "linha": "Geleias de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "pote",
+      "tamanho": "200 ml"
+    },
+    "ardencia": 1,
+    "conservacao": null,
+    "conservacao_referencia": "Após processo validado · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "pimenta biquinho",
+      "morango",
+      "açúcar",
+      "vinagre de maçã",
+      "suco de limões",
+      "pectina"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "queijaria",
+      "confeitaria",
+      "cesta de presente"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "GEL-020",
+    "nome": "Geleia de Pimenta com Uva",
+    "linha": "Geleias de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "pote",
+      "tamanho": "200 ml"
+    },
+    "ardencia": 2,
+    "conservacao": null,
+    "conservacao_referencia": "Após processo validado · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "dedo-de-moça",
+      "uva rubi ou bordô",
+      "vinagre de vinho tinto",
+      "açúcar",
+      "suco de limão"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "queijaria",
+      "empório",
+      "cesta de presente"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "GEL-021",
+    "nome": "Geleia de Pimenta com Maçã Verde",
+    "linha": "Geleias de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "pote",
+      "tamanho": "200 ml"
+    },
+    "ardencia": 2,
+    "conservacao": null,
+    "conservacao_referencia": "Após processo validado · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "dedo-de-moça verde",
+      "maçã verde",
+      "vinagre de vinho branco",
+      "açúcar",
+      "suco de limão"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "queijaria",
+      "empório",
+      "feira gourmet"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "GEL-022",
+    "nome": "Geleia de Pimenta com Pêssego",
+    "linha": "Geleias de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "pote",
+      "tamanho": "200 ml"
+    },
+    "ardencia": 1,
+    "conservacao": null,
+    "conservacao_referencia": "Após processo validado · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "biquinho",
+      "pêssego",
+      "suco de limões",
+      "vinagre de maçã",
+      "açúcar",
+      "pectina"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "queijaria",
+      "confeitaria",
+      "cesta de presente"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "GEL-023",
+    "nome": "Geleia de Pimenta com Figo",
+    "linha": "Geleias de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "pote",
+      "tamanho": "200 ml"
+    },
+    "ardencia": 2,
+    "conservacao": null,
+    "conservacao_referencia": "Após processo validado · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "dedo-de-moça",
+      "figo",
+      "vinagre de vinho tinto",
+      "açúcar",
+      "suco de limões",
+      "canela"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "queijaria",
+      "empório",
+      "cesta de natal"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "GEL-024",
+    "nome": "Geleia de Pimenta com Amora",
+    "linha": "Geleias de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "pote",
+      "tamanho": "200 ml"
+    },
+    "ardencia": 2,
+    "conservacao": null,
+    "conservacao_referencia": "Após processo validado · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "dedo-de-moça",
+      "amora",
+      "vinagre de vinho tinto",
+      "açúcar",
+      "suco de limão",
+      "pectina"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "queijaria",
+      "confeitaria",
+      "cesta de presente"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "GEL-025",
+    "nome": "Geleia de Pimenta com Laranja",
+    "linha": "Geleias de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "pote",
+      "tamanho": "200 ml"
+    },
+    "ardencia": 2,
+    "conservacao": null,
+    "conservacao_referencia": "Após processo validado · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "dedo-de-moça",
+      "laranjas-pera",
+      "vinagre de maçã",
+      "açúcar",
+      "suco de limão"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "queijaria",
+      "confeitaria",
+      "cesta de natal"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "GEL-026",
+    "nome": "Geleia de Pimenta com Tomate",
+    "linha": "Geleias de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "pote",
+      "tamanho": "200 ml"
+    },
+    "ardencia": 2,
+    "conservacao": null,
+    "conservacao_referencia": "Após processo validado · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "dedo-de-moça",
+      "tomate",
+      "vinagre de vinho tinto",
+      "açúcar",
+      "suco de limões",
+      "pectina"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "queijaria",
+      "restaurante",
+      "empório"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "GEL-027",
+    "nome": "Geleia de Pimenta com Cebola Roxa",
+    "linha": "Geleias de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "pote",
+      "tamanho": "200 ml"
+    },
+    "ardencia": 2,
+    "conservacao": null,
+    "conservacao_referencia": "Somente com processo validado · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "dedo-de-moça",
+      "cebola roxa",
+      "azeite",
+      "vinagre de vinho tinto",
+      "açúcar mascavo",
+      "suco de limão"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "queijaria",
+      "açougue",
+      "hamburgueria artesanal"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "GEL-028",
+    "nome": "Geleia de Pimenta com Cachaça",
+    "linha": "Geleias de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "pote",
+      "tamanho": "200 ml"
+    },
+    "ardencia": 3,
+    "conservacao": null,
+    "conservacao_referencia": "Após processo validado · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "dedo-de-moça",
+      "vinagre de maçã",
+      "cachaça",
+      "açúcar",
+      "suco de limão",
+      "pectina"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": true,
+    "canais_sugeridos": [
+      "boteco",
+      "queijaria",
+      "cesta de presente"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "GEL-029",
+    "nome": "Geleia de Pimenta com Vinho Tinto",
+    "linha": "Geleias de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "pote",
+      "tamanho": "200 ml"
+    },
+    "ardencia": 2,
+    "conservacao": null,
+    "conservacao_referencia": "Após processo validado · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "dedo-de-moça",
+      "vinho tinto seco",
+      "vinagre de vinho tinto",
+      "açúcar",
+      "suco de limão",
+      "pectina",
+      "canela"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": true,
+    "canais_sugeridos": [
+      "queijaria",
+      "empório",
+      "cesta de natal"
+    ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "GEL-030",
+    "nome": "Geleia de Pimenta com Limão Siciliano",
+    "linha": "Geleias de pimenta",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "pote",
+      "tamanho": "200 ml"
+    },
+    "ardencia": 2,
+    "conservacao": null,
+    "conservacao_referencia": "Após processo validado · prazo comercial: validar",
+    "prazo_validado": false,
+    "ingredientes": [
+      "dedo-de-moça",
+      "limões sicilianos",
+      "vinagre de vinho branco",
+      "açúcar",
+      "água"
+    ],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [
+      "queijaria",
+      "peixaria",
+      "empório"
+    ],
+    "revisado_por_ela": false
+  }
+]

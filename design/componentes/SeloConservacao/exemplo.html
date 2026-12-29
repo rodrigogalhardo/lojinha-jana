@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=Fraunces:opsz,wght@9..144,500&display=swap" rel="stylesheet">
+<style>
+  /* Moldura do preview: fundo papel e largura de um celular de 390px menos as margens */
+  body { margin: 0; padding: 16px; }
+  .demo { display: grid; gap: 16px; max-width: 358px; }
+  .demo--fila { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+</style>
+<link rel="stylesheet" href="../../tokens.css">
+<link rel="stylesheet" href="../../componentes.css">
+</head>
+<body class="cc-tela">
+<div class="demo demo--fila">
+  <span class="cc-conservacao cc-conservacao--despensa"><i data-lucide="package" class="cc-icone cc-icone--p" aria-hidden="true"></i>Despensa</span>
+  <span class="cc-conservacao cc-conservacao--geladeira"><i data-lucide="snowflake" class="cc-icone cc-icone--p" aria-hidden="true"></i>Geladeira</span>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/lucide@0.400.0/dist/umd/lucide.min.js"></script>
+<script>
+  // Troca cada <i data-lucide> pelo SVG do ícone
+  if (window.lucide) lucide.createIcons();
+
+</script>
+</body>
+</html>
