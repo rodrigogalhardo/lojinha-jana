@@ -34,7 +34,7 @@ def _resumo(p: Produto) -> ProdutoResumo:
         ardencia=ardencia_info(p.ardencia),
         conservacao=p.conservacao,
         preco=p.preco,
-        sem_foto=p.foto_url is None,
+        foto_url=p.foto_url,
         preview=not p.ativo,
     )
 

@@ -40,7 +40,13 @@ export default function Produto() {
 
   return (
     <div className="app-produto">
-      <div className="app-produto__foto">Sem foto</div>
+      <div className="app-produto__foto">
+        {produto.foto_url ? (
+          <img src={produto.foto_url} alt={produto.nome} className="app-produto__img" />
+        ) : (
+          "Sem foto"
+        )}
+      </div>
 
       <div>
         <h1 className="app-produto__nome">{produto.nome}</h1>

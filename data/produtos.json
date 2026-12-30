@@ -6269,6 +6269,7 @@
   {
     "codigo": "CAR-001",
     "nome": "Picanha defumada e assada no bafo",
+    "foto_url": "/fotos/picanha.jpg",
     "linha": "Carnes",
     "origem": "receita",
     "ativo": false,

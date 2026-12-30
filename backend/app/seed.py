@@ -1,13 +1,14 @@
 """Carga inicial do catalogo a partir de data/produtos.json.
 
-Sao 200 produtos reais, todos com ativo=false. Nao e mock (regra 10): e a carga
-de catalogo que a Jana vai revisar e ligar no painel. A carga e idempotente: se
-ja houver produto no banco, nao faz nada.
+Sao produtos reais, todos com ativo=false. Nao e mock (regra 10): e a carga de
+catalogo que a Jana vai revisar e ligar no painel. A carga e idempotente por
+codigo (upsert): insere os produtos que faltam e sincroniza a foto dos que ja
+existem, sem duplicar.
 """
 import json
 from pathlib import Path
 
-from sqlalchemy import func, select
+from sqlalchemy import select
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from .models import Alergeno, Ingrediente, Produto, ProdutoAlergeno, ProdutoIngrediente
@@ -18,12 +19,11 @@ CAMINHO_PADRAO = Path(__file__).resolve().parents[2] / "data" / "produtos.json"
 
 async def semear(sessao: AsyncSession, caminho: Path | None = None) -> int:
     """Carrega os produtos se o banco estiver vazio. Devolve quantos inseriu."""
-    ja_tem = await sessao.scalar(select(func.count()).select_from(Produto))
-    if ja_tem:
-        return 0
-
     arquivo = Path(caminho) if caminho else CAMINHO_PADRAO
     dados = json.loads(arquivo.read_text(encoding="utf-8"))
+
+    # Upsert por codigo: insere os que faltam e sincroniza foto_url dos existentes.
+    existentes = {p.codigo: p for p in (await sessao.scalars(select(Produto))).all()}
 
     # Caches em memoria para nao consultar o mesmo ingrediente/alergeno varias vezes.
     cache_ingredientes: dict[str, Ingrediente] = {}
@@ -47,7 +47,14 @@ async def semear(sessao: AsyncSession, caminho: Path | None = None) -> int:
             cache_alergenos[nome] = ale
         return ale
 
+    inseridos = 0
     for item in dados:
+        atual = existentes.get(item["codigo"])
+        if atual is not None:
+            # Produto ja existe: so sincroniza a foto (campo seguro de atualizar;
+            # o resto a Jana edita pelo painel). Nao duplica ingredientes.
+            atual.foto_url = item.get("foto_url")
+            continue
         embalagem = item.get("embalagem") or {}
         produto = Produto(
             codigo=item["codigo"],
@@ -63,6 +70,7 @@ async def semear(sessao: AsyncSession, caminho: Path | None = None) -> int:
             prazo_validado=item.get("prazo_validado", False),
             contem_alcool=item.get("contem_alcool", False),
             revisado_por_ela=item.get("revisado_por_ela", False),
+            foto_url=item.get("foto_url"),
         )
         for ordem, nome in enumerate(item.get("ingredientes", [])):
             produto.ingredientes.append(
@@ -71,6 +79,7 @@ async def semear(sessao: AsyncSession, caminho: Path | None = None) -> int:
         for nome in item.get("alergenos_sugeridos", []):
             produto.alergenos.append(ProdutoAlergeno(alergeno=await pegar_alergeno(nome)))
         sessao.add(produto)
+        inseridos += 1
 
     await sessao.commit()
-    return len(dados)
+    return inseridos

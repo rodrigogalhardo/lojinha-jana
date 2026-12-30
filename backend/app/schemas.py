@@ -45,7 +45,7 @@ class ProdutoResumo(BaseModel):
     ardencia: ArdenciaInfo | None = None
     conservacao: str | None = None  # 'despensa' | 'geladeira' | None
     preco: Decimal | None = None  # None => "Sob consulta" (preco vem do painel, Fase 2)
-    sem_foto: bool = True
+    foto_url: str | None = None  # URL da foto; None => o front mostra "Sem foto"
     # True quando o produto aparece so por estar no modo pre-visualizacao (ativo=false).
     preview: bool = False
 

@@ -22,7 +22,16 @@ export default function CardProduto({
         className="cc-produto__foto"
         aria-label={`Ver ${produto.nome}`}
       >
-        Sem foto
+        {produto.foto_url ? (
+          <img
+            src={produto.foto_url}
+            alt={produto.nome}
+            className="cc-produto__img"
+            loading="lazy"
+          />
+        ) : (
+          "Sem foto"
+        )}
       </Link>
       <h3 className="cc-produto__nome">
         <Link to={`/produto/${produto.codigo}`} className="app-link">

@@ -18,7 +18,7 @@ export interface ProdutoResumo {
   ardencia: ArdenciaInfo | null;
   conservacao: string | null; // 'despensa' | 'geladeira' | null
   preco: number | string | null; // null => "Sob consulta"
-  sem_foto: boolean;
+  foto_url: string | null; // URL da foto; null => "Sem foto"
   preview: boolean; // aparece so por estar no modo pre-visualizacao
 }
 
