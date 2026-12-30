@@ -6265,5 +6265,45 @@
       "empório"
     ],
     "revisado_por_ela": false
+  },
+  {
+    "codigo": "CAR-001",
+    "nome": "Picanha defumada e assada no bafo",
+    "linha": "Carnes",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "peça",
+      "tamanho": "por quilo"
+    },
+    "ardencia": null,
+    "conservacao": null,
+    "conservacao_referencia": "A definir (refrigerado/congelado) · revisar",
+    "prazo_validado": false,
+    "ingredientes": [],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CAR-002",
+    "nome": "Costela defumada e assada no bafo",
+    "linha": "Carnes",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "peça",
+      "tamanho": "por quilo"
+    },
+    "ardencia": null,
+    "conservacao": null,
+    "conservacao_referencia": "A definir (refrigerado/congelado) · revisar",
+    "prazo_validado": false,
+    "ingredientes": [],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [],
+    "revisado_por_ela": false
   }
 ]
