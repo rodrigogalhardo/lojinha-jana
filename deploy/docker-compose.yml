@@ -1,6 +1,9 @@
-# Inquilino Casa Cumari: Postgres + API + front (nginx). Aditivo — portas e volumes
-# próprios, nada compartilhado com os outros inquilinos. O Caddy do VPS aponta o
-# subdomínio para a porta HOST_PORT do serviço frontend.
+# Inquilino Casa Cumari na VPS Hostinger (multi-inquilino atrás do Caddy do LAPOMED).
+# Aditivo: portas e volume próprios, nada compartilhado. O front NÃO publica porta —
+# entra na rede externa `lapomed_lapomed` com alias `casacumari`, e o Caddy faz
+# reverse_proxy para esse alias. Postgres e API ficam só na rede interna do projeto.
+name: casacumari
+
 services:
   db:
     image: postgres:16-alpine
@@ -11,7 +14,7 @@ services:
       POSTGRES_USER: ${POSTGRES_USER:-casa_cumari}
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?defina no deploy/.env}
     volumes:
-      - casacumari_pgdata:/var/lib/postgresql/data
+      - pgdata:/var/lib/postgresql/data
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-casa_cumari} -d ${POSTGRES_DB:-casa_cumari}"]
       interval: 5s
@@ -33,7 +36,9 @@ services:
       db:
         condition: service_healthy
 
-  frontend:
+  # Front nginx: serve a SPA e faz proxy de /api para o backend. O nome do serviço
+  # (`casacumari`) é o alias que o Caddy usa na rede compartilhada.
+  casacumari:
     build:
       context: ../frontend
     container_name: casacumari-frontend
@@ -41,10 +46,21 @@ services:
     environment:
       BACKEND_HOST: backend
       BACKEND_PORT: "8000"
-    ports:
-      - "${HOST_PORT:-8090}:80" # Caddy -> localhost:HOST_PORT
+    expose:
+      - "80"
     depends_on:
       - backend
+    networks:
+      default: {}
+      proxy:
+        aliases:
+          - casacumari
+
+networks:
+  # Rede externa compartilhada, criada pelo compose do LAPOMED. O Caddy vive nela.
+  proxy:
+    external: true
+    name: lapomed_lapomed
 
 volumes:
-  casacumari_pgdata:
+  pgdata:
