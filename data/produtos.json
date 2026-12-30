@@ -675,6 +675,7 @@
   },
   {
     "codigo": "CON-021",
+    "foto_url": "/fotos/CON-021.jpg",
     "nome": "Repolho Roxo em Conserva",
     "linha": "Conservas",
     "origem": "receita",
@@ -707,6 +708,7 @@
   },
   {
     "codigo": "CON-022",
+    "foto_url": "/fotos/CON-022.jpg",
     "nome": "Pimentão Colorido em Conserva",
     "linha": "Conservas",
     "origem": "receita",
@@ -739,6 +741,7 @@
   },
   {
     "codigo": "CON-023",
+    "foto_url": "/fotos/CON-023.jpg",
     "nome": "Milho Verde em Conserva",
     "linha": "Conservas",
     "origem": "receita",
@@ -770,6 +773,7 @@
   },
   {
     "codigo": "CON-024",
+    "foto_url": "/fotos/CON-024.jpg",
     "nome": "Ervilha Torta em Conserva",
     "linha": "Conservas",
     "origem": "receita",
@@ -802,6 +806,7 @@
   },
   {
     "codigo": "CON-025",
+    "foto_url": "/fotos/CON-025.jpg",
     "nome": "Aspargo em Conserva",
     "linha": "Conservas",
     "origem": "receita",
@@ -834,6 +839,7 @@
   },
   {
     "codigo": "CON-026",
+    "foto_url": "/fotos/CON-026.jpg",
     "nome": "Alcachofra em Conserva",
     "linha": "Conservas",
     "origem": "receita",
@@ -866,6 +872,7 @@
   },
   {
     "codigo": "CON-027",
+    "foto_url": "/fotos/CON-027.jpg",
     "nome": "Cebola Pérola em Conserva",
     "linha": "Conservas",
     "origem": "receita",
@@ -898,6 +905,7 @@
   },
   {
     "codigo": "CON-028",
+    "foto_url": "/fotos/CON-028.jpg",
     "nome": "Alho-poró em Conserva",
     "linha": "Conservas",
     "origem": "receita",
@@ -930,6 +938,7 @@
   },
   {
     "codigo": "CON-029",
+    "foto_url": "/fotos/CON-029.jpg",
     "nome": "Tomate Cereja em Conserva",
     "linha": "Conservas",
     "origem": "receita",
@@ -962,6 +971,7 @@
   },
   {
     "codigo": "CON-030",
+    "foto_url": "/fotos/CON-030.jpg",
     "nome": "Picles de Berinjela em Cubos",
     "linha": "Conservas",
     "origem": "receita",
@@ -994,6 +1004,7 @@
   },
   {
     "codigo": "CON-031",
+    "foto_url": "/fotos/CON-031.jpg",
     "nome": "Batata Bolinha em Conserva",
     "linha": "Conservas",
     "origem": "receita",
@@ -1027,6 +1038,7 @@
   },
   {
     "codigo": "CON-032",
+    "foto_url": "/fotos/CON-032.jpg",
     "nome": "Palmito Pupunha em Conserva",
     "linha": "Conservas",
     "origem": "receita",
@@ -1058,6 +1070,7 @@
   },
   {
     "codigo": "CON-033",
+    "foto_url": "/fotos/CON-033.jpg",
     "nome": "Nabo em Conserva",
     "linha": "Conservas",
     "origem": "receita",
@@ -1090,6 +1103,7 @@
   },
   {
     "codigo": "CON-034",
+    "foto_url": "/fotos/CON-034.jpg",
     "nome": "Pepino Agridoce",
     "linha": "Conservas",
     "origem": "receita",
@@ -1122,6 +1136,7 @@
   },
   {
     "codigo": "CON-035",
+    "foto_url": "/fotos/CON-035.jpg",
     "nome": "Antepasto de Abobrinha",
     "linha": "Conservas",
     "origem": "receita",
