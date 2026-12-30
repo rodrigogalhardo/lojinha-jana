@@ -5516,6 +5516,7 @@
   },
   {
     "codigo": "GEL-001",
+    "foto_url": "/fotos/GEL-001.jpg",
     "nome": "Geleia de Pimenta Tradicional",
     "linha": "Geleias de pimenta",
     "origem": "receita",
@@ -5546,6 +5547,7 @@
   },
   {
     "codigo": "GEL-002",
+    "foto_url": "/fotos/GEL-002.jpg",
     "nome": "Geleia de Pimenta Biquinho",
     "linha": "Geleias de pimenta",
     "origem": "receita",
@@ -5576,6 +5578,7 @@
   },
   {
     "codigo": "GEL-003",
+    "foto_url": "/fotos/GEL-003.jpg",
     "nome": "Geleia de Dedo-de-moça",
     "linha": "Geleias de pimenta",
     "origem": "receita",
@@ -5606,6 +5609,7 @@
   },
   {
     "codigo": "GEL-004",
+    "foto_url": "/fotos/GEL-004.jpg",
     "nome": "Geleia de Malagueta",
     "linha": "Geleias de pimenta",
     "origem": "receita",
@@ -5636,6 +5640,7 @@
   },
   {
     "codigo": "GEL-005",
+    "foto_url": "/fotos/GEL-005.jpg",
     "nome": "Geleia de Mix de Pimentas",
     "linha": "Geleias de pimenta",
     "origem": "receita",
@@ -5667,6 +5672,7 @@
   },
   {
     "codigo": "GEL-006",
+    "foto_url": "/fotos/GEL-006.jpg",
     "nome": "Geleia de Pimenta com Alho",
     "linha": "Geleias de pimenta",
     "origem": "receita",
@@ -5698,6 +5704,7 @@
   },
   {
     "codigo": "GEL-007",
+    "foto_url": "/fotos/GEL-007.jpg",
     "nome": "Geleia de Pimenta com Gengibre",
     "linha": "Geleias de pimenta",
     "origem": "receita",
@@ -5729,6 +5736,7 @@
   },
   {
     "codigo": "GEL-008",
+    "foto_url": "/fotos/GEL-008.jpg",
     "nome": "Geleia de Pimenta com Ervas",
     "linha": "Geleias de pimenta",
     "origem": "receita",
@@ -5761,6 +5769,7 @@
   },
   {
     "codigo": "GEL-009",
+    "foto_url": "/fotos/GEL-009.jpg",
     "nome": "Geleia de Pimenta com Abacaxi",
     "linha": "Geleias de pimenta",
     "origem": "receita",
@@ -5792,6 +5801,7 @@
   },
   {
     "codigo": "GEL-010",
+    "foto_url": "/fotos/GEL-010.jpg",
     "nome": "Geleia de Pimenta com Manga",
     "linha": "Geleias de pimenta",
     "origem": "receita",
@@ -5823,6 +5833,7 @@
   },
   {
     "codigo": "GEL-011",
+    "foto_url": "/fotos/GEL-011.jpg",
     "nome": "Geleia de Pimenta com Maracujá",
     "linha": "Geleias de pimenta",
     "origem": "receita",
@@ -5853,6 +5864,7 @@
   },
   {
     "codigo": "GEL-012",
+    "foto_url": "/fotos/GEL-012.jpg",
     "nome": "Geleia de Pimenta com Goiaba",
     "linha": "Geleias de pimenta",
     "origem": "receita",
@@ -5883,6 +5895,7 @@
   },
   {
     "codigo": "GEL-013",
+    "foto_url": "/fotos/GEL-013.jpg",
     "nome": "Geleia de Pimenta com Caju",
     "linha": "Geleias de pimenta",
     "origem": "receita",
@@ -5914,6 +5927,7 @@
   },
   {
     "codigo": "GEL-014",
+    "foto_url": "/fotos/GEL-014.jpg",
     "nome": "Geleia de Pimenta com Acerola",
     "linha": "Geleias de pimenta",
     "origem": "receita",
@@ -5944,6 +5958,7 @@
   },
   {
     "codigo": "GEL-015",
+    "foto_url": "/fotos/GEL-015.jpg",
     "nome": "Geleia de Pimenta com Tamarindo",
     "linha": "Geleias de pimenta",
     "origem": "receita",
