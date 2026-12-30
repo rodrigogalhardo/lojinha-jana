@@ -1,0 +1,463 @@
+/* Casa Cumari — estilos dos componentes mobile.
+   Todo valor de cor, espaço e raio vem de tokens.json (variáveis --nome).
+   Classes com prefixo cc- para não colidir com o app que consumir este arquivo. */
+
+/* ---------- Base de uma tela ---------- */
+
+/* Fundo e texto padrão de qualquer tela do app */
+.cc-tela {
+  background: var(--papel);
+  color: var(--tinta);
+  font-family: var(--font-texto);
+  font-size: 16px;
+  line-height: 24px;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Anel de foco único do sistema: afastado 2px para cair sobre o papel */
+.cc-tela :focus-visible,
+.cc-foco:focus-visible {
+  outline: 2px solid var(--foco);
+  outline-offset: 2px;
+}
+
+/* Ícone Lucide: herda a cor do texto ao redor */
+.cc-icone {
+  width: 20px;
+  height: 20px;
+  flex: none;
+  stroke-width: 1.75;
+}
+.cc-icone--p {
+  width: 14px;
+  height: 14px;
+}
+
+/* ---------- Botao ---------- */
+
+/* Estrutura comum: altura de toque, pílula, texto em peso 500 */
+.cc-botao {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--espaco-2);
+  min-height: var(--toque);
+  padding: 0 var(--espaco-5);
+  border: 1.5px solid transparent;
+  border-radius: var(--raio-pilula);
+  font: 500 16px/24px var(--font-texto);
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 120ms ease;
+}
+
+/* Principal: uma por tela (pedir, salvar) */
+.cc-botao--principal {
+  background: var(--cumari);
+  color: var(--sobre-cumari);
+}
+.cc-botao--principal:active {
+  background: var(--cumari-escuro);
+}
+
+/* Secundário: contorno em tinta sobre o papel */
+.cc-botao--secundario {
+  background: transparent;
+  border-color: var(--tinta);
+  color: var(--tinta);
+}
+.cc-botao--secundario:active {
+  background: var(--papel-fundo);
+}
+
+/* Quieto: ação de texto, sem caixa */
+.cc-botao--quieto {
+  background: transparent;
+  padding: 0 var(--espaco-2);
+  color: var(--cumari-escuro);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Ocupa a largura do contêiner (padrão no celular) */
+.cc-botao--largo {
+  display: flex;
+  width: 100%;
+}
+
+/* Redondo: somar ou tirar um item, só com ícone */
+.cc-botao--redondo {
+  width: var(--toque);
+  padding: 0;
+}
+
+/* ---------- Campo ---------- */
+
+/* Rótulo acima, controle de 48px, ajuda ou erro abaixo */
+.cc-campo {
+  display: grid;
+  gap: var(--espaco-1);
+}
+.cc-campo__rotulo {
+  font: 500 14px/20px var(--font-texto);
+  color: var(--tinta);
+}
+.cc-campo__controle {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: var(--toque);
+  padding: 0 var(--espaco-4);
+  border: 1.5px solid var(--linha-forte);
+  border-radius: var(--raio-m);
+  background: var(--papel-alto);
+  color: var(--tinta);
+  font: 400 16px/24px var(--font-texto);
+}
+.cc-campo__controle::placeholder {
+  color: var(--tinta-suave);
+}
+.cc-campo__ajuda {
+  font: 400 14px/20px var(--font-texto);
+  color: var(--tinta-suave);
+}
+
+/* Erro: borda mais grossa, ícone e frase; nunca só a cor */
+.cc-campo--erro .cc-campo__controle {
+  border-color: var(--cumari-escuro);
+  border-width: 2px;
+}
+.cc-campo__erro {
+  display: flex;
+  align-items: center;
+  gap: var(--espaco-1);
+  font: 500 14px/20px var(--font-texto);
+  color: var(--cumari-escuro);
+}
+
+/* ---------- ChipFiltro ---------- */
+
+/* Fila rolável de filtros do catálogo */
+.cc-chips {
+  display: flex;
+  gap: var(--espaco-2);
+  overflow-x: auto;
+  padding: 3px;
+  scrollbar-width: none;
+}
+/* O chip tem 36px visíveis; o ::before estende o toque até 48px */
+.cc-chip {
+  position: relative;
+  flex: none;
+  min-height: 36px;
+  padding: 0 var(--espaco-4);
+  border: 1.5px solid var(--linha-forte);
+  border-radius: var(--raio-pilula);
+  background: var(--papel-alto);
+  color: var(--tinta);
+  font: 500 14px/20px var(--font-texto);
+  cursor: pointer;
+}
+.cc-chip::before {
+  content: "";
+  position: absolute;
+  inset: -7.5px 0;
+}
+/* Selecionado: inverte para tinta, diferença de luminosidade e não só de matiz */
+.cc-chip[aria-pressed="true"] {
+  background: var(--tinta);
+  border-color: var(--tinta);
+  color: var(--sobre-tinta);
+}
+
+/* ---------- SeloArdencia ---------- */
+
+/* Pílula com cinco pontos e a palavra do nível */
+.cc-ardencia {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--espaco-2);
+  padding: var(--espaco-1) var(--espaco-3) var(--espaco-1) var(--espaco-2);
+  border-radius: var(--raio-pilula);
+  font: 500 12px/16px var(--font-texto);
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+/* Trilho dos cinco pontos */
+.cc-ardencia__pontos {
+  display: inline-flex;
+  gap: 3px;
+}
+/* Ponto vazio: só contorno na cor do texto */
+.cc-ardencia__pontos i {
+  box-sizing: border-box;
+  width: 7px;
+  height: 7px;
+  border: 1.5px solid currentColor;
+  border-radius: 50%;
+}
+/* Cada nível pinta o fundo e preenche os N primeiros pontos */
+.cc-ardencia[data-nivel="1"] { background: var(--ardencia-1); color: var(--sobre-ardencia-clara); }
+.cc-ardencia[data-nivel="2"] { background: var(--ardencia-2); color: var(--sobre-ardencia-clara); }
+.cc-ardencia[data-nivel="3"] { background: var(--ardencia-3); color: var(--sobre-ardencia-clara); }
+.cc-ardencia[data-nivel="4"] { background: var(--ardencia-4); color: var(--sobre-ardencia-escura); }
+.cc-ardencia[data-nivel="5"] { background: var(--ardencia-5); color: var(--sobre-ardencia-escura); }
+.cc-ardencia[data-nivel="1"] i:nth-child(-n+1),
+.cc-ardencia[data-nivel="2"] i:nth-child(-n+2),
+.cc-ardencia[data-nivel="3"] i:nth-child(-n+3),
+.cc-ardencia[data-nivel="4"] i:nth-child(-n+4),
+.cc-ardencia[data-nivel="5"] i:nth-child(-n+5) {
+  background: currentColor;
+}
+
+/* ---------- SeloConservacao ---------- */
+
+/* Ícone + palavra: onde o cliente guarda o vidro */
+.cc-conservacao {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--espaco-1);
+  padding: var(--espaco-1) var(--espaco-3) var(--espaco-1) var(--espaco-2);
+  border-radius: var(--raio-pilula);
+  font: 500 12px/16px var(--font-texto);
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+/* Despensa: contorno discreto, é o caso sem restrição */
+.cc-conservacao--despensa {
+  border: 1.5px solid var(--folha);
+  padding-block: 2.5px;
+  color: var(--folha);
+}
+/* Geladeira: preenchido, é o aviso que o cliente não pode perder */
+.cc-conservacao--geladeira {
+  background: var(--geladeira);
+  color: var(--sobre-geladeira);
+}
+
+/* ---------- CardProduto ---------- */
+
+/* Card vertical para a grade de duas colunas do catálogo */
+.cc-produto {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espaco-2);
+  padding: var(--espaco-3);
+  border: 1px solid var(--linha);
+  border-radius: var(--raio-g);
+  background: var(--papel-alto);
+}
+/* Espaço quadrado da foto; sem foto, mostra o fundo rebaixado */
+.cc-produto__foto {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  border-radius: var(--raio-p);
+  background: var(--papel-fundo);
+  color: var(--tinta-suave);
+  font: 500 12px/16px var(--font-texto);
+  object-fit: cover;
+  width: 100%;
+}
+.cc-produto__nome {
+  margin: 0;
+  font: 500 17px/22px var(--font-display);
+  color: var(--tinta);
+}
+.cc-produto__apoio {
+  margin: 0;
+  font: 400 14px/20px var(--font-texto);
+  color: var(--tinta-suave);
+}
+/* Selos quebram linha em telas estreitas */
+.cc-produto__selos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--espaco-1);
+}
+/* Rodapé: preço à esquerda, botão de somar à direita, colado no fundo */
+.cc-produto__rodape {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: auto;
+}
+.cc-preco {
+  font: 500 20px/24px var(--font-display);
+  color: var(--tinta);
+  font-variant-numeric: lining-nums tabular-nums;
+}
+/* Grade do catálogo: duas colunas com calha espaco-3 */
+.cc-grade {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--espaco-3);
+}
+
+/* ---------- CardCombo ---------- */
+
+/* Card largo: o combo é um produto próprio, não um desconto */
+.cc-combo {
+  display: grid;
+  gap: var(--espaco-3);
+  padding: var(--espaco-4);
+  border: 1px solid var(--linha);
+  border-radius: var(--raio-g);
+  background: var(--papel-alto);
+}
+/* Etiqueta em mel com texto em tinta */
+.cc-etiqueta {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--espaco-1);
+  justify-self: start;
+  padding: var(--espaco-1) var(--espaco-3) var(--espaco-1) var(--espaco-2);
+  border-radius: var(--raio-pilula);
+  background: var(--mel);
+  color: var(--tinta);
+  font: 500 12px/16px var(--font-texto);
+  letter-spacing: 0.02em;
+}
+.cc-combo__nome {
+  margin: 0;
+  font: 500 24px/28px var(--font-display);
+}
+/* Lista do que vem no combo, separada por fios */
+.cc-combo__itens {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--linha);
+}
+.cc-combo__itens li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--espaco-2);
+  padding: var(--espaco-2) 0;
+  border-bottom: 1px solid var(--linha);
+  font: 400 14px/20px var(--font-texto);
+}
+.cc-combo__rodape {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--espaco-3);
+}
+
+/* ---------- BarraPedido ---------- */
+
+/* Barra presa ao rodapé enquanto há itens no pedido */
+.cc-barra {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--espaco-3);
+  padding: var(--espaco-3) var(--espaco-4);
+  border-top: 1px solid var(--linha);
+  border-radius: var(--raio-g) var(--raio-g) 0 0;
+  background: var(--papel-alto);
+}
+.cc-barra__resumo {
+  display: grid;
+}
+.cc-barra__itens {
+  font: 400 14px/20px var(--font-texto);
+  color: var(--tinta-suave);
+}
+
+/* ---------- NavInferior ---------- */
+
+/* Quatro abas, cada uma com ícone e palavra */
+.cc-nav {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
+  padding: var(--espaco-1) var(--espaco-2);
+  border-top: 1px solid var(--linha);
+  background: var(--papel-alto);
+}
+.cc-nav__aba {
+  display: grid;
+  justify-items: center;
+  gap: 2px;
+  min-height: var(--toque);
+  padding: var(--espaco-1) 0;
+  color: var(--tinta-suave);
+  font: 500 12px/16px var(--font-texto);
+  letter-spacing: 0.02em;
+  text-decoration: none;
+}
+/* O ícone fica numa pílula que acende na aba atual */
+.cc-nav__pilula {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 28px;
+  border-radius: var(--raio-pilula);
+}
+/* Aba atual: texto em tinta e pílula rebaixada (muda forma, não só cor) */
+.cc-nav__aba[aria-current="page"] {
+  color: var(--tinta);
+}
+.cc-nav__aba[aria-current="page"] .cc-nav__pilula {
+  background: var(--papel-fundo);
+}
+
+/* ---------- Interruptor ---------- */
+
+/* Linha do painel: texto à esquerda, interruptor à direita */
+.cc-interruptor {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--espaco-3);
+  width: 100%;
+  min-height: var(--toque);
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--tinta);
+  font: 400 16px/24px var(--font-texto);
+  text-align: left;
+  cursor: pointer;
+}
+/* Trilho desligado: rebaixado com borda */
+.cc-interruptor__trilho {
+  box-sizing: border-box;
+  flex: none;
+  width: 52px;
+  height: 32px;
+  padding: 3px;
+  border: 1.5px solid var(--linha-forte);
+  border-radius: var(--raio-pilula);
+  background: var(--papel-fundo);
+  transition: background-color 120ms ease;
+}
+/* Botão deslizante */
+.cc-interruptor__trilho::after {
+  content: "";
+  display: block;
+  width: 23px;
+  height: 23px;
+  border-radius: 50%;
+  background: var(--linha-forte);
+  transition: transform 120ms ease;
+}
+/* Ligado: trilho em folha e botão à direita (posição + cor) */
+.cc-interruptor[aria-checked="true"] .cc-interruptor__trilho {
+  border-color: var(--folha);
+  background: var(--folha);
+}
+.cc-interruptor[aria-checked="true"] .cc-interruptor__trilho::after {
+  background: var(--sobre-folha);
+  transform: translateX(20px);
+}
+
+/* Quem pediu menos movimento não vê as transições */
+@media (prefers-reduced-motion: reduce) {
+  .cc-botao,
+  .cc-interruptor__trilho,
+  .cc-interruptor__trilho::after {
+    transition: none;
+  }
+}
