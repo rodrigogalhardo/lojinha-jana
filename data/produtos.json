@@ -6290,6 +6290,7 @@
   {
     "codigo": "CAR-002",
     "nome": "Costela defumada e assada no bafo",
+    "foto_url": "/fotos/costela.jpg",
     "linha": "Carnes",
     "origem": "receita",
     "ativo": false,
