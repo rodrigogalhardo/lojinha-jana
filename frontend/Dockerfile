@@ -2,8 +2,10 @@
 FROM node:22-alpine AS build
 WORKDIR /app
 RUN corepack enable
-COPY package.json ./
-RUN pnpm install
+# Instala as dependencias de forma deterministica (versao do pnpm fixada em
+# package.json via packageManager; esbuild aprovado em pnpm.onlyBuiltDependencies).
+COPY package.json pnpm-lock.yaml ./
+RUN pnpm install --frozen-lockfile
 COPY . .
 RUN pnpm build
 

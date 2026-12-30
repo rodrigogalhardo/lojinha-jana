@@ -1,7 +1,8 @@
 # Inquilino Casa Cumari na VPS Hostinger (multi-inquilino atrás do Caddy do LAPOMED).
-# Aditivo: portas e volume próprios, nada compartilhado. O front NÃO publica porta —
-# entra na rede externa `lapomed_lapomed` com alias `casacumari`, e o Caddy faz
-# reverse_proxy para esse alias. Postgres e API ficam só na rede interna do projeto.
+# Isolamento total: REDE DEDICADA `casacumari_net`, só com db + api + front deste
+# projeto. Nao usa a rede compartilhada dos outros. O front nao publica porta; o
+# Caddy e conectado a `casacumari_net` por fora (docker network connect) e faz
+# reverse_proxy para o servico `casacumari`. Nada aqui toca os outros inquilinos.
 name: casacumari
 
 services:
@@ -36,8 +37,8 @@ services:
       db:
         condition: service_healthy
 
-  # Front nginx: serve a SPA e faz proxy de /api para o backend. O nome do serviço
-  # (`casacumari`) é o alias que o Caddy usa na rede compartilhada.
+  # Front nginx: serve a SPA e faz proxy de /api para o backend. O nome do servico
+  # (`casacumari`) e o alias que o Caddy usa dentro da rede dedicada.
   casacumari:
     build:
       context: ../frontend
@@ -50,17 +51,12 @@ services:
       - "80"
     depends_on:
       - backend
-    networks:
-      default: {}
-      proxy:
-        aliases:
-          - casacumari
 
 networks:
-  # Rede externa compartilhada, criada pelo compose do LAPOMED. O Caddy vive nela.
-  proxy:
-    external: true
-    name: lapomed_lapomed
+  # Rede DEDICADA do Casa Cumari. Nenhuma outra aplicacao entra aqui; o Caddy e
+  # conectado a ela por fora para alcancar o front. Isola db, api e front juntos.
+  default:
+    name: casacumari_net
 
 volumes:
   pgdata:
