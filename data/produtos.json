@@ -172,6 +172,7 @@
   },
   {
     "codigo": "CON-006",
+    "foto_url": "/fotos/CON-006.jpg",
     "nome": "Ovo de Codorna em Conserva",
     "linha": "Conservas",
     "origem": "receita",
@@ -207,6 +208,7 @@
   },
   {
     "codigo": "CON-007",
+    "foto_url": "/fotos/CON-007.jpg",
     "nome": "Cebola Roxa em Conserva",
     "linha": "Conservas",
     "origem": "receita",
@@ -239,6 +241,7 @@
   },
   {
     "codigo": "CON-008",
+    "foto_url": "/fotos/CON-008.jpg",
     "nome": "Azeitona Temperada",
     "linha": "Conservas",
     "origem": "receita",
@@ -272,6 +275,7 @@
   },
   {
     "codigo": "CON-009",
+    "foto_url": "/fotos/CON-009.jpg",
     "nome": "Alho Curtido em Vinagre",
     "linha": "Conservas",
     "origem": "receita",
@@ -304,6 +308,7 @@
   },
   {
     "codigo": "CON-010",
+    "foto_url": "/fotos/CON-010.jpg",
     "nome": "Champignon Marinado",
     "linha": "Conservas",
     "origem": "receita",
@@ -340,6 +345,7 @@
   },
   {
     "codigo": "CON-011",
+    "foto_url": "/fotos/CON-011.jpg",
     "nome": "Cenoura em Conserva",
     "linha": "Conservas",
     "origem": "receita",
@@ -372,6 +378,7 @@
   },
   {
     "codigo": "CON-012",
+    "foto_url": "/fotos/CON-012.jpg",
     "nome": "Couve-flor em Conserva",
     "linha": "Conservas",
     "origem": "receita",
@@ -404,6 +411,7 @@
   },
   {
     "codigo": "CON-013",
+    "foto_url": "/fotos/CON-013.jpg",
     "nome": "Beterraba em Conserva",
     "linha": "Conservas",
     "origem": "receita",
@@ -436,6 +444,7 @@
   },
   {
     "codigo": "CON-014",
+    "foto_url": "/fotos/CON-014.jpg",
     "nome": "Brócolis em Conserva",
     "linha": "Conservas",
     "origem": "receita",
@@ -468,6 +477,7 @@
   },
   {
     "codigo": "CON-015",
+    "foto_url": "/fotos/CON-015.jpg",
     "nome": "Vagem em Conserva",
     "linha": "Conservas",
     "origem": "receita",
@@ -500,6 +510,7 @@
   },
   {
     "codigo": "CON-016",
+    "foto_url": "/fotos/CON-016.jpg",
     "nome": "Chuchu em Conserva",
     "linha": "Conservas",
     "origem": "receita",
@@ -532,6 +543,7 @@
   },
   {
     "codigo": "CON-017",
+    "foto_url": "/fotos/CON-017.jpg",
     "nome": "Abobrinha em Conserva",
     "linha": "Conservas",
     "origem": "receita",
@@ -564,6 +576,7 @@
   },
   {
     "codigo": "CON-018",
+    "foto_url": "/fotos/CON-018.jpg",
     "nome": "Quiabo em Conserva",
     "linha": "Conservas",
     "origem": "receita",
@@ -596,6 +609,7 @@
   },
   {
     "codigo": "CON-019",
+    "foto_url": "/fotos/CON-019.jpg",
     "nome": "Jiló em Conserva",
     "linha": "Conservas",
     "origem": "receita",
@@ -628,6 +642,7 @@
   },
   {
     "codigo": "CON-020",
+    "foto_url": "/fotos/CON-020.jpg",
     "nome": "Rabanete em Conserva",
     "linha": "Conservas",
     "origem": "receita",
