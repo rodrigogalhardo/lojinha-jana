@@ -3264,6 +3264,7 @@
   },
   {
     "codigo": "PIM-001",
+    "foto_url": "/fotos/PIM-001.jpg",
     "nome": "Biquinho em Conserva",
     "linha": "Conservas de pimenta",
     "origem": "receita",
@@ -3295,6 +3296,7 @@
   },
   {
     "codigo": "PIM-002",
+    "foto_url": "/fotos/PIM-002.jpg",
     "nome": "Dedo-de-moça em Conserva",
     "linha": "Conservas de pimenta",
     "origem": "receita",
@@ -3326,6 +3328,7 @@
   },
   {
     "codigo": "PIM-003",
+    "foto_url": "/fotos/PIM-003.jpg",
     "nome": "Malagueta em Conserva",
     "linha": "Conservas de pimenta",
     "origem": "receita",
@@ -3357,6 +3360,7 @@
   },
   {
     "codigo": "PIM-004",
+    "foto_url": "/fotos/PIM-004.jpg",
     "nome": "Mix Colorido de Pimentas",
     "linha": "Conservas de pimenta",
     "origem": "receita",
@@ -3390,6 +3394,7 @@
   },
   {
     "codigo": "PIM-005",
+    "foto_url": "/fotos/PIM-005.jpg",
     "nome": "Cambuci em Conserva",
     "linha": "Conservas de pimenta",
     "origem": "receita",
@@ -3421,6 +3426,7 @@
   },
   {
     "codigo": "PIM-006",
+    "foto_url": "/fotos/PIM-006.jpg",
     "nome": "Pimenta de Bode em Conserva",
     "linha": "Conservas de pimenta",
     "origem": "receita",
@@ -3452,6 +3458,7 @@
   },
   {
     "codigo": "PIM-007",
+    "foto_url": "/fotos/PIM-007.jpg",
     "nome": "Cumari em Conserva",
     "linha": "Conservas de pimenta",
     "origem": "receita",
@@ -3483,6 +3490,7 @@
   },
   {
     "codigo": "PIM-008",
+    "foto_url": "/fotos/PIM-008.jpg",
     "nome": "Pimenta-de-cheiro em Conserva",
     "linha": "Conservas de pimenta",
     "origem": "receita",
@@ -3514,6 +3522,7 @@
   },
   {
     "codigo": "PIM-009",
+    "foto_url": "/fotos/PIM-009.jpg",
     "nome": "Pimenta Calabresa Fresca em Conserva",
     "linha": "Conservas de pimenta",
     "origem": "receita",
@@ -3545,6 +3554,7 @@
   },
   {
     "codigo": "PIM-010",
+    "foto_url": "/fotos/PIM-010.jpg",
     "nome": "Murupi em Conserva",
     "linha": "Conservas de pimenta",
     "origem": "receita",
@@ -3576,6 +3586,7 @@
   },
   {
     "codigo": "PIM-011",
+    "foto_url": "/fotos/PIM-011.jpg",
     "nome": "Olho-de-peixe em Conserva",
     "linha": "Conservas de pimenta",
     "origem": "receita",
@@ -3607,6 +3618,7 @@
   },
   {
     "codigo": "PIM-012",
+    "foto_url": "/fotos/PIM-012.jpg",
     "nome": "Pimenta Verde em Conserva",
     "linha": "Conservas de pimenta",
     "origem": "receita",
@@ -3639,6 +3651,7 @@
   },
   {
     "codigo": "PIM-013",
+    "foto_url": "/fotos/PIM-013.jpg",
     "nome": "Pimenta com Alho",
     "linha": "Conservas de pimenta",
     "origem": "receita",
@@ -3671,6 +3684,7 @@
   },
   {
     "codigo": "PIM-014",
+    "foto_url": "/fotos/PIM-014.jpg",
     "nome": "Pimenta com Cebola Roxa",
     "linha": "Conservas de pimenta",
     "origem": "receita",
@@ -3703,6 +3717,7 @@
   },
   {
     "codigo": "PIM-015",
+    "foto_url": "/fotos/PIM-015.jpg",
     "nome": "Pimenta com Cenoura",
     "linha": "Conservas de pimenta",
     "origem": "receita",
