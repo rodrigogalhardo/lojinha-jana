@@ -2607,6 +2607,7 @@
   },
   {
     "codigo": "CON-081",
+    "foto_url": "/fotos/CON-081.jpg",
     "nome": "Chutney de Cebola",
     "linha": "Conservas",
     "origem": "receita",
@@ -2639,6 +2640,7 @@
   },
   {
     "codigo": "CON-082",
+    "foto_url": "/fotos/CON-082.jpg",
     "nome": "Relish de Pepino",
     "linha": "Conservas",
     "origem": "receita",
@@ -2674,6 +2676,7 @@
   },
   {
     "codigo": "CON-083",
+    "foto_url": "/fotos/CON-083.jpg",
     "nome": "Relish de Milho",
     "linha": "Conservas",
     "origem": "receita",
@@ -2708,6 +2711,7 @@
   },
   {
     "codigo": "CON-084",
+    "foto_url": "/fotos/CON-084.jpg",
     "nome": "Pêssego em Calda",
     "linha": "Conservas",
     "origem": "receita",
@@ -2737,6 +2741,7 @@
   },
   {
     "codigo": "CON-085",
+    "foto_url": "/fotos/CON-085.jpg",
     "nome": "Figo em Calda",
     "linha": "Conservas",
     "origem": "receita",
@@ -2766,6 +2771,7 @@
   },
   {
     "codigo": "CON-086",
+    "foto_url": "/fotos/CON-086.jpg",
     "nome": "Abacaxi em Calda com Especiarias",
     "linha": "Conservas",
     "origem": "receita",
@@ -2796,6 +2802,7 @@
   },
   {
     "codigo": "CON-087",
+    "foto_url": "/fotos/CON-087.jpg",
     "nome": "Pera em Calda de Vinho",
     "linha": "Conservas",
     "origem": "receita",
@@ -2828,6 +2835,7 @@
   },
   {
     "codigo": "CON-088",
+    "foto_url": "/fotos/CON-088.jpg",
     "nome": "Ameixa em Conserva Agridoce",
     "linha": "Conservas",
     "origem": "receita",
@@ -2861,6 +2869,7 @@
   },
   {
     "codigo": "CON-089",
+    "foto_url": "/fotos/CON-089.jpg",
     "nome": "Laranja em Calda",
     "linha": "Conservas",
     "origem": "receita",
@@ -2891,6 +2900,7 @@
   },
   {
     "codigo": "CON-090",
+    "foto_url": "/fotos/CON-090.jpg",
     "nome": "Manga Agridoce em Conserva",
     "linha": "Conservas",
     "origem": "receita",
@@ -2923,6 +2933,7 @@
   },
   {
     "codigo": "CON-091",
+    "foto_url": "/fotos/CON-091.jpg",
     "nome": "Uva em Conserva Agridoce",
     "linha": "Conservas",
     "origem": "receita",
@@ -2955,6 +2966,7 @@
   },
   {
     "codigo": "CON-092",
+    "foto_url": "/fotos/CON-092.jpg",
     "nome": "Cebola Caramelizada em Conserva",
     "linha": "Conservas",
     "origem": "receita",
@@ -2986,6 +2998,7 @@
   },
   {
     "codigo": "CON-093",
+    "foto_url": "/fotos/CON-093.jpg",
     "nome": "Beterraba Agridoce com Laranja",
     "linha": "Conservas",
     "origem": "receita",
@@ -3019,6 +3032,7 @@
   },
   {
     "codigo": "CON-094",
+    "foto_url": "/fotos/CON-094.jpg",
     "nome": "Repolho Agridoce",
     "linha": "Conservas",
     "origem": "receita",
@@ -3051,6 +3065,7 @@
   },
   {
     "codigo": "CON-095",
+    "foto_url": "/fotos/CON-095.jpg",
     "nome": "Cenoura Agridoce com Gengibre",
     "linha": "Conservas",
     "origem": "receita",
@@ -3083,6 +3098,7 @@
   },
   {
     "codigo": "CON-096",
+    "foto_url": "/fotos/CON-096.jpg",
     "nome": "Picles de Manga Verde",
     "linha": "Conservas",
     "origem": "receita",
@@ -3116,6 +3132,7 @@
   },
   {
     "codigo": "CON-097",
+    "foto_url": "/fotos/CON-097.jpg",
     "nome": "Casca de Melancia em Conserva",
     "linha": "Conservas",
     "origem": "receita",
@@ -3150,6 +3167,7 @@
   },
   {
     "codigo": "CON-098",
+    "foto_url": "/fotos/CON-098.jpg",
     "nome": "Gengibre em Conserva",
     "linha": "Conservas",
     "origem": "receita",
@@ -3180,6 +3198,7 @@
   },
   {
     "codigo": "CON-099",
+    "foto_url": "/fotos/CON-099.jpg",
     "nome": "Limão Siciliano Curtido no Sal",
     "linha": "Conservas",
     "origem": "receita",
@@ -3210,6 +3229,7 @@
   },
   {
     "codigo": "CON-100",
+    "foto_url": "/fotos/CON-100.jpg",
     "nome": "Tomate Verde em Conserva",
     "linha": "Conservas",
     "origem": "receita",
