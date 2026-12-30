@@ -1663,6 +1663,7 @@
   },
   {
     "codigo": "CON-051",
+    "foto_url": "/fotos/CON-051.jpg",
     "nome": "Pasta de Pimentão Vermelho",
     "linha": "Conservas",
     "origem": "receita",
@@ -1694,6 +1695,7 @@
   },
   {
     "codigo": "CON-052",
+    "foto_url": "/fotos/CON-052.jpg",
     "nome": "Pasta de Berinjela Defumada",
     "linha": "Conservas",
     "origem": "receita",
@@ -1726,6 +1728,7 @@
   },
   {
     "codigo": "CON-053",
+    "foto_url": "/fotos/CON-053.jpg",
     "nome": "Pasta de Grão-de-bico com Páprica",
     "linha": "Conservas",
     "origem": "receita",
@@ -1759,6 +1762,7 @@
   },
   {
     "codigo": "CON-054",
+    "foto_url": "/fotos/CON-054.jpg",
     "nome": "Pasta de Castanha-de-caju com Ervas",
     "linha": "Conservas",
     "origem": "receita",
@@ -1794,6 +1798,7 @@
   },
   {
     "codigo": "CON-055",
+    "foto_url": "/fotos/CON-055.jpg",
     "nome": "Azeite de Alho Desidratado",
     "linha": "Conservas",
     "origem": "receita",
@@ -1823,6 +1828,7 @@
   },
   {
     "codigo": "CON-056",
+    "foto_url": "/fotos/CON-056.jpg",
     "nome": "Azeite de Ervas Finas",
     "linha": "Conservas",
     "origem": "receita",
@@ -1853,6 +1859,7 @@
   },
   {
     "codigo": "CON-057",
+    "foto_url": "/fotos/CON-057.jpg",
     "nome": "Azeite de Pimenta Calabresa",
     "linha": "Conservas",
     "origem": "receita",
@@ -1882,6 +1889,7 @@
   },
   {
     "codigo": "CON-058",
+    "foto_url": "/fotos/CON-058.jpg",
     "nome": "Azeite de Alecrim e Limão",
     "linha": "Conservas",
     "origem": "receita",
@@ -1911,6 +1919,7 @@
   },
   {
     "codigo": "CON-059",
+    "foto_url": "/fotos/CON-059.jpg",
     "nome": "Azeite de Páprica Defumada",
     "linha": "Conservas",
     "origem": "receita",
@@ -1940,6 +1949,7 @@
   },
   {
     "codigo": "CON-060",
+    "foto_url": "/fotos/CON-060.jpg",
     "nome": "Azeite de Cogumelo Seco",
     "linha": "Conservas",
     "origem": "receita",
@@ -1970,6 +1980,7 @@
   },
   {
     "codigo": "CON-061",
+    "foto_url": "/fotos/CON-061.jpg",
     "nome": "Alho Confitado",
     "linha": "Conservas",
     "origem": "receita",
@@ -2000,6 +2011,7 @@
   },
   {
     "codigo": "CON-062",
+    "foto_url": "/fotos/CON-062.jpg",
     "nome": "Tomate Cereja Confitado",
     "linha": "Conservas",
     "origem": "receita",
@@ -2031,6 +2043,7 @@
   },
   {
     "codigo": "CON-063",
+    "foto_url": "/fotos/CON-063.jpg",
     "nome": "Chimichurri em Óleo",
     "linha": "Conservas",
     "origem": "receita",
@@ -2063,6 +2076,7 @@
   },
   {
     "codigo": "CON-064",
+    "foto_url": "/fotos/CON-064.jpg",
     "nome": "Queijo em Azeite",
     "linha": "Conservas",
     "origem": "receita",
@@ -2096,6 +2110,7 @@
   },
   {
     "codigo": "CON-065",
+    "foto_url": "/fotos/CON-065.jpg",
     "nome": "Ervas Frescas em Azeite",
     "linha": "Conservas",
     "origem": "receita",
