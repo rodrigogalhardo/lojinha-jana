@@ -3750,6 +3750,7 @@
   },
   {
     "codigo": "PIM-016",
+    "foto_url": "/fotos/PIM-016.jpg",
     "nome": "Pimenta com Couve-flor",
     "linha": "Conservas de pimenta",
     "origem": "receita",
@@ -3782,6 +3783,7 @@
   },
   {
     "codigo": "PIM-017",
+    "foto_url": "/fotos/PIM-017.jpg",
     "nome": "Pimenta com Azeitona",
     "linha": "Conservas de pimenta",
     "origem": "receita",
@@ -3814,6 +3816,7 @@
   },
   {
     "codigo": "PIM-018",
+    "foto_url": "/fotos/PIM-018.jpg",
     "nome": "Pimenta com Ervas",
     "linha": "Conservas de pimenta",
     "origem": "receita",
@@ -3847,6 +3850,7 @@
   },
   {
     "codigo": "PIM-019",
+    "foto_url": "/fotos/PIM-019.jpg",
     "nome": "Pimenta com Limão",
     "linha": "Conservas de pimenta",
     "origem": "receita",
@@ -3879,6 +3883,7 @@
   },
   {
     "codigo": "PIM-020",
+    "foto_url": "/fotos/PIM-020.jpg",
     "nome": "Pimenta com Gengibre",
     "linha": "Conservas de pimenta",
     "origem": "receita",
@@ -3911,6 +3916,7 @@
   },
   {
     "codigo": "PIM-021",
+    "foto_url": "/fotos/PIM-021.jpg",
     "nome": "Pimenta com Pepino",
     "linha": "Conservas de pimenta",
     "origem": "receita",
@@ -3943,6 +3949,7 @@
   },
   {
     "codigo": "PIM-022",
+    "foto_url": "/fotos/PIM-022.jpg",
     "nome": "Pimenta com Tomate-cereja",
     "linha": "Conservas de pimenta",
     "origem": "receita",
@@ -3975,6 +3982,7 @@
   },
   {
     "codigo": "PIM-023",
+    "foto_url": "/fotos/PIM-023.jpg",
     "nome": "Pimenta Agridoce",
     "linha": "Conservas de pimenta",
     "origem": "receita",
@@ -4007,6 +4015,7 @@
   },
   {
     "codigo": "PIM-024",
+    "foto_url": "/fotos/PIM-024.jpg",
     "nome": "Pimenta com Mel",
     "linha": "Conservas de pimenta",
     "origem": "receita",
@@ -4038,6 +4047,7 @@
   },
   {
     "codigo": "PIM-025",
+    "foto_url": "/fotos/PIM-025.jpg",
     "nome": "Pimenta com Melado",
     "linha": "Conservas de pimenta",
     "origem": "receita",
@@ -4069,6 +4079,7 @@
   },
   {
     "codigo": "PIM-026",
+    "foto_url": "/fotos/PIM-026.jpg",
     "nome": "Pimenta Recheada com Queijo",
     "linha": "Conservas de pimenta",
     "origem": "receita",
@@ -4102,6 +4113,7 @@
   },
   {
     "codigo": "PIM-027",
+    "foto_url": "/fotos/PIM-027.jpg",
     "nome": "Pimenta Recheada com Atum",
     "linha": "Conservas de pimenta",
     "origem": "receita",
@@ -4135,6 +4147,7 @@
   },
   {
     "codigo": "PIM-028",
+    "foto_url": "/fotos/PIM-028.jpg",
     "nome": "Pimenta Recheada com Pasta de Castanha",
     "linha": "Conservas de pimenta",
     "origem": "receita",
@@ -4167,6 +4180,7 @@
   },
   {
     "codigo": "PIM-029",
+    "foto_url": "/fotos/PIM-029.jpg",
     "nome": "Pimenta Defumada em Conserva",
     "linha": "Conservas de pimenta",
     "origem": "receita",
@@ -4199,6 +4213,7 @@
   },
   {
     "codigo": "PIM-030",
+    "foto_url": "/fotos/PIM-030.jpg",
     "nome": "Pimenta Curtida com Cachaça",
     "linha": "Conservas de pimenta",
     "origem": "receita",
