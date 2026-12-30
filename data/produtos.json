@@ -4564,6 +4564,7 @@
   },
   {
     "codigo": "MOL-001",
+    "foto_url": "/fotos/MOL-001.jpg",
     "nome": "Molho fermentado clássico",
     "linha": "Molhos de pimenta",
     "origem": "receita",
@@ -4594,6 +4595,7 @@
   },
   {
     "codigo": "MOL-002",
+    "foto_url": "/fotos/MOL-002.jpg",
     "nome": "Molho tipo tabasco",
     "linha": "Molhos de pimenta",
     "origem": "receita",
@@ -4622,6 +4624,7 @@
   },
   {
     "codigo": "MOL-003",
+    "foto_url": "/fotos/MOL-003.jpg",
     "nome": "Molho tipo sriracha",
     "linha": "Molhos de pimenta",
     "origem": "receita",
@@ -4653,6 +4656,7 @@
   },
   {
     "codigo": "MOL-004",
+    "foto_url": "/fotos/MOL-004.jpg",
     "nome": "Molho fermentado de malagueta",
     "linha": "Molhos de pimenta",
     "origem": "receita",
@@ -4684,6 +4688,7 @@
   },
   {
     "codigo": "MOL-005",
+    "foto_url": "/fotos/MOL-005.jpg",
     "nome": "Molho fermentado verde",
     "linha": "Molhos de pimenta",
     "origem": "receita",
@@ -4715,6 +4720,7 @@
   },
   {
     "codigo": "MOL-006",
+    "foto_url": "/fotos/MOL-006.jpg",
     "nome": "Molho fermentado com alho",
     "linha": "Molhos de pimenta",
     "origem": "receita",
@@ -4746,6 +4752,7 @@
   },
   {
     "codigo": "MOL-007",
+    "foto_url": "/fotos/MOL-007.jpg",
     "nome": "Molho de dedo-de-moça",
     "linha": "Molhos de pimenta",
     "origem": "receita",
@@ -4777,6 +4784,7 @@
   },
   {
     "codigo": "MOL-008",
+    "foto_url": "/fotos/MOL-008.jpg",
     "nome": "Molho de malagueta com alho",
     "linha": "Molhos de pimenta",
     "origem": "receita",
@@ -4808,6 +4816,7 @@
   },
   {
     "codigo": "MOL-009",
+    "foto_url": "/fotos/MOL-009.jpg",
     "nome": "Molho de pimenta de bode",
     "linha": "Molhos de pimenta",
     "origem": "receita",
@@ -4840,6 +4849,7 @@
   },
   {
     "codigo": "MOL-010",
+    "foto_url": "/fotos/MOL-010.jpg",
     "nome": "Molho verde",
     "linha": "Molhos de pimenta",
     "origem": "receita",
@@ -4871,6 +4881,7 @@
   },
   {
     "codigo": "MOL-011",
+    "foto_url": "/fotos/MOL-011.jpg",
     "nome": "Molho vermelho",
     "linha": "Molhos de pimenta",
     "origem": "receita",
@@ -4903,6 +4914,7 @@
   },
   {
     "codigo": "MOL-012",
+    "foto_url": "/fotos/MOL-012.jpg",
     "nome": "Molho de pimenta defumada",
     "linha": "Molhos de pimenta",
     "origem": "receita",
@@ -4935,6 +4947,7 @@
   },
   {
     "codigo": "MOL-013",
+    "foto_url": "/fotos/MOL-013.jpg",
     "nome": "Molho de pimenta com limão",
     "linha": "Molhos de pimenta",
     "origem": "receita",
@@ -4967,6 +4980,7 @@
   },
   {
     "codigo": "MOL-014",
+    "foto_url": "/fotos/MOL-014.jpg",
     "nome": "Molho com cebola caramelizada",
     "linha": "Molhos de pimenta",
     "origem": "receita",
@@ -4999,6 +5013,7 @@
   },
   {
     "codigo": "MOL-015",
+    "foto_url": "/fotos/MOL-015.jpg",
     "nome": "Molho de pimenta com tomate",
     "linha": "Molhos de pimenta",
     "origem": "receita",
