@@ -1169,6 +1169,7 @@
   },
   {
     "codigo": "CON-036",
+    "foto_url": "/fotos/CON-036.jpg",
     "nome": "Antepasto de Pimentão Assado",
     "linha": "Conservas",
     "origem": "receita",
@@ -1200,6 +1201,7 @@
   },
   {
     "codigo": "CON-037",
+    "foto_url": "/fotos/CON-037.jpg",
     "nome": "Caponata",
     "linha": "Conservas",
     "origem": "receita",
@@ -1233,6 +1235,7 @@
   },
   {
     "codigo": "CON-038",
+    "foto_url": "/fotos/CON-038.jpg",
     "nome": "Antepasto de Champignon",
     "linha": "Conservas",
     "origem": "receita",
@@ -1265,6 +1268,7 @@
   },
   {
     "codigo": "CON-039",
+    "foto_url": "/fotos/CON-039.jpg",
     "nome": "Antepasto de Palmito",
     "linha": "Conservas",
     "origem": "receita",
@@ -1297,6 +1301,7 @@
   },
   {
     "codigo": "CON-040",
+    "foto_url": "/fotos/CON-040.jpg",
     "nome": "Antepasto de Alcachofra",
     "linha": "Conservas",
     "origem": "receita",
@@ -1329,6 +1334,7 @@
   },
   {
     "codigo": "CON-041",
+    "foto_url": "/fotos/CON-041.jpg",
     "nome": "Antepasto de Cogumelos Mistos",
     "linha": "Conservas",
     "origem": "receita",
@@ -1362,6 +1368,7 @@
   },
   {
     "codigo": "CON-042",
+    "foto_url": "/fotos/CON-042.jpg",
     "nome": "Antepasto de Cenoura com Cominho",
     "linha": "Conservas",
     "origem": "receita",
@@ -1394,6 +1401,7 @@
   },
   {
     "codigo": "CON-043",
+    "foto_url": "/fotos/CON-043.jpg",
     "nome": "Antepasto de Couve-flor ao Curry",
     "linha": "Conservas",
     "origem": "receita",
@@ -1426,6 +1434,7 @@
   },
   {
     "codigo": "CON-044",
+    "foto_url": "/fotos/CON-044.jpg",
     "nome": "Antepasto de Abóbora Agridoce",
     "linha": "Conservas",
     "origem": "receita",
@@ -1458,6 +1467,7 @@
   },
   {
     "codigo": "CON-045",
+    "foto_url": "/fotos/CON-045.jpg",
     "nome": "Antepasto de Brócolis com Alho",
     "linha": "Conservas",
     "origem": "receita",
@@ -1489,6 +1499,7 @@
   },
   {
     "codigo": "CON-046",
+    "foto_url": "/fotos/CON-046.jpg",
     "nome": "Antepasto de Vagem com Tomate",
     "linha": "Conservas",
     "origem": "receita",
@@ -1522,6 +1533,7 @@
   },
   {
     "codigo": "CON-047",
+    "foto_url": "/fotos/CON-047.jpg",
     "nome": "Pasta de Tomate Seco",
     "linha": "Conservas",
     "origem": "receita",
@@ -1554,6 +1566,7 @@
   },
   {
     "codigo": "CON-048",
+    "foto_url": "/fotos/CON-048.jpg",
     "nome": "Pasta de Azeitona Preta",
     "linha": "Conservas",
     "origem": "receita",
@@ -1585,6 +1598,7 @@
   },
   {
     "codigo": "CON-049",
+    "foto_url": "/fotos/CON-049.jpg",
     "nome": "Pasta de Azeitona Verde com Amêndoas",
     "linha": "Conservas",
     "origem": "receita",
@@ -1618,6 +1632,7 @@
   },
   {
     "codigo": "CON-050",
+    "foto_url": "/fotos/CON-050.jpg",
     "nome": "Patê de Alho Assado",
     "linha": "Conservas",
     "origem": "receita",
