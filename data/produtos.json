@@ -2,6 +2,7 @@
   {
     "codigo": "CON-001",
     "nome": "Antepasto de Berinjela",
+    "foto_url": "/fotos/CON-001.jpg",
     "linha": "Conservas",
     "origem": "receita",
     "ativo": false,
@@ -34,6 +35,7 @@
   {
     "codigo": "CON-002",
     "nome": "Picles de Legumes Mistos",
+    "foto_url": "/fotos/CON-002.jpg",
     "linha": "Conservas",
     "origem": "receita",
     "ativo": false,
@@ -71,6 +73,7 @@
   {
     "codigo": "CON-003",
     "nome": "Tomate Seco em Azeite",
+    "foto_url": "/fotos/CON-003.jpg",
     "linha": "Conservas",
     "origem": "receita",
     "ativo": false,
@@ -103,6 +106,7 @@
   {
     "codigo": "CON-004",
     "nome": "Pepino em Conserva",
+    "foto_url": "/fotos/CON-004.jpg",
     "linha": "Conservas",
     "origem": "receita",
     "ativo": false,
@@ -136,6 +140,7 @@
   {
     "codigo": "CON-005",
     "nome": "Pimenta Biquinho em Conserva",
+    "foto_url": "/fotos/CON-005.jpg",
     "linha": "Conservas",
     "origem": "receita",
     "ativo": false,
@@ -167,6 +172,7 @@
   },
   {
     "codigo": "CON-006",
+    "foto_url": "/fotos/CON-006.jpg",
     "nome": "Ovo de Codorna em Conserva",
     "linha": "Conservas",
     "origem": "receita",
@@ -202,6 +208,7 @@
   },
   {
     "codigo": "CON-007",
+    "foto_url": "/fotos/CON-007.jpg",
     "nome": "Cebola Roxa em Conserva",
     "linha": "Conservas",
     "origem": "receita",
@@ -234,6 +241,7 @@
   },
   {
     "codigo": "CON-008",
+    "foto_url": "/fotos/CON-008.jpg",
     "nome": "Azeitona Temperada",
     "linha": "Conservas",
     "origem": "receita",
@@ -267,6 +275,7 @@
   },
   {
     "codigo": "CON-009",
+    "foto_url": "/fotos/CON-009.jpg",
     "nome": "Alho Curtido em Vinagre",
     "linha": "Conservas",
     "origem": "receita",
@@ -299,6 +308,7 @@
   },
   {
     "codigo": "CON-010",
+    "foto_url": "/fotos/CON-010.jpg",
     "nome": "Champignon Marinado",
     "linha": "Conservas",
     "origem": "receita",
@@ -335,6 +345,7 @@
   },
   {
     "codigo": "CON-011",
+    "foto_url": "/fotos/CON-011.jpg",
     "nome": "Cenoura em Conserva",
     "linha": "Conservas",
     "origem": "receita",
@@ -367,6 +378,7 @@
   },
   {
     "codigo": "CON-012",
+    "foto_url": "/fotos/CON-012.jpg",
     "nome": "Couve-flor em Conserva",
     "linha": "Conservas",
     "origem": "receita",
@@ -399,6 +411,7 @@
   },
   {
     "codigo": "CON-013",
+    "foto_url": "/fotos/CON-013.jpg",
     "nome": "Beterraba em Conserva",
     "linha": "Conservas",
     "origem": "receita",
@@ -431,6 +444,7 @@
   },
   {
     "codigo": "CON-014",
+    "foto_url": "/fotos/CON-014.jpg",
     "nome": "Brócolis em Conserva",
     "linha": "Conservas",
     "origem": "receita",
@@ -463,6 +477,7 @@
   },
   {
     "codigo": "CON-015",
+    "foto_url": "/fotos/CON-015.jpg",
     "nome": "Vagem em Conserva",
     "linha": "Conservas",
     "origem": "receita",
@@ -495,6 +510,7 @@
   },
   {
     "codigo": "CON-016",
+    "foto_url": "/fotos/CON-016.jpg",
     "nome": "Chuchu em Conserva",
     "linha": "Conservas",
     "origem": "receita",
@@ -527,6 +543,7 @@
   },
   {
     "codigo": "CON-017",
+    "foto_url": "/fotos/CON-017.jpg",
     "nome": "Abobrinha em Conserva",
     "linha": "Conservas",
     "origem": "receita",
@@ -559,6 +576,7 @@
   },
   {
     "codigo": "CON-018",
+    "foto_url": "/fotos/CON-018.jpg",
     "nome": "Quiabo em Conserva",
     "linha": "Conservas",
     "origem": "receita",
@@ -591,6 +609,7 @@
   },
   {
     "codigo": "CON-019",
+    "foto_url": "/fotos/CON-019.jpg",
     "nome": "Jiló em Conserva",
     "linha": "Conservas",
     "origem": "receita",
@@ -623,6 +642,7 @@
   },
   {
     "codigo": "CON-020",
+    "foto_url": "/fotos/CON-020.jpg",
     "nome": "Rabanete em Conserva",
     "linha": "Conservas",
     "origem": "receita",
@@ -655,6 +675,7 @@
   },
   {
     "codigo": "CON-021",
+    "foto_url": "/fotos/CON-021.jpg",
     "nome": "Repolho Roxo em Conserva",
     "linha": "Conservas",
     "origem": "receita",
@@ -687,6 +708,7 @@
   },
   {
     "codigo": "CON-022",
+    "foto_url": "/fotos/CON-022.jpg",
     "nome": "Pimentão Colorido em Conserva",
     "linha": "Conservas",
     "origem": "receita",
@@ -719,6 +741,7 @@
   },
   {
     "codigo": "CON-023",
+    "foto_url": "/fotos/CON-023.jpg",
     "nome": "Milho Verde em Conserva",
     "linha": "Conservas",
     "origem": "receita",
@@ -750,6 +773,7 @@
   },
   {
     "codigo": "CON-024",
+    "foto_url": "/fotos/CON-024.jpg",
     "nome": "Ervilha Torta em Conserva",
     "linha": "Conservas",
     "origem": "receita",
@@ -782,6 +806,7 @@
   },
   {
     "codigo": "CON-025",
+    "foto_url": "/fotos/CON-025.jpg",
     "nome": "Aspargo em Conserva",
     "linha": "Conservas",
     "origem": "receita",
@@ -814,6 +839,7 @@
   },
   {
     "codigo": "CON-026",
+    "foto_url": "/fotos/CON-026.jpg",
     "nome": "Alcachofra em Conserva",
     "linha": "Conservas",
     "origem": "receita",
@@ -846,6 +872,7 @@
   },
   {
     "codigo": "CON-027",
+    "foto_url": "/fotos/CON-027.jpg",
     "nome": "Cebola Pérola em Conserva",
     "linha": "Conservas",
     "origem": "receita",
@@ -878,6 +905,7 @@
   },
   {
     "codigo": "CON-028",
+    "foto_url": "/fotos/CON-028.jpg",
     "nome": "Alho-poró em Conserva",
     "linha": "Conservas",
     "origem": "receita",
@@ -910,6 +938,7 @@
   },
   {
     "codigo": "CON-029",
+    "foto_url": "/fotos/CON-029.jpg",
     "nome": "Tomate Cereja em Conserva",
     "linha": "Conservas",
     "origem": "receita",
@@ -942,6 +971,7 @@
   },
   {
     "codigo": "CON-030",
+    "foto_url": "/fotos/CON-030.jpg",
     "nome": "Picles de Berinjela em Cubos",
     "linha": "Conservas",
     "origem": "receita",
@@ -974,6 +1004,7 @@
   },
   {
     "codigo": "CON-031",
+    "foto_url": "/fotos/CON-031.jpg",
     "nome": "Batata Bolinha em Conserva",
     "linha": "Conservas",
     "origem": "receita",
@@ -1007,6 +1038,7 @@
   },
   {
     "codigo": "CON-032",
+    "foto_url": "/fotos/CON-032.jpg",
     "nome": "Palmito Pupunha em Conserva",
     "linha": "Conservas",
     "origem": "receita",
@@ -1038,6 +1070,7 @@
   },
   {
     "codigo": "CON-033",
+    "foto_url": "/fotos/CON-033.jpg",
     "nome": "Nabo em Conserva",
     "linha": "Conservas",
     "origem": "receita",
@@ -1070,6 +1103,7 @@
   },
   {
     "codigo": "CON-034",
+    "foto_url": "/fotos/CON-034.jpg",
     "nome": "Pepino Agridoce",
     "linha": "Conservas",
     "origem": "receita",
@@ -1102,6 +1136,7 @@
   },
   {
     "codigo": "CON-035",
+    "foto_url": "/fotos/CON-035.jpg",
     "nome": "Antepasto de Abobrinha",
     "linha": "Conservas",
     "origem": "receita",
@@ -1134,6 +1169,7 @@
   },
   {
     "codigo": "CON-036",
+    "foto_url": "/fotos/CON-036.jpg",
     "nome": "Antepasto de Pimentão Assado",
     "linha": "Conservas",
     "origem": "receita",
@@ -1165,6 +1201,7 @@
   },
   {
     "codigo": "CON-037",
+    "foto_url": "/fotos/CON-037.jpg",
     "nome": "Caponata",
     "linha": "Conservas",
     "origem": "receita",
@@ -1198,6 +1235,7 @@
   },
   {
     "codigo": "CON-038",
+    "foto_url": "/fotos/CON-038.jpg",
     "nome": "Antepasto de Champignon",
     "linha": "Conservas",
     "origem": "receita",
@@ -1230,6 +1268,7 @@
   },
   {
     "codigo": "CON-039",
+    "foto_url": "/fotos/CON-039.jpg",
     "nome": "Antepasto de Palmito",
     "linha": "Conservas",
     "origem": "receita",
@@ -1262,6 +1301,7 @@
   },
   {
     "codigo": "CON-040",
+    "foto_url": "/fotos/CON-040.jpg",
     "nome": "Antepasto de Alcachofra",
     "linha": "Conservas",
     "origem": "receita",
@@ -1294,6 +1334,7 @@
   },
   {
     "codigo": "CON-041",
+    "foto_url": "/fotos/CON-041.jpg",
     "nome": "Antepasto de Cogumelos Mistos",
     "linha": "Conservas",
     "origem": "receita",
@@ -1327,6 +1368,7 @@
   },
   {
     "codigo": "CON-042",
+    "foto_url": "/fotos/CON-042.jpg",
     "nome": "Antepasto de Cenoura com Cominho",
     "linha": "Conservas",
     "origem": "receita",
@@ -1359,6 +1401,7 @@
   },
   {
     "codigo": "CON-043",
+    "foto_url": "/fotos/CON-043.jpg",
     "nome": "Antepasto de Couve-flor ao Curry",
     "linha": "Conservas",
     "origem": "receita",
@@ -1391,6 +1434,7 @@
   },
   {
     "codigo": "CON-044",
+    "foto_url": "/fotos/CON-044.jpg",
     "nome": "Antepasto de Abóbora Agridoce",
     "linha": "Conservas",
     "origem": "receita",
@@ -1423,6 +1467,7 @@
   },
   {
     "codigo": "CON-045",
+    "foto_url": "/fotos/CON-045.jpg",
     "nome": "Antepasto de Brócolis com Alho",
     "linha": "Conservas",
     "origem": "receita",
@@ -1454,6 +1499,7 @@
   },
   {
     "codigo": "CON-046",
+    "foto_url": "/fotos/CON-046.jpg",
     "nome": "Antepasto de Vagem com Tomate",
     "linha": "Conservas",
     "origem": "receita",
@@ -1487,6 +1533,7 @@
   },
   {
     "codigo": "CON-047",
+    "foto_url": "/fotos/CON-047.jpg",
     "nome": "Pasta de Tomate Seco",
     "linha": "Conservas",
     "origem": "receita",
@@ -1519,6 +1566,7 @@
   },
   {
     "codigo": "CON-048",
+    "foto_url": "/fotos/CON-048.jpg",
     "nome": "Pasta de Azeitona Preta",
     "linha": "Conservas",
     "origem": "receita",
@@ -1550,6 +1598,7 @@
   },
   {
     "codigo": "CON-049",
+    "foto_url": "/fotos/CON-049.jpg",
     "nome": "Pasta de Azeitona Verde com Amêndoas",
     "linha": "Conservas",
     "origem": "receita",
@@ -1583,6 +1632,7 @@
   },
   {
     "codigo": "CON-050",
+    "foto_url": "/fotos/CON-050.jpg",
     "nome": "Patê de Alho Assado",
     "linha": "Conservas",
     "origem": "receita",
@@ -1613,6 +1663,7 @@
   },
   {
     "codigo": "CON-051",
+    "foto_url": "/fotos/CON-051.jpg",
     "nome": "Pasta de Pimentão Vermelho",
     "linha": "Conservas",
     "origem": "receita",
@@ -1644,6 +1695,7 @@
   },
   {
     "codigo": "CON-052",
+    "foto_url": "/fotos/CON-052.jpg",
     "nome": "Pasta de Berinjela Defumada",
     "linha": "Conservas",
     "origem": "receita",
@@ -1676,6 +1728,7 @@
   },
   {
     "codigo": "CON-053",
+    "foto_url": "/fotos/CON-053.jpg",
     "nome": "Pasta de Grão-de-bico com Páprica",
     "linha": "Conservas",
     "origem": "receita",
@@ -1709,6 +1762,7 @@
   },
   {
     "codigo": "CON-054",
+    "foto_url": "/fotos/CON-054.jpg",
     "nome": "Pasta de Castanha-de-caju com Ervas",
     "linha": "Conservas",
     "origem": "receita",
@@ -1744,6 +1798,7 @@
   },
   {
     "codigo": "CON-055",
+    "foto_url": "/fotos/CON-055.jpg",
     "nome": "Azeite de Alho Desidratado",
     "linha": "Conservas",
     "origem": "receita",
@@ -1773,6 +1828,7 @@
   },
   {
     "codigo": "CON-056",
+    "foto_url": "/fotos/CON-056.jpg",
     "nome": "Azeite de Ervas Finas",
     "linha": "Conservas",
     "origem": "receita",
@@ -1803,6 +1859,7 @@
   },
   {
     "codigo": "CON-057",
+    "foto_url": "/fotos/CON-057.jpg",
     "nome": "Azeite de Pimenta Calabresa",
     "linha": "Conservas",
     "origem": "receita",
@@ -1832,6 +1889,7 @@
   },
   {
     "codigo": "CON-058",
+    "foto_url": "/fotos/CON-058.jpg",
     "nome": "Azeite de Alecrim e Limão",
     "linha": "Conservas",
     "origem": "receita",
@@ -1861,6 +1919,7 @@
   },
   {
     "codigo": "CON-059",
+    "foto_url": "/fotos/CON-059.jpg",
     "nome": "Azeite de Páprica Defumada",
     "linha": "Conservas",
     "origem": "receita",
@@ -1890,6 +1949,7 @@
   },
   {
     "codigo": "CON-060",
+    "foto_url": "/fotos/CON-060.jpg",
     "nome": "Azeite de Cogumelo Seco",
     "linha": "Conservas",
     "origem": "receita",
@@ -1920,6 +1980,7 @@
   },
   {
     "codigo": "CON-061",
+    "foto_url": "/fotos/CON-061.jpg",
     "nome": "Alho Confitado",
     "linha": "Conservas",
     "origem": "receita",
@@ -1950,6 +2011,7 @@
   },
   {
     "codigo": "CON-062",
+    "foto_url": "/fotos/CON-062.jpg",
     "nome": "Tomate Cereja Confitado",
     "linha": "Conservas",
     "origem": "receita",
@@ -1981,6 +2043,7 @@
   },
   {
     "codigo": "CON-063",
+    "foto_url": "/fotos/CON-063.jpg",
     "nome": "Chimichurri em Óleo",
     "linha": "Conservas",
     "origem": "receita",
@@ -2013,6 +2076,7 @@
   },
   {
     "codigo": "CON-064",
+    "foto_url": "/fotos/CON-064.jpg",
     "nome": "Queijo em Azeite",
     "linha": "Conservas",
     "origem": "receita",
@@ -2046,6 +2110,7 @@
   },
   {
     "codigo": "CON-065",
+    "foto_url": "/fotos/CON-065.jpg",
     "nome": "Ervas Frescas em Azeite",
     "linha": "Conservas",
     "origem": "receita",
@@ -2076,6 +2141,7 @@
   },
   {
     "codigo": "CON-066",
+    "foto_url": "/fotos/CON-066.jpg",
     "nome": "Tomate Seco com Queijo em Azeite",
     "linha": "Conservas",
     "origem": "receita",
@@ -2109,6 +2175,7 @@
   },
   {
     "codigo": "CON-067",
+    "foto_url": "/fotos/CON-067.jpg",
     "nome": "Alho Desidratado",
     "linha": "Conservas",
     "origem": "receita",
@@ -2135,6 +2202,7 @@
   },
   {
     "codigo": "CON-068",
+    "foto_url": "/fotos/CON-068.jpg",
     "nome": "Cebola Desidratada",
     "linha": "Conservas",
     "origem": "receita",
@@ -2161,6 +2229,7 @@
   },
   {
     "codigo": "CON-069",
+    "foto_url": "/fotos/CON-069.jpg",
     "nome": "Tomate em Pó",
     "linha": "Conservas",
     "origem": "receita",
@@ -2187,6 +2256,7 @@
   },
   {
     "codigo": "CON-070",
+    "foto_url": "/fotos/CON-070.jpg",
     "nome": "Raspas de Limão Desidratadas",
     "linha": "Conservas",
     "origem": "receita",
@@ -2213,6 +2283,7 @@
   },
   {
     "codigo": "CON-071",
+    "foto_url": "/fotos/CON-071.jpg",
     "nome": "Sal de Ervas",
     "linha": "Conservas",
     "origem": "receita",
@@ -2243,6 +2314,7 @@
   },
   {
     "codigo": "CON-072",
+    "foto_url": "/fotos/CON-072.jpg",
     "nome": "Sal de Alho",
     "linha": "Conservas",
     "origem": "receita",
@@ -2272,6 +2344,7 @@
   },
   {
     "codigo": "CON-073",
+    "foto_url": "/fotos/CON-073.jpg",
     "nome": "Sal de Limão",
     "linha": "Conservas",
     "origem": "receita",
@@ -2300,6 +2373,7 @@
   },
   {
     "codigo": "CON-074",
+    "foto_url": "/fotos/CON-074.jpg",
     "nome": "Chimichurri Seco",
     "linha": "Conservas",
     "origem": "receita",
@@ -2331,6 +2405,7 @@
   },
   {
     "codigo": "CON-075",
+    "foto_url": "/fotos/CON-075.jpg",
     "nome": "Tempero Baiano",
     "linha": "Conservas",
     "origem": "receita",
@@ -2363,6 +2438,7 @@
   },
   {
     "codigo": "CON-076",
+    "foto_url": "/fotos/CON-076.jpg",
     "nome": "Mistura de Ervas para Carnes",
     "linha": "Conservas",
     "origem": "receita",
@@ -2394,6 +2470,7 @@
   },
   {
     "codigo": "CON-077",
+    "foto_url": "/fotos/CON-077.jpg",
     "nome": "Chutney de Manga",
     "linha": "Conservas",
     "origem": "receita",
@@ -2428,6 +2505,7 @@
   },
   {
     "codigo": "CON-078",
+    "foto_url": "/fotos/CON-078.jpg",
     "nome": "Chutney de Tomate",
     "linha": "Conservas",
     "origem": "receita",
@@ -2461,6 +2539,7 @@
   },
   {
     "codigo": "CON-079",
+    "foto_url": "/fotos/CON-079.jpg",
     "nome": "Chutney de Maçã com Passas",
     "linha": "Conservas",
     "origem": "receita",
@@ -2495,6 +2574,7 @@
   },
   {
     "codigo": "CON-080",
+    "foto_url": "/fotos/CON-080.jpg",
     "nome": "Chutney de Abacaxi",
     "linha": "Conservas",
     "origem": "receita",
@@ -2527,6 +2607,7 @@
   },
   {
     "codigo": "CON-081",
+    "foto_url": "/fotos/CON-081.jpg",
     "nome": "Chutney de Cebola",
     "linha": "Conservas",
     "origem": "receita",
@@ -2559,6 +2640,7 @@
   },
   {
     "codigo": "CON-082",
+    "foto_url": "/fotos/CON-082.jpg",
     "nome": "Relish de Pepino",
     "linha": "Conservas",
     "origem": "receita",
@@ -2594,6 +2676,7 @@
   },
   {
     "codigo": "CON-083",
+    "foto_url": "/fotos/CON-083.jpg",
     "nome": "Relish de Milho",
     "linha": "Conservas",
     "origem": "receita",
@@ -2628,6 +2711,7 @@
   },
   {
     "codigo": "CON-084",
+    "foto_url": "/fotos/CON-084.jpg",
     "nome": "Pêssego em Calda",
     "linha": "Conservas",
     "origem": "receita",
@@ -2657,6 +2741,7 @@
   },
   {
     "codigo": "CON-085",
+    "foto_url": "/fotos/CON-085.jpg",
     "nome": "Figo em Calda",
     "linha": "Conservas",
     "origem": "receita",
@@ -2686,6 +2771,7 @@
   },
   {
     "codigo": "CON-086",
+    "foto_url": "/fotos/CON-086.jpg",
     "nome": "Abacaxi em Calda com Especiarias",
     "linha": "Conservas",
     "origem": "receita",
@@ -2716,6 +2802,7 @@
   },
   {
     "codigo": "CON-087",
+    "foto_url": "/fotos/CON-087.jpg",
     "nome": "Pera em Calda de Vinho",
     "linha": "Conservas",
     "origem": "receita",
@@ -2748,6 +2835,7 @@
   },
   {
     "codigo": "CON-088",
+    "foto_url": "/fotos/CON-088.jpg",
     "nome": "Ameixa em Conserva Agridoce",
     "linha": "Conservas",
     "origem": "receita",
@@ -2781,6 +2869,7 @@
   },
   {
     "codigo": "CON-089",
+    "foto_url": "/fotos/CON-089.jpg",
     "nome": "Laranja em Calda",
     "linha": "Conservas",
     "origem": "receita",
@@ -2811,6 +2900,7 @@
   },
   {
     "codigo": "CON-090",
+    "foto_url": "/fotos/CON-090.jpg",
     "nome": "Manga Agridoce em Conserva",
     "linha": "Conservas",
     "origem": "receita",
@@ -2843,6 +2933,7 @@
   },
   {
     "codigo": "CON-091",
+    "foto_url": "/fotos/CON-091.jpg",
     "nome": "Uva em Conserva Agridoce",
     "linha": "Conservas",
     "origem": "receita",
@@ -2875,6 +2966,7 @@
   },
   {
     "codigo": "CON-092",
+    "foto_url": "/fotos/CON-092.jpg",
     "nome": "Cebola Caramelizada em Conserva",
     "linha": "Conservas",
     "origem": "receita",
@@ -2906,6 +2998,7 @@
   },
   {
     "codigo": "CON-093",
+    "foto_url": "/fotos/CON-093.jpg",
     "nome": "Beterraba Agridoce com Laranja",
     "linha": "Conservas",
     "origem": "receita",
@@ -2939,6 +3032,7 @@
   },
   {
     "codigo": "CON-094",
+    "foto_url": "/fotos/CON-094.jpg",
     "nome": "Repolho Agridoce",
     "linha": "Conservas",
     "origem": "receita",
@@ -2971,6 +3065,7 @@
   },
   {
     "codigo": "CON-095",
+    "foto_url": "/fotos/CON-095.jpg",
     "nome": "Cenoura Agridoce com Gengibre",
     "linha": "Conservas",
     "origem": "receita",
@@ -3003,6 +3098,7 @@
   },
   {
     "codigo": "CON-096",
+    "foto_url": "/fotos/CON-096.jpg",
     "nome": "Picles de Manga Verde",
     "linha": "Conservas",
     "origem": "receita",
@@ -3036,6 +3132,7 @@
   },
   {
     "codigo": "CON-097",
+    "foto_url": "/fotos/CON-097.jpg",
     "nome": "Casca de Melancia em Conserva",
     "linha": "Conservas",
     "origem": "receita",
@@ -3070,6 +3167,7 @@
   },
   {
     "codigo": "CON-098",
+    "foto_url": "/fotos/CON-098.jpg",
     "nome": "Gengibre em Conserva",
     "linha": "Conservas",
     "origem": "receita",
@@ -3100,6 +3198,7 @@
   },
   {
     "codigo": "CON-099",
+    "foto_url": "/fotos/CON-099.jpg",
     "nome": "Limão Siciliano Curtido no Sal",
     "linha": "Conservas",
     "origem": "receita",
@@ -3130,6 +3229,7 @@
   },
   {
     "codigo": "CON-100",
+    "foto_url": "/fotos/CON-100.jpg",
     "nome": "Tomate Verde em Conserva",
     "linha": "Conservas",
     "origem": "receita",
@@ -3164,6 +3264,7 @@
   },
   {
     "codigo": "PIM-001",
+    "foto_url": "/fotos/PIM-001.jpg",
     "nome": "Biquinho em Conserva",
     "linha": "Conservas de pimenta",
     "origem": "receita",
@@ -3195,6 +3296,7 @@
   },
   {
     "codigo": "PIM-002",
+    "foto_url": "/fotos/PIM-002.jpg",
     "nome": "Dedo-de-moça em Conserva",
     "linha": "Conservas de pimenta",
     "origem": "receita",
@@ -3226,6 +3328,7 @@
   },
   {
     "codigo": "PIM-003",
+    "foto_url": "/fotos/PIM-003.jpg",
     "nome": "Malagueta em Conserva",
     "linha": "Conservas de pimenta",
     "origem": "receita",
@@ -3257,6 +3360,7 @@
   },
   {
     "codigo": "PIM-004",
+    "foto_url": "/fotos/PIM-004.jpg",
     "nome": "Mix Colorido de Pimentas",
     "linha": "Conservas de pimenta",
     "origem": "receita",
@@ -3290,6 +3394,7 @@
   },
   {
     "codigo": "PIM-005",
+    "foto_url": "/fotos/PIM-005.jpg",
     "nome": "Cambuci em Conserva",
     "linha": "Conservas de pimenta",
     "origem": "receita",
@@ -3321,6 +3426,7 @@
   },
   {
     "codigo": "PIM-006",
+    "foto_url": "/fotos/PIM-006.jpg",
     "nome": "Pimenta de Bode em Conserva",
     "linha": "Conservas de pimenta",
     "origem": "receita",
@@ -3352,6 +3458,7 @@
   },
   {
     "codigo": "PIM-007",
+    "foto_url": "/fotos/PIM-007.jpg",
     "nome": "Cumari em Conserva",
     "linha": "Conservas de pimenta",
     "origem": "receita",
@@ -3383,6 +3490,7 @@
   },
   {
     "codigo": "PIM-008",
+    "foto_url": "/fotos/PIM-008.jpg",
     "nome": "Pimenta-de-cheiro em Conserva",
     "linha": "Conservas de pimenta",
     "origem": "receita",
@@ -3414,6 +3522,7 @@
   },
   {
     "codigo": "PIM-009",
+    "foto_url": "/fotos/PIM-009.jpg",
     "nome": "Pimenta Calabresa Fresca em Conserva",
     "linha": "Conservas de pimenta",
     "origem": "receita",
@@ -3445,6 +3554,7 @@
   },
   {
     "codigo": "PIM-010",
+    "foto_url": "/fotos/PIM-010.jpg",
     "nome": "Murupi em Conserva",
     "linha": "Conservas de pimenta",
     "origem": "receita",
@@ -3476,6 +3586,7 @@
   },
   {
     "codigo": "PIM-011",
+    "foto_url": "/fotos/PIM-011.jpg",
     "nome": "Olho-de-peixe em Conserva",
     "linha": "Conservas de pimenta",
     "origem": "receita",
@@ -3507,6 +3618,7 @@
   },
   {
     "codigo": "PIM-012",
+    "foto_url": "/fotos/PIM-012.jpg",
     "nome": "Pimenta Verde em Conserva",
     "linha": "Conservas de pimenta",
     "origem": "receita",
@@ -3539,6 +3651,7 @@
   },
   {
     "codigo": "PIM-013",
+    "foto_url": "/fotos/PIM-013.jpg",
     "nome": "Pimenta com Alho",
     "linha": "Conservas de pimenta",
     "origem": "receita",
@@ -3571,6 +3684,7 @@
   },
   {
     "codigo": "PIM-014",
+    "foto_url": "/fotos/PIM-014.jpg",
     "nome": "Pimenta com Cebola Roxa",
     "linha": "Conservas de pimenta",
     "origem": "receita",
@@ -3603,6 +3717,7 @@
   },
   {
     "codigo": "PIM-015",
+    "foto_url": "/fotos/PIM-015.jpg",
     "nome": "Pimenta com Cenoura",
     "linha": "Conservas de pimenta",
     "origem": "receita",
@@ -3635,6 +3750,7 @@
   },
   {
     "codigo": "PIM-016",
+    "foto_url": "/fotos/PIM-016.jpg",
     "nome": "Pimenta com Couve-flor",
     "linha": "Conservas de pimenta",
     "origem": "receita",
@@ -3667,6 +3783,7 @@
   },
   {
     "codigo": "PIM-017",
+    "foto_url": "/fotos/PIM-017.jpg",
     "nome": "Pimenta com Azeitona",
     "linha": "Conservas de pimenta",
     "origem": "receita",
@@ -3699,6 +3816,7 @@
   },
   {
     "codigo": "PIM-018",
+    "foto_url": "/fotos/PIM-018.jpg",
     "nome": "Pimenta com Ervas",
     "linha": "Conservas de pimenta",
     "origem": "receita",
@@ -3732,6 +3850,7 @@
   },
   {
     "codigo": "PIM-019",
+    "foto_url": "/fotos/PIM-019.jpg",
     "nome": "Pimenta com Limão",
     "linha": "Conservas de pimenta",
     "origem": "receita",
@@ -3764,6 +3883,7 @@
   },
   {
     "codigo": "PIM-020",
+    "foto_url": "/fotos/PIM-020.jpg",
     "nome": "Pimenta com Gengibre",
     "linha": "Conservas de pimenta",
     "origem": "receita",
@@ -3796,6 +3916,7 @@
   },
   {
     "codigo": "PIM-021",
+    "foto_url": "/fotos/PIM-021.jpg",
     "nome": "Pimenta com Pepino",
     "linha": "Conservas de pimenta",
     "origem": "receita",
@@ -3828,6 +3949,7 @@
   },
   {
     "codigo": "PIM-022",
+    "foto_url": "/fotos/PIM-022.jpg",
     "nome": "Pimenta com Tomate-cereja",
     "linha": "Conservas de pimenta",
     "origem": "receita",
@@ -3860,6 +3982,7 @@
   },
   {
     "codigo": "PIM-023",
+    "foto_url": "/fotos/PIM-023.jpg",
     "nome": "Pimenta Agridoce",
     "linha": "Conservas de pimenta",
     "origem": "receita",
@@ -3892,6 +4015,7 @@
   },
   {
     "codigo": "PIM-024",
+    "foto_url": "/fotos/PIM-024.jpg",
     "nome": "Pimenta com Mel",
     "linha": "Conservas de pimenta",
     "origem": "receita",
@@ -3923,6 +4047,7 @@
   },
   {
     "codigo": "PIM-025",
+    "foto_url": "/fotos/PIM-025.jpg",
     "nome": "Pimenta com Melado",
     "linha": "Conservas de pimenta",
     "origem": "receita",
@@ -3954,6 +4079,7 @@
   },
   {
     "codigo": "PIM-026",
+    "foto_url": "/fotos/PIM-026.jpg",
     "nome": "Pimenta Recheada com Queijo",
     "linha": "Conservas de pimenta",
     "origem": "receita",
@@ -3987,6 +4113,7 @@
   },
   {
     "codigo": "PIM-027",
+    "foto_url": "/fotos/PIM-027.jpg",
     "nome": "Pimenta Recheada com Atum",
     "linha": "Conservas de pimenta",
     "origem": "receita",
@@ -4020,6 +4147,7 @@
   },
   {
     "codigo": "PIM-028",
+    "foto_url": "/fotos/PIM-028.jpg",
     "nome": "Pimenta Recheada com Pasta de Castanha",
     "linha": "Conservas de pimenta",
     "origem": "receita",
@@ -4052,6 +4180,7 @@
   },
   {
     "codigo": "PIM-029",
+    "foto_url": "/fotos/PIM-029.jpg",
     "nome": "Pimenta Defumada em Conserva",
     "linha": "Conservas de pimenta",
     "origem": "receita",
@@ -4084,6 +4213,7 @@
   },
   {
     "codigo": "PIM-030",
+    "foto_url": "/fotos/PIM-030.jpg",
     "nome": "Pimenta Curtida com Cachaça",
     "linha": "Conservas de pimenta",
     "origem": "receita",
@@ -4116,6 +4246,7 @@
   },
   {
     "codigo": "PIM-031",
+    "foto_url": "/fotos/PIM-031.jpg",
     "nome": "Pimenta em Conserva de Vinho Tinto",
     "linha": "Conservas de pimenta",
     "origem": "receita",
@@ -4148,6 +4279,7 @@
   },
   {
     "codigo": "PIM-032",
+    "foto_url": "/fotos/PIM-032.jpg",
     "nome": "Pimenta com Abacaxi Agridoce",
     "linha": "Conservas de pimenta",
     "origem": "receita",
@@ -4180,6 +4312,7 @@
   },
   {
     "codigo": "PIM-033",
+    "foto_url": "/fotos/PIM-033.jpg",
     "nome": "Pimenta Caramelizada em Mascavo",
     "linha": "Conservas de pimenta",
     "origem": "receita",
@@ -4212,6 +4345,7 @@
   },
   {
     "codigo": "PIM-034",
+    "foto_url": "/fotos/PIM-034.jpg",
     "nome": "Pimenta Fermentada",
     "linha": "Conservas de pimenta",
     "origem": "receita",
@@ -4242,6 +4376,7 @@
   },
   {
     "codigo": "PIM-035",
+    "foto_url": "/fotos/PIM-035.jpg",
     "nome": "Pimenta Seca em Azeite",
     "linha": "Conservas de pimenta",
     "origem": "receita",
@@ -4272,6 +4407,7 @@
   },
   {
     "codigo": "PIM-036",
+    "foto_url": "/fotos/PIM-036.jpg",
     "nome": "Flocos de Calabresa em Óleo",
     "linha": "Conservas de pimenta",
     "origem": "receita",
@@ -4302,6 +4438,7 @@
   },
   {
     "codigo": "PIM-037",
+    "foto_url": "/fotos/PIM-037.jpg",
     "nome": "Pimenta com Alho Desidratado em Óleo",
     "linha": "Conservas de pimenta",
     "origem": "receita",
@@ -4332,6 +4469,7 @@
   },
   {
     "codigo": "PIM-038",
+    "foto_url": "/fotos/PIM-038.jpg",
     "nome": "Pasta de Pimenta em Óleo",
     "linha": "Conservas de pimenta",
     "origem": "receita",
@@ -4361,6 +4499,7 @@
   },
   {
     "codigo": "PIM-039",
+    "foto_url": "/fotos/PIM-039.jpg",
     "nome": "Biquinho em Azeite",
     "linha": "Conservas de pimenta",
     "origem": "receita",
@@ -4392,6 +4531,7 @@
   },
   {
     "codigo": "PIM-040",
+    "foto_url": "/fotos/PIM-040.jpg",
     "nome": "Dedo-de-moça Fresca em Óleo",
     "linha": "Conservas de pimenta",
     "origem": "receita",
@@ -4424,6 +4564,7 @@
   },
   {
     "codigo": "MOL-001",
+    "foto_url": "/fotos/MOL-001.jpg",
     "nome": "Molho fermentado clássico",
     "linha": "Molhos de pimenta",
     "origem": "receita",
@@ -4454,6 +4595,7 @@
   },
   {
     "codigo": "MOL-002",
+    "foto_url": "/fotos/MOL-002.jpg",
     "nome": "Molho tipo tabasco",
     "linha": "Molhos de pimenta",
     "origem": "receita",
@@ -4482,6 +4624,7 @@
   },
   {
     "codigo": "MOL-003",
+    "foto_url": "/fotos/MOL-003.jpg",
     "nome": "Molho tipo sriracha",
     "linha": "Molhos de pimenta",
     "origem": "receita",
@@ -4513,6 +4656,7 @@
   },
   {
     "codigo": "MOL-004",
+    "foto_url": "/fotos/MOL-004.jpg",
     "nome": "Molho fermentado de malagueta",
     "linha": "Molhos de pimenta",
     "origem": "receita",
@@ -4544,6 +4688,7 @@
   },
   {
     "codigo": "MOL-005",
+    "foto_url": "/fotos/MOL-005.jpg",
     "nome": "Molho fermentado verde",
     "linha": "Molhos de pimenta",
     "origem": "receita",
@@ -4575,6 +4720,7 @@
   },
   {
     "codigo": "MOL-006",
+    "foto_url": "/fotos/MOL-006.jpg",
     "nome": "Molho fermentado com alho",
     "linha": "Molhos de pimenta",
     "origem": "receita",
@@ -4606,6 +4752,7 @@
   },
   {
     "codigo": "MOL-007",
+    "foto_url": "/fotos/MOL-007.jpg",
     "nome": "Molho de dedo-de-moça",
     "linha": "Molhos de pimenta",
     "origem": "receita",
@@ -4637,6 +4784,7 @@
   },
   {
     "codigo": "MOL-008",
+    "foto_url": "/fotos/MOL-008.jpg",
     "nome": "Molho de malagueta com alho",
     "linha": "Molhos de pimenta",
     "origem": "receita",
@@ -4668,6 +4816,7 @@
   },
   {
     "codigo": "MOL-009",
+    "foto_url": "/fotos/MOL-009.jpg",
     "nome": "Molho de pimenta de bode",
     "linha": "Molhos de pimenta",
     "origem": "receita",
@@ -4700,6 +4849,7 @@
   },
   {
     "codigo": "MOL-010",
+    "foto_url": "/fotos/MOL-010.jpg",
     "nome": "Molho verde",
     "linha": "Molhos de pimenta",
     "origem": "receita",
@@ -4731,6 +4881,7 @@
   },
   {
     "codigo": "MOL-011",
+    "foto_url": "/fotos/MOL-011.jpg",
     "nome": "Molho vermelho",
     "linha": "Molhos de pimenta",
     "origem": "receita",
@@ -4763,6 +4914,7 @@
   },
   {
     "codigo": "MOL-012",
+    "foto_url": "/fotos/MOL-012.jpg",
     "nome": "Molho de pimenta defumada",
     "linha": "Molhos de pimenta",
     "origem": "receita",
@@ -4795,6 +4947,7 @@
   },
   {
     "codigo": "MOL-013",
+    "foto_url": "/fotos/MOL-013.jpg",
     "nome": "Molho de pimenta com limão",
     "linha": "Molhos de pimenta",
     "origem": "receita",
@@ -4827,6 +4980,7 @@
   },
   {
     "codigo": "MOL-014",
+    "foto_url": "/fotos/MOL-014.jpg",
     "nome": "Molho com cebola caramelizada",
     "linha": "Molhos de pimenta",
     "origem": "receita",
@@ -4859,6 +5013,7 @@
   },
   {
     "codigo": "MOL-015",
+    "foto_url": "/fotos/MOL-015.jpg",
     "nome": "Molho de pimenta com tomate",
     "linha": "Molhos de pimenta",
     "origem": "receita",
@@ -4891,6 +5046,7 @@
   },
   {
     "codigo": "MOL-016",
+    "foto_url": "/fotos/MOL-016.jpg",
     "nome": "Molho de mesa suave",
     "linha": "Molhos de pimenta",
     "origem": "receita",
@@ -4922,6 +5078,7 @@
   },
   {
     "codigo": "MOL-017",
+    "foto_url": "/fotos/MOL-017.jpg",
     "nome": "Molho de pimenta com manga",
     "linha": "Molhos de pimenta",
     "origem": "receita",
@@ -4953,6 +5110,7 @@
   },
   {
     "codigo": "MOL-018",
+    "foto_url": "/fotos/MOL-018.jpg",
     "nome": "Molho de pimenta com abacaxi",
     "linha": "Molhos de pimenta",
     "origem": "receita",
@@ -4984,6 +5142,7 @@
   },
   {
     "codigo": "MOL-019",
+    "foto_url": "/fotos/MOL-019.jpg",
     "nome": "Molho de pimenta com maracujá",
     "linha": "Molhos de pimenta",
     "origem": "receita",
@@ -5015,6 +5174,7 @@
   },
   {
     "codigo": "MOL-020",
+    "foto_url": "/fotos/MOL-020.jpg",
     "nome": "Molho de pimenta com laranja",
     "linha": "Molhos de pimenta",
     "origem": "receita",
@@ -5046,6 +5206,7 @@
   },
   {
     "codigo": "MOL-021",
+    "foto_url": "/fotos/MOL-021.jpg",
     "nome": "Molho de pimenta com tamarindo",
     "linha": "Molhos de pimenta",
     "origem": "receita",
@@ -5077,6 +5238,7 @@
   },
   {
     "codigo": "MOL-022",
+    "foto_url": "/fotos/MOL-022.jpg",
     "nome": "Molho de pimenta com goiaba",
     "linha": "Molhos de pimenta",
     "origem": "receita",
@@ -5108,6 +5270,7 @@
   },
   {
     "codigo": "MOL-023",
+    "foto_url": "/fotos/MOL-023.jpg",
     "nome": "Molho para churrasco",
     "linha": "Molhos de pimenta",
     "origem": "receita",
@@ -5141,6 +5304,7 @@
   },
   {
     "codigo": "MOL-024",
+    "foto_url": "/fotos/MOL-024.jpg",
     "nome": "Barbecue apimentado",
     "linha": "Molhos de pimenta",
     "origem": "receita",
@@ -5173,6 +5337,7 @@
   },
   {
     "codigo": "MOL-025",
+    "foto_url": "/fotos/MOL-025.jpg",
     "nome": "Molho de pimenta com mel",
     "linha": "Molhos de pimenta",
     "origem": "receita",
@@ -5204,6 +5369,7 @@
   },
   {
     "codigo": "MOL-026",
+    "foto_url": "/fotos/MOL-026.jpg",
     "nome": "Molho de pimenta com cachaça",
     "linha": "Molhos de pimenta",
     "origem": "receita",
@@ -5236,6 +5402,7 @@
   },
   {
     "codigo": "MOL-027",
+    "foto_url": "/fotos/MOL-027.jpg",
     "nome": "Pimenta em pó",
     "linha": "Molhos de pimenta",
     "origem": "receita",
@@ -5262,6 +5429,7 @@
   },
   {
     "codigo": "MOL-028",
+    "foto_url": "/fotos/MOL-028.jpg",
     "nome": "Sal de pimenta",
     "linha": "Molhos de pimenta",
     "origem": "receita",
@@ -5291,6 +5459,7 @@
   },
   {
     "codigo": "MOL-029",
+    "foto_url": "/fotos/MOL-029.jpg",
     "nome": "Sal de pimenta com limão",
     "linha": "Molhos de pimenta",
     "origem": "receita",
@@ -5320,6 +5489,7 @@
   },
   {
     "codigo": "MOL-030",
+    "foto_url": "/fotos/MOL-030.jpg",
     "nome": "Flocos de pimenta",
     "linha": "Molhos de pimenta",
     "origem": "receita",
@@ -5346,6 +5516,7 @@
   },
   {
     "codigo": "GEL-001",
+    "foto_url": "/fotos/GEL-001.jpg",
     "nome": "Geleia de Pimenta Tradicional",
     "linha": "Geleias de pimenta",
     "origem": "receita",
@@ -5376,6 +5547,7 @@
   },
   {
     "codigo": "GEL-002",
+    "foto_url": "/fotos/GEL-002.jpg",
     "nome": "Geleia de Pimenta Biquinho",
     "linha": "Geleias de pimenta",
     "origem": "receita",
@@ -5406,6 +5578,7 @@
   },
   {
     "codigo": "GEL-003",
+    "foto_url": "/fotos/GEL-003.jpg",
     "nome": "Geleia de Dedo-de-moça",
     "linha": "Geleias de pimenta",
     "origem": "receita",
@@ -5436,6 +5609,7 @@
   },
   {
     "codigo": "GEL-004",
+    "foto_url": "/fotos/GEL-004.jpg",
     "nome": "Geleia de Malagueta",
     "linha": "Geleias de pimenta",
     "origem": "receita",
@@ -5466,6 +5640,7 @@
   },
   {
     "codigo": "GEL-005",
+    "foto_url": "/fotos/GEL-005.jpg",
     "nome": "Geleia de Mix de Pimentas",
     "linha": "Geleias de pimenta",
     "origem": "receita",
@@ -5497,6 +5672,7 @@
   },
   {
     "codigo": "GEL-006",
+    "foto_url": "/fotos/GEL-006.jpg",
     "nome": "Geleia de Pimenta com Alho",
     "linha": "Geleias de pimenta",
     "origem": "receita",
@@ -5528,6 +5704,7 @@
   },
   {
     "codigo": "GEL-007",
+    "foto_url": "/fotos/GEL-007.jpg",
     "nome": "Geleia de Pimenta com Gengibre",
     "linha": "Geleias de pimenta",
     "origem": "receita",
@@ -5559,6 +5736,7 @@
   },
   {
     "codigo": "GEL-008",
+    "foto_url": "/fotos/GEL-008.jpg",
     "nome": "Geleia de Pimenta com Ervas",
     "linha": "Geleias de pimenta",
     "origem": "receita",
@@ -5591,6 +5769,7 @@
   },
   {
     "codigo": "GEL-009",
+    "foto_url": "/fotos/GEL-009.jpg",
     "nome": "Geleia de Pimenta com Abacaxi",
     "linha": "Geleias de pimenta",
     "origem": "receita",
@@ -5622,6 +5801,7 @@
   },
   {
     "codigo": "GEL-010",
+    "foto_url": "/fotos/GEL-010.jpg",
     "nome": "Geleia de Pimenta com Manga",
     "linha": "Geleias de pimenta",
     "origem": "receita",
@@ -5653,6 +5833,7 @@
   },
   {
     "codigo": "GEL-011",
+    "foto_url": "/fotos/GEL-011.jpg",
     "nome": "Geleia de Pimenta com Maracujá",
     "linha": "Geleias de pimenta",
     "origem": "receita",
@@ -5683,6 +5864,7 @@
   },
   {
     "codigo": "GEL-012",
+    "foto_url": "/fotos/GEL-012.jpg",
     "nome": "Geleia de Pimenta com Goiaba",
     "linha": "Geleias de pimenta",
     "origem": "receita",
@@ -5713,6 +5895,7 @@
   },
   {
     "codigo": "GEL-013",
+    "foto_url": "/fotos/GEL-013.jpg",
     "nome": "Geleia de Pimenta com Caju",
     "linha": "Geleias de pimenta",
     "origem": "receita",
@@ -5744,6 +5927,7 @@
   },
   {
     "codigo": "GEL-014",
+    "foto_url": "/fotos/GEL-014.jpg",
     "nome": "Geleia de Pimenta com Acerola",
     "linha": "Geleias de pimenta",
     "origem": "receita",
@@ -5774,6 +5958,7 @@
   },
   {
     "codigo": "GEL-015",
+    "foto_url": "/fotos/GEL-015.jpg",
     "nome": "Geleia de Pimenta com Tamarindo",
     "linha": "Geleias de pimenta",
     "origem": "receita",
@@ -5804,6 +5989,7 @@
   },
   {
     "codigo": "GEL-016",
+    "foto_url": "/fotos/GEL-016.jpg",
     "nome": "Geleia de Pimenta com Banana",
     "linha": "Geleias de pimenta",
     "origem": "receita",
@@ -5836,6 +6022,7 @@
   },
   {
     "codigo": "GEL-017",
+    "foto_url": "/fotos/GEL-017.jpg",
     "nome": "Geleia de Pimenta com Coco",
     "linha": "Geleias de pimenta",
     "origem": "receita",
@@ -5868,6 +6055,7 @@
   },
   {
     "codigo": "GEL-018",
+    "foto_url": "/fotos/GEL-018.jpg",
     "nome": "Geleia de Pimenta com Umbu",
     "linha": "Geleias de pimenta",
     "origem": "receita",
@@ -5899,6 +6087,7 @@
   },
   {
     "codigo": "GEL-019",
+    "foto_url": "/fotos/GEL-019.jpg",
     "nome": "Geleia de Pimenta com Morango",
     "linha": "Geleias de pimenta",
     "origem": "receita",
@@ -5930,6 +6119,7 @@
   },
   {
     "codigo": "GEL-020",
+    "foto_url": "/fotos/GEL-020.jpg",
     "nome": "Geleia de Pimenta com Uva",
     "linha": "Geleias de pimenta",
     "origem": "receita",
@@ -5960,6 +6150,7 @@
   },
   {
     "codigo": "GEL-021",
+    "foto_url": "/fotos/GEL-021.jpg",
     "nome": "Geleia de Pimenta com Maçã Verde",
     "linha": "Geleias de pimenta",
     "origem": "receita",
@@ -5990,6 +6181,7 @@
   },
   {
     "codigo": "GEL-022",
+    "foto_url": "/fotos/GEL-022.jpg",
     "nome": "Geleia de Pimenta com Pêssego",
     "linha": "Geleias de pimenta",
     "origem": "receita",
@@ -6021,6 +6213,7 @@
   },
   {
     "codigo": "GEL-023",
+    "foto_url": "/fotos/GEL-023.jpg",
     "nome": "Geleia de Pimenta com Figo",
     "linha": "Geleias de pimenta",
     "origem": "receita",
@@ -6052,6 +6245,7 @@
   },
   {
     "codigo": "GEL-024",
+    "foto_url": "/fotos/GEL-024.jpg",
     "nome": "Geleia de Pimenta com Amora",
     "linha": "Geleias de pimenta",
     "origem": "receita",
@@ -6083,6 +6277,7 @@
   },
   {
     "codigo": "GEL-025",
+    "foto_url": "/fotos/GEL-025.jpg",
     "nome": "Geleia de Pimenta com Laranja",
     "linha": "Geleias de pimenta",
     "origem": "receita",
@@ -6113,6 +6308,7 @@
   },
   {
     "codigo": "GEL-026",
+    "foto_url": "/fotos/GEL-026.jpg",
     "nome": "Geleia de Pimenta com Tomate",
     "linha": "Geleias de pimenta",
     "origem": "receita",
@@ -6144,6 +6340,7 @@
   },
   {
     "codigo": "GEL-027",
+    "foto_url": "/fotos/GEL-027.jpg",
     "nome": "Geleia de Pimenta com Cebola Roxa",
     "linha": "Geleias de pimenta",
     "origem": "receita",
@@ -6175,6 +6372,7 @@
   },
   {
     "codigo": "GEL-028",
+    "foto_url": "/fotos/GEL-028.jpg",
     "nome": "Geleia de Pimenta com Cachaça",
     "linha": "Geleias de pimenta",
     "origem": "receita",
@@ -6206,6 +6404,7 @@
   },
   {
     "codigo": "GEL-029",
+    "foto_url": "/fotos/GEL-029.jpg",
     "nome": "Geleia de Pimenta com Vinho Tinto",
     "linha": "Geleias de pimenta",
     "origem": "receita",
@@ -6238,6 +6437,7 @@
   },
   {
     "codigo": "GEL-030",
+    "foto_url": "/fotos/GEL-030.jpg",
     "nome": "Geleia de Pimenta com Limão Siciliano",
     "linha": "Geleias de pimenta",
     "origem": "receita",
@@ -6264,6 +6464,48 @@
       "peixaria",
       "empório"
     ],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CAR-001",
+    "nome": "Picanha defumada e assada no bafo",
+    "foto_url": "/fotos/picanha.jpg",
+    "linha": "Carnes",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "peça",
+      "tamanho": "por quilo"
+    },
+    "ardencia": null,
+    "conservacao": null,
+    "conservacao_referencia": "A definir (refrigerado/congelado) · revisar",
+    "prazo_validado": false,
+    "ingredientes": [],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [],
+    "revisado_por_ela": false
+  },
+  {
+    "codigo": "CAR-002",
+    "nome": "Costela defumada e assada no bafo",
+    "foto_url": "/fotos/costela.jpg",
+    "linha": "Carnes",
+    "origem": "receita",
+    "ativo": false,
+    "embalagem": {
+      "tipo": "peça",
+      "tamanho": "por quilo"
+    },
+    "ardencia": null,
+    "conservacao": null,
+    "conservacao_referencia": "A definir (refrigerado/congelado) · revisar",
+    "prazo_validado": false,
+    "ingredientes": [],
+    "alergenos_sugeridos": [],
+    "contem_alcool": false,
+    "canais_sugeridos": [],
     "revisado_por_ela": false
   }
 ]

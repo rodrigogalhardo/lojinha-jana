@@ -1,0 +1,62 @@
+# Inquilino Casa Cumari na VPS Hostinger (multi-inquilino atrás do Caddy do LAPOMED).
+# Isolamento total: REDE DEDICADA `casacumari_net`, só com db + api + front deste
+# projeto. Nao usa a rede compartilhada dos outros. O front nao publica porta; o
+# Caddy e conectado a `casacumari_net` por fora (docker network connect) e faz
+# reverse_proxy para o servico `casacumari`. Nada aqui toca os outros inquilinos.
+name: casacumari
+
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: casacumari-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-casa_cumari}
+      POSTGRES_USER: ${POSTGRES_USER:-casa_cumari}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?defina no deploy/.env}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-casa_cumari} -d ${POSTGRES_DB:-casa_cumari}"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  backend:
+    build:
+      context: ../backend
+    container_name: casacumari-backend
+    restart: unless-stopped
+    environment:
+      DATABASE_URL: postgresql+asyncpg://${POSTGRES_USER:-casa_cumari}:${POSTGRES_PASSWORD}@db:5432/${POSTGRES_DB:-casa_cumari}
+      DEMO_MOSTRAR_TODOS: "true"
+      SEED_ON_STARTUP: "true"
+    volumes:
+      - ../data:/data:ro # produtos.json para o seed, sem copiar para a imagem
+    depends_on:
+      db:
+        condition: service_healthy
+
+  # Front nginx: serve a SPA e faz proxy de /api para o backend. O nome do servico
+  # (`casacumari`) e o alias que o Caddy usa dentro da rede dedicada.
+  casacumari:
+    build:
+      context: ../frontend
+    container_name: casacumari-frontend
+    restart: unless-stopped
+    environment:
+      BACKEND_HOST: backend
+      BACKEND_PORT: "8000"
+    expose:
+      - "80"
+    depends_on:
+      - backend
+
+networks:
+  # Rede DEDICADA do Casa Cumari. Nenhuma outra aplicacao entra aqui; o Caddy e
+  # conectado a ela por fora para alcancar o front. Isola db, api e front juntos.
+  default:
+    name: casacumari_net
+
+volumes:
+  pgdata:
