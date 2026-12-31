@@ -10,25 +10,59 @@ from contextlib import asynccontextmanager
 
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
+from sqlalchemy import select
+from sqlalchemy.ext.asyncio import AsyncSession
 
 from .config import config
 from .db import SessionLocal
+from .models import Usuario
 from .routers import catalogo
 from .seed import semear
+from .seguranca import gerar_hash
+
+
+async def garantir_admin(sessao: AsyncSession) -> None:
+    """Cria o administrador inicial a partir do ambiente, de forma idempotente.
+
+    Se ADMIN_EMAIL e ADMIN_SENHA estao definidos e ainda nao existe usuario com
+    esse e-mail, cria um super_admin ativo. Se o usuario ja existe, NAO faz nada
+    (nao reescreve a senha). Trocar a senha depois e pelo painel (sub-fase
+    futura), nunca reeditando o .env. Em dev as credenciais ficam None e nada e
+    criado.
+    """
+    if not (config.admin_email and config.admin_senha):
+        return
+    email = config.admin_email.strip().lower()
+    existente = await sessao.scalar(select(Usuario).where(Usuario.email == email))
+    if existente is not None:
+        return
+    sessao.add(
+        Usuario(
+            nome=config.admin_nome,
+            email=email,
+            senha_hash=gerar_hash(config.admin_senha),
+            papel="super_admin",
+            ativo=True,
+        )
+    )
+    await sessao.commit()
 
 
 @asynccontextmanager
 async def ciclo_de_vida(app: FastAPI):
-    """Carrega os dados iniciais antes de atender requisicoes.
+    """Carrega dados iniciais e garante o admin antes de atender requisicoes.
 
     O schema e criado pelas migracoes do Alembic (rodadas no arranque do
     container, ver Dockerfile), nao mais por Base.metadata.create_all. A
-    semeadura dos produtos continua opcional, guardada por seed_on_startup
-    (vira false em producao depois do baseline carregar os dados).
+    semeadura dos produtos continua opcional (seed_on_startup); o bootstrap do
+    admin roda sempre, mas so cria algo se ADMIN_EMAIL/ADMIN_SENHA vierem do
+    ambiente (idempotente).
     """
     if config.seed_on_startup:
         async with SessionLocal() as sessao:
             await semear(sessao)
+    async with SessionLocal() as sessao:
+        await garantir_admin(sessao)
     yield
 
 

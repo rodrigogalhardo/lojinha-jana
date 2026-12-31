@@ -30,5 +30,23 @@ class Config(BaseSettings):
         "http://localhost:4173",
     ]
 
+    # --- Autenticacao do painel (Fase 2) ---
+
+    # Segredo que assina o cookie de sessao (Starlette SessionMiddleware). Em dev
+    # usa um placeholder OBVIAMENTE inseguro; em producao vem do .env — o compose
+    # exige SECRET_KEY com ${SECRET_KEY:?}, falhando o deploy se faltar.
+    secret_key: str = "dev-inseguro"
+
+    # Cookie Secure (so trafega por HTTPS). Em dev (HTTP localhost) fica False,
+    # senao o navegador nao envia o cookie e o login "nao gruda". Em prod: true.
+    cookie_secure: bool = False
+
+    # Administrador inicial, semeado do ambiente no arranque (garantir_admin, de
+    # forma idempotente). Em dev ficam None e nenhum admin e criado; em prod vem
+    # do .env (ADMIN_EMAIL / ADMIN_SENHA / ADMIN_NOME).
+    admin_email: str | None = None
+    admin_senha: str | None = None
+    admin_nome: str = "Administrador"
+
 
 config = Config()
