@@ -7,13 +7,20 @@ COPY --from=ghcr.io/astral-sh/uv:latest /uv /usr/local/bin/uv
 
 WORKDIR /app
 
-# Instala as dependencias (e o proprio projeto) a partir do pyproject.
-COPY pyproject.toml ./
+# Dependencias + o proprio projeto (precisa de app/ para instalar o pacote).
+# Copia o uv.lock e usa --frozen para um build reprodutivel (versoes travadas).
+COPY pyproject.toml uv.lock ./
 COPY app ./app
-RUN uv sync --no-dev
+RUN uv sync --no-dev --frozen
+
+# Artefatos de migracao do Alembic (usados no arranque para aplicar o schema).
+COPY alembic ./alembic
+COPY alembic.ini ./
 
 ENV PORT=8000
 EXPOSE 8000
 
-# Sobe o Uvicorn; no arranque a app cria as tabelas e carrega os 200 produtos.
-CMD ["uv", "run", "uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000"]
+# No arranque: aplica as migracoes pendentes (o schema deixou de ser criado pela
+# app) e SO ENTAO sobe o Uvicorn. Se a migracao falhar, o container sai (fail
+# fast), em vez de servir contra um schema errado.
+CMD ["sh", "-c", "uv run alembic upgrade head && uv run uvicorn app.main:app --host 0.0.0.0 --port 8000"]
