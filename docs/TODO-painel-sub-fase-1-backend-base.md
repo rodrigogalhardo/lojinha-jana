@@ -43,15 +43,19 @@ UI ainda.** Não muda o comportamento da vitrine pública.
 - [x] `dependencias.usuario_atual` (401 sem sessão / usuário inexistente / inativo)
 - [x] `SessionMiddleware`; `UsuarioSaida` sem `senha_hash` (conferido no OpenAPI)
 
-### 5. Deploy + cutover de produção — ⏳ em andamento (STOP: toca o banco real)
+### 5. Deploy + cutover de produção — ✅ feito (2026-12-31)
 
 - [x] `deploy/docker-compose.yml`: env `SECRET_KEY`, `COOKIE_SECURE`, `ADMIN_*` no backend
-- [ ] `deploy/.env` na VPS (chmod 600, fora do Git): `SECRET_KEY`, `ADMIN_EMAIL`, `ADMIN_SENHA`
-- [ ] Backup `pg_dump` do banco de produção **antes** de qualquer mudança de schema
-- [ ] `alembic stamp 0001_baseline` (o schema atual já existe — não recriar)
-- [ ] `alembic upgrade head` (aplica só `0002_usuario`)
-- [ ] Conferir login real na VPS e que os outros inquilinos seguem `Up`
-- [ ] **Não** desligar `SEED_ON_STARTUP`/`DEMO_MOSTRAR_TODOS` ainda (decisão (E), futura)
+- [x] `deploy/.env` na VPS (chmod 600, fora do Git): `SECRET_KEY`, `ADMIN_EMAIL`, `ADMIN_SENHA` (gerados no servidor)
+- [x] Backup `pg_dump` em `/opt/casa-cumari/backup-pre-painel-2026-12-31-194319.sql`
+- [x] `alembic stamp 0001_baseline` (schema existente marcado, sem recriar)
+- [x] `alembic upgrade head` (aplicou só `0002_usuario`)
+- [x] Login real conferido por HTTPS (200 + 401 genérico + sem senha_hash); todos os inquilinos `Up`
+- [x] `SEED_ON_STARTUP`/`DEMO_MOSTRAR_TODOS` seguem ligados (decisão (E) fica para depois)
+
+**Produção agora roda a branch `develop`** (antes era `feature/vitrine`). super_admin inicial:
+`admin@casacumari.etherealnexusinstitute.com` (senha no `deploy/.env` da VPS). O e-mail
+próprio do Rodrigo entra como admin pelo painel, numa sub-fase futura.
 
 ## Decisões ainda em aberto (design §11)
 
