@@ -28,6 +28,8 @@ export default defineConfig({
       },
       workbox: {
         navigateFallback: "/index.html",
+        // /api/... nunca cai no index.html: a navegacao segue para o proxy do nginx.
+        navigateFallbackDenylist: [/^\/api\//],
       },
     }),
   ],
