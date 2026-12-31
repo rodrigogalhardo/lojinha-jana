@@ -67,3 +67,27 @@ class Filtros(BaseModel):
     linhas: list[str] = []
     ardencias: list[ArdenciaInfo] = []
     conservacoes: list[str] = []
+
+
+# --- Autenticacao do painel (Fase 2) ---
+
+
+class LoginEntrada(BaseModel):
+    """Corpo do POST /api/auth/login."""
+    email: str
+    senha: str
+
+
+class UsuarioSaida(BaseModel):
+    """Usuario logado exposto pela API. NUNCA inclui senha_hash.
+
+    from_attributes permite construir direto do ORM Usuario; combinado ao
+    response_model das rotas, garante que so id/nome/email/papel saem na resposta
+    (senha_hash fica de fora por nao existir neste schema).
+    """
+    model_config = {"from_attributes": True}
+
+    id: int
+    nome: str
+    email: str
+    papel: str

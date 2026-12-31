@@ -12,11 +12,12 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from sqlalchemy import select
 from sqlalchemy.ext.asyncio import AsyncSession
+from starlette.middleware.sessions import SessionMiddleware
 
 from .config import config
 from .db import SessionLocal
 from .models import Usuario
-from .routers import catalogo
+from .routers import auth, catalogo
 from .seed import semear
 from .seguranca import gerar_hash
 
@@ -80,4 +81,15 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
+# Sessao assinada em cookie (login do painel). https_only=cookie_secure faz o
+# cookie so trafegar por HTTPS em producao (em dev HTTP fica False, senao o
+# login nao "gruda"); same_site="lax" da uma protecao basica contra CSRF.
+app.add_middleware(
+    SessionMiddleware,
+    secret_key=config.secret_key,
+    https_only=config.cookie_secure,
+    same_site="lax",
+)
+
 app.include_router(catalogo.router)
+app.include_router(auth.router)
