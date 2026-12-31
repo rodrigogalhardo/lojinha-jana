@@ -94,3 +94,21 @@ class ProdutoAlergeno(Base):
 
     produto: Mapped[Produto] = relationship(back_populates="alergenos")
     alergeno: Mapped[Alergeno] = relationship(lazy="selectin")
+
+
+class Usuario(Base):
+    """Login do painel administrativo (a Jana e, se preciso, um super admin).
+
+    NAO tem endpoint publico e `senha_hash` NUNCA sai em resposta de API — os
+    schemas de saida (UsuarioSaida) omitem o campo de proposito. O `email` e
+    guardado em minusculas; a normalizacao acontece no fluxo de login (auth).
+    """
+    __tablename__ = "usuario"
+
+    id: Mapped[int] = mapped_column(Integer, primary_key=True)
+    nome: Mapped[str] = mapped_column(String(120))
+    email: Mapped[str] = mapped_column(String(180), unique=True, index=True)
+    senha_hash: Mapped[str] = mapped_column(String(255))
+    # Papel de acesso: 'jana' (dona da loja) ou 'super_admin' (suporte/manutencao).
+    papel: Mapped[str] = mapped_column(String(16))
+    ativo: Mapped[bool] = mapped_column(Boolean, default=True)

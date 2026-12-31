@@ -31,6 +31,14 @@ services:
       DATABASE_URL: postgresql+asyncpg://${POSTGRES_USER:-casa_cumari}:${POSTGRES_PASSWORD}@db:5432/${POSTGRES_DB:-casa_cumari}
       DEMO_MOSTRAR_TODOS: "true"
       SEED_ON_STARTUP: "true"
+      # Autenticacao do painel (Fase 2). Segredos obrigatorios vem do deploy/.env
+      # (chmod 600, fora do Git); o :? faz o deploy falhar claro se faltarem.
+      SECRET_KEY: ${SECRET_KEY:?defina no deploy/.env}
+      ADMIN_EMAIL: ${ADMIN_EMAIL:?defina no deploy/.env}
+      ADMIN_SENHA: ${ADMIN_SENHA:?defina no deploy/.env}
+      ADMIN_NOME: ${ADMIN_NOME:-Administrador}
+      # Em producao o cookie de sessao so trafega por HTTPS (Caddy termina TLS).
+      COOKIE_SECURE: "true"
     volumes:
       - ../data:/data:ro # produtos.json para o seed, sem copiar para a imagem
     depends_on:
