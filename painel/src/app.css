@@ -1,0 +1,129 @@
+/* Ajustes de layout do painel. So usamos cor, espaco e raio dos tokens.
+   Aqui nao se cria cor nova; posicao e grade sao livres. */
+
+* {
+  box-sizing: border-box;
+}
+html,
+body {
+  margin: 0;
+}
+
+/* ---------- Casca de desktop: topo em cima, lateral a esquerda, conteudo ao lado ---------- */
+.painel-shell {
+  display: grid;
+  grid-template-columns: 240px minmax(0, 1fr);
+  grid-template-rows: auto minmax(0, 1fr);
+  height: 100dvh;
+}
+.painel-topo {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--espaco-4);
+  padding: var(--espaco-2) var(--espaco-5);
+  border-bottom: 1px solid var(--linha);
+  background: var(--papel-alto);
+}
+/* Area da usuaria: nome e botao "Sair" */
+.painel-topo__usuario {
+  display: flex;
+  align-items: center;
+  gap: var(--espaco-3);
+  min-height: var(--toque);
+}
+
+/* Marca em Fraunces, mesmo desenho da vitrine, com alvo de toque de 48px */
+.cc-marca {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--toque);
+  font: 500 22px/26px var(--font-display);
+  color: var(--cumari);
+  letter-spacing: 0.01em;
+  text-decoration: none;
+}
+
+/* ---------- Navegacao lateral ---------- */
+.painel-lateral {
+  overflow-y: auto;
+  padding: var(--espaco-4) var(--espaco-3);
+  border-right: 1px solid var(--linha);
+  background: var(--papel-alto);
+}
+.painel-lateral__lista {
+  display: grid;
+  gap: var(--espaco-1);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.painel-lateral__item {
+  display: flex;
+  align-items: center;
+  gap: var(--espaco-3);
+  width: 100%;
+  min-height: var(--toque);
+  padding: 0 var(--espaco-3);
+  border: 0;
+  border-radius: var(--raio-m);
+  background: transparent;
+  color: var(--tinta);
+  font: 500 16px/24px var(--font-texto);
+  text-align: left;
+  cursor: pointer;
+}
+/* Desabilitado: texto suave mais a palavra "em breve", nunca so a cor */
+.painel-lateral__item:disabled {
+  color: var(--tinta-suave);
+  cursor: default;
+}
+.painel-lateral__embreve {
+  margin-left: auto;
+  padding: var(--espaco-1) var(--espaco-2);
+  border-radius: var(--raio-pilula);
+  background: var(--papel-fundo);
+  font: 500 12px/16px var(--font-texto);
+  letter-spacing: 0.02em;
+}
+
+/* ---------- Conteudo ---------- */
+.painel-conteudo {
+  overflow-y: auto;
+  padding: var(--espaco-6);
+}
+.painel-titulo {
+  margin: 0;
+  font: 500 24px/28px var(--font-display);
+  color: var(--tinta);
+}
+
+/* ---------- Login e sessao ---------- */
+.painel-login,
+.painel-carregando {
+  display: grid;
+  place-items: center;
+  min-height: 100dvh;
+  padding: var(--espaco-4);
+}
+.painel-carregando {
+  color: var(--tinta-suave);
+}
+.painel-login__cartao {
+  display: grid;
+  gap: var(--espaco-4);
+  width: 100%;
+  max-width: 400px;
+  padding: var(--espaco-6);
+  border: 1px solid var(--linha);
+  border-radius: var(--raio-g);
+  background: var(--papel-alto);
+}
+.painel-login__cartao .cc-marca {
+  justify-self: start;
+}
+/* Aviso de erro do formulario e do topo: usa o estilo de erro do DS (icone + frase) */
+.painel-aviso {
+  margin: 0;
+}

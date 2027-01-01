@@ -1,0 +1,48 @@
+/* Casa Cumari — gerado a partir de tokens.json. Não edite à mão. */
+
+:root {
+  /* Cores */
+  --papel: #f6efe2;
+  --papel-alto: #fffbf3;
+  --papel-fundo: #ede2ce;
+  --linha: #e3d6c0;
+  --linha-forte: #8a7456;
+  --tinta: #2a1d14;
+  --tinta-suave: #5e4a3b;
+  --sobre-tinta: #f6efe2;
+  --cumari: #a3221b;
+  --cumari-escuro: #7e1811;
+  --sobre-cumari: #fff6ec;
+  --folha: #2f4a34;
+  --sobre-folha: #f3f7ee;
+  --mel: #d9a441;
+  --geladeira: #285a78;
+  --sobre-geladeira: #fff6ec;
+  --foco: #2a1d14;
+  --ardencia-1: #f3d9a0;
+  --ardencia-2: #e9a63c;
+  --ardencia-3: #db6a2e;
+  --ardencia-4: #a3221b;
+  --ardencia-5: #4a0f14;
+  --sobre-ardencia-clara: #2a1d14;
+  --sobre-ardencia-escura: #fff6ec;
+
+  /* Espaços */
+  --espaco-1: 4px;
+  --espaco-2: 8px;
+  --espaco-3: 12px;
+  --espaco-4: 16px;
+  --espaco-5: 24px;
+  --espaco-6: 32px;
+  --toque: 48px;
+
+  /* Raios */
+  --raio-p: 6px;
+  --raio-m: 10px;
+  --raio-g: 16px;
+  --raio-pilula: 999px;
+
+  /* Famílias de fonte */
+  --font-display: Fraunces, Georgia, serif;
+  --font-texto: "DM Sans", system-ui, sans-serif;
+}
