@@ -60,6 +60,21 @@ services:
     depends_on:
       - backend
 
+  # Painel da Jana: mesma imagem-padrao (nginx serve a SPA e faz proxy de /api).
+  # Servico proprio; o Caddy usara o alias `painel` na rede dedicada.
+  painel:
+    build:
+      context: ../painel
+    container_name: casacumari-painel
+    restart: unless-stopped
+    environment:
+      BACKEND_HOST: backend
+      BACKEND_PORT: "8000"
+    expose:
+      - "80"
+    depends_on:
+      - backend
+
 networks:
   # Rede DEDICADA do Casa Cumari. Nenhuma outra aplicacao entra aqui; o Caddy e
   # conectado a ela por fora para alcancar o front. Isola db, api e front juntos.
