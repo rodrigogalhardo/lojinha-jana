@@ -1,5 +1,5 @@
 # Inquilino Casa Cumari na VPS Hostinger (multi-inquilino atrás do Caddy do LAPOMED).
-# Isolamento total: REDE DEDICADA `casacumari_net`, só com db + api + front deste
+# Isolamento total: REDE DEDICADA `casacumari_net`, só com db + api + front + painel deste
 # projeto. Nao usa a rede compartilhada dos outros. O front nao publica porta; o
 # Caddy e conectado a `casacumari_net` por fora (docker network connect) e faz
 # reverse_proxy para o servico `casacumari`. Nada aqui toca os outros inquilinos.
@@ -60,7 +60,7 @@ services:
     depends_on:
       - backend
 
-  # Painel da Jana: mesma imagem-padrao (nginx serve a SPA e faz proxy de /api).
+  # Painel da Jana: mesmo padrão do front (nginx serve a SPA e faz proxy de /api).
   # Servico proprio; o Caddy usara o alias `painel` na rede dedicada.
   painel:
     build:
@@ -77,7 +77,7 @@ services:
 
 networks:
   # Rede DEDICADA do Casa Cumari. Nenhuma outra aplicacao entra aqui; o Caddy e
-  # conectado a ela por fora para alcancar o front. Isola db, api e front juntos.
+  # conectado a ela por fora para alcancar o front. Isola db, api, front e painel juntos.
   default:
     name: casacumari_net
 
